@@ -1,47 +1,6256 @@
 {
-	"nodes":[
-		{"id":"83928d53a5768d15","type":"text","text":"# Tesis\nToda esta hoja de ruta y su orden están basados en una idea principal: la abstracción.\n\nEn informática, la abstracción es el proceso de eliminar la gestión manual de ciertos procesos para simplificar una tarea. Cuando se habla de *capas de abstraccion*, lo que se está haciendo es clasificar la tecnología en distintos \"grupos\" en función de su nivel de abstracción.\n\nEste roadmap se basa en la premisa de que es **mucho más fácil** subir capas que bajarlas. Aunque entender, y sobre todo saber manejar, conceptos bajos pueda suponer un reto más grande al principio, cuánto más se profundiza en informática más aumenta el valor de ese conocimiento. Comprender bien cimientos que sostienen la capa superior hace mucho más fácil entender la tecnología, y desarrolla un criterio más completo.\n\nEn definitiva, ganar una base sólida y empezar a construir hacia arriba es mejor que hacer tejados en el cielo e intentar cimentarlos.","x":-440,"y":-440,"width":838,"height":221},
-		{"id":"afc034e71a76b118","type":"file","file":"Camara/Contenido/cs-roadmap/categorias/arquitectura-de-ordenadores-1.md","x":-440,"y":-160,"width":838,"height":500},
-		{"id":"1a2b3c4d5e6f7a8b","type":"file","file":"Camara/Contenido/cs-roadmap/categorias/sistemas-operativos-1.md","x":-440,"y":400,"width":838,"height":320},
-		{"id":"f3388eeef5b42341","type":"file","file":"CS/Contenido/cs-roadmap/categorias/networking-1.md","x":-1100,"y":880,"width":400,"height":300},
-		{"id":"5c71ce7f293d9792","type":"file","file":"CS/Contenido/cs-roadmap/categorias/networking-2.md","x":-1100,"y":1360,"width":400,"height":300},
-		{"id":"3c4d5e6f7a8b9c0d","type":"file","file":"Camara/Contenido/cs-roadmap/categorias/ciberseguridad-1.md","x":-1400,"y":1840,"width":400,"height":300},
-		{"id":"4d5e6f7a8b9c0d1e","type":"file","file":"Camara/Contenido/cs-roadmap/categorias/infraestructura-y-devops.md","x":-800,"y":1840,"width":400,"height":300},
-		{"id":"7a8b9c0d1e2f3a4b","type":"file","file":"Camara/Contenido/cs-roadmap/categorias/ciberseguridad-avanzada.md","x":-1400,"y":2320,"width":400,"height":300},
-		{"id":"9c0d1e2f3a4b5c6d","type":"file","file":"Camara/Contenido/cs-roadmap/categorias/data-science-1.md","x":398,"y":2800,"width":400,"height":300},
-		{"id":"0d1e2f3a4b5c6d7e","type":"file","file":"Camara/Contenido/cs-roadmap/categorias/game-dev-basico.md","x":998,"y":2800,"width":400,"height":300},
-		{"id":"3a4b5c6d7e8f9a0b","type":"file","file":"Camara/Contenido/cs-roadmap/categorias/machine-learning-ia-1.md","x":398,"y":3280,"width":400,"height":300},
-		{"id":"4b5c6d7e8f9a0b1c","type":"file","file":"Camara/Contenido/cs-roadmap/categorias/game-dev-avanzado.md","x":998,"y":3280,"width":400,"height":300},
-		{"id":"f76c54aefc93f716","type":"file","file":"Camara/Contenido/cs-roadmap/categorias/clang-basico.md","x":698,"y":1360,"width":400,"height":300},
-		{"id":"2b3c4d5e6f7a8b9c","type":"file","file":"Camara/Contenido/cs-roadmap/categorias/algoritmos-y-estructuras-de-datos-1.md","x":698,"y":1840,"width":400,"height":300},
-		{"id":"5e6f7a8b9c0d1e2f","type":"file","file":"Camara/Contenido/cs-roadmap/categorias/python-y-oop-basico.md","x":398,"y":2320,"width":400,"height":300},
-		{"id":"6f7a8b9c0d1e2f3a","type":"file","file":"Camara/Contenido/cs-roadmap/categorias/software-architecture.md","x":1098,"y":2320,"width":400,"height":300},
-		{"id":"fba5d75a75afa5ac","x":698,"y":870,"width":400,"height":400,"type":"file","file":"Camara/Contenido/cs-roadmap/categorias/programacion-funcional-1.md"},
-		{"id":"8b9c0d1e2f3a4b5c","type":"file","file":"Camara/Contenido/cs-roadmap/categorias/web-basico.md","x":-302,"y":2800,"width":400,"height":300},
-		{"id":"1e2f3a4b5c6d7e8f","type":"file","file":"Camara/Contenido/cs-roadmap/categorias/frontend.md","x":-502,"y":3280,"width":400,"height":300},
-		{"id":"2f3a4b5c6d7e8f9a","type":"file","file":"Camara/Contenido/cs-roadmap/categorias/backend-fullstack.md","x":-52,"y":3280,"width":400,"height":300},
-		{"id":"5c6d7e8f9a0b1c2d","type":"file","file":"Camara/Contenido/cs-roadmap/categorias/ia-avanzada.md","x":398,"y":3720,"width":400,"height":300}
-	],
-	"edges":[
-		{"id":"346ad3aa3e39cad4","fromNode":"83928d53a5768d15","fromSide":"bottom","toNode":"afc034e71a76b118","toSide":"top"},
-		{"id":"aa0001bb00cc00dd","fromNode":"afc034e71a76b118","fromSide":"bottom","toNode":"1a2b3c4d5e6f7a8b","toSide":"top"},
-		{"id":"aa0002bb00cc00dd","fromNode":"1a2b3c4d5e6f7a8b","fromSide":"bottom","toNode":"f3388eeef5b42341","toSide":"top"},
-		{"id":"cba7e4553811d941","fromNode":"f3388eeef5b42341","fromSide":"bottom","toNode":"5c71ce7f293d9792","toSide":"top"},
-		{"id":"aa0004bb00cc00dd","fromNode":"5c71ce7f293d9792","fromSide":"bottom","toNode":"3c4d5e6f7a8b9c0d","toSide":"top"},
-		{"id":"aa0005bb00cc00dd","fromNode":"5c71ce7f293d9792","fromSide":"bottom","toNode":"4d5e6f7a8b9c0d1e","toSide":"top"},
-		{"id":"aa0006bb00cc00dd","fromNode":"f76c54aefc93f716","fromSide":"bottom","toNode":"2b3c4d5e6f7a8b9c","toSide":"top"},
-		{"id":"aa0007bb00cc00dd","fromNode":"2b3c4d5e6f7a8b9c","fromSide":"bottom","toNode":"5e6f7a8b9c0d1e2f","toSide":"top"},
-		{"id":"aa0008bb00cc00dd","fromNode":"2b3c4d5e6f7a8b9c","fromSide":"bottom","toNode":"6f7a8b9c0d1e2f3a","toSide":"top"},
-		{"id":"aa0009bb00cc00dd","fromNode":"5e6f7a8b9c0d1e2f","fromSide":"bottom","toNode":"8b9c0d1e2f3a4b5c","toSide":"top"},
-		{"id":"aa0010bb00cc00dd","fromNode":"5e6f7a8b9c0d1e2f","fromSide":"bottom","toNode":"9c0d1e2f3a4b5c6d","toSide":"top"},
-		{"id":"aa0011bb00cc00dd","fromNode":"5e6f7a8b9c0d1e2f","fromSide":"bottom","toNode":"0d1e2f3a4b5c6d7e","toSide":"top"},
-		{"id":"aa0012bb00cc00dd","fromNode":"8b9c0d1e2f3a4b5c","fromSide":"bottom","toNode":"1e2f3a4b5c6d7e8f","toSide":"top"},
-		{"id":"aa0013bb00cc00dd","fromNode":"8b9c0d1e2f3a4b5c","fromSide":"bottom","toNode":"2f3a4b5c6d7e8f9a","toSide":"top"},
-		{"id":"aa0014bb00cc00dd","fromNode":"9c0d1e2f3a4b5c6d","fromSide":"bottom","toNode":"3a4b5c6d7e8f9a0b","toSide":"top"},
-		{"id":"aa0015bb00cc00dd","fromNode":"3a4b5c6d7e8f9a0b","fromSide":"bottom","toNode":"5c6d7e8f9a0b1c2d","toSide":"top"},
-		{"id":"aa0016bb00cc00dd","fromNode":"0d1e2f3a4b5c6d7e","fromSide":"bottom","toNode":"4b5c6d7e8f9a0b1c","toSide":"top"},
-		{"id":"aa0017bb00cc00dd","fromNode":"3c4d5e6f7a8b9c0d","fromSide":"bottom","toNode":"7a8b9c0d1e2f3a4b","toSide":"top"},
-		{"id":"7ddb7a9a5167e281","fromNode":"1a2b3c4d5e6f7a8b","fromSide":"bottom","toNode":"fba5d75a75afa5ac","toSide":"top"},
-		{"id":"ea39a5b4b2e462c4","fromNode":"fba5d75a75afa5ac","fromSide":"bottom","toNode":"f76c54aefc93f716","toSide":"top"}
-	]
+  "nodes": [
+    {
+      "id": "afc034e71a76b118",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/arquitectura-de-ordenadores-1.md",
+      "x": -200,
+      "y": -1400,
+      "width": 400,
+      "height": 300,
+      "color": "#5b6478"
+    },
+    {
+      "id": "61b03a9040004588",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/boolean-logic.md",
+      "x": -200,
+      "y": -560,
+      "width": 400,
+      "height": 300,
+      "color": "#fbbf24"
+    },
+    {
+      "id": "1a2b3c4d5e6f7a8b",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/sistemas-operativos-1.md",
+      "x": -200,
+      "y": 280,
+      "width": 400,
+      "height": 300,
+      "color": "#818cf8"
+    },
+    {
+      "id": "fba5d75a75afa5ac",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/programacion-funcional-1.md",
+      "x": -200,
+      "y": 1120,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "f76c54aefc93f716",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/clang-1.md",
+      "x": -200,
+      "y": 1960,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "pr01compiladores",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/compiladores.md",
+      "x": 220,
+      "y": 3300,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "2b3c4d5e6f7a8b9c",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/algoritmos-1.md",
+      "x": -200,
+      "y": 2800,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "pr02bdrelacional",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/bases-de-datos-relacionales.md",
+      "x": -700,
+      "y": 4480,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "5e6f7a8b9c0d1e2f",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/python-y-oop-basico.md",
+      "x": -200,
+      "y": 4480,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "pr03testing00000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/testing-y-depuracion.md",
+      "x": -200,
+      "y": 5150,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "6f7a8b9c0d1e2f3a",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/software-architecture.md",
+      "x": 800,
+      "y": 4480,
+      "width": 400,
+      "height": 300,
+      "color": "#a78bfa"
+    },
+    {
+      "id": "sw01patrones0000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/patrones-de-diseno.md",
+      "x": 800,
+      "y": 6830,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "sw02concurrencia",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/concurrencia-y-paralelismo.md",
+      "x": 800,
+      "y": 6330,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "4b4c17c6bb8c0ec0",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/golang-y-concurrencia.md",
+      "x": 800,
+      "y": 7170,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "8b9c0d1e2f3a4b5c",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/web-basico.md",
+      "x": -700,
+      "y": 6160,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "we01httpprotocol",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/http-y-protocolos-web.md",
+      "x": -630,
+      "y": 7000,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "we02jsavanzado00",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/javascript-avanzado.md",
+      "x": -1570,
+      "y": 7840,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "we03typescript00",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/typescript.md",
+      "x": -1320,
+      "y": 8680,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "we04frameworks00",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/frameworks-frontend.md",
+      "x": -1200,
+      "y": 9520,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "we05buildtooling",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/build-tooling.md",
+      "x": -1200,
+      "y": 10190,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "1e2f3a4b5c6d7e8f",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/frontend.md",
+      "x": -1200,
+      "y": 11200,
+      "width": 400,
+      "height": 300,
+      "color": "#fda4af"
+    },
+    {
+      "id": "we06apisrest0000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/apis-rest.md",
+      "x": -200,
+      "y": 7670,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "2f3a4b5c6d7e8f9a",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/backend-fullstack.md",
+      "x": -200,
+      "y": 8680,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "we07authweb00000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/autenticacion-y-seguridad-web.md",
+      "x": -200,
+      "y": 9520,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "we08cicd00000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/despliegue-y-cicd.md",
+      "x": -200,
+      "y": 10360,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "we09microservici",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/microservicios.md",
+      "x": -220,
+      "y": 11200,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "9c0d1e2f3a4b5c6d",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/data-science-1.md",
+      "x": 300,
+      "y": 6330,
+      "width": 400,
+      "height": 300,
+      "color": "#34d399"
+    },
+    {
+      "id": "ds01matdatos0000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/matematicas-para-datos.md",
+      "x": 300,
+      "y": 6830,
+      "width": 400,
+      "height": 300,
+      "color": "#34d399"
+    },
+    {
+      "id": "ds02estinf000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/estadistica-inferencial.md",
+      "x": 300,
+      "y": 11540,
+      "width": 400,
+      "height": 300,
+      "color": "#34d399"
+    },
+    {
+      "id": "ds03numpypandas0",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/numpy-y-pandas.md",
+      "x": 300,
+      "y": 8680,
+      "width": 400,
+      "height": 300,
+      "color": "#34d399"
+    },
+    {
+      "id": "ds04sqlanalisis0",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/sql-para-analisis.md",
+      "x": 300,
+      "y": 9520,
+      "width": 400,
+      "height": 300,
+      "color": "#34d399"
+    },
+    {
+      "id": "ds05limpieza0000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/limpieza-y-preprocesamiento.md",
+      "x": 300,
+      "y": 10360,
+      "width": 400,
+      "height": 300,
+      "color": "#34d399"
+    },
+    {
+      "id": "ds06visualizacio",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/visualizacion-de-datos.md",
+      "x": 300,
+      "y": 10850,
+      "width": 400,
+      "height": 300,
+      "color": "#34d399"
+    },
+    {
+      "id": "ds07modeladoesta",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/modelado-estadistico.md",
+      "x": 300,
+      "y": 11880,
+      "width": 400,
+      "height": 300,
+      "color": "#34d399"
+    },
+    {
+      "id": "ds08bigdata00000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/big-data.md",
+      "x": 300,
+      "y": 12880,
+      "width": 400,
+      "height": 300,
+      "color": "#34d399"
+    },
+    {
+      "id": "ds09comunicacion",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/comunicacion-de-resultados.md",
+      "x": 300,
+      "y": 13720,
+      "width": 400,
+      "height": 300,
+      "color": "#34d399"
+    },
+    {
+      "id": "ml00matml0000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/matematicas-para-ml.md",
+      "x": 1820,
+      "y": 7000,
+      "width": 400,
+      "height": 300,
+      "color": "#f472b6"
+    },
+    {
+      "id": "3a4b5c6d7e8f9a0b",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/machine-learning-ia-1.md",
+      "x": 1800,
+      "y": 7840,
+      "width": 400,
+      "height": 300,
+      "color": "#f472b6"
+    },
+    {
+      "id": "ml01mlclasico000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/ml-clasico.md",
+      "x": 1800,
+      "y": 8680,
+      "width": 400,
+      "height": 300,
+      "color": "#f472b6"
+    },
+    {
+      "id": "ml02metricas0000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/metricas-y-validacion.md",
+      "x": 1800,
+      "y": 9520,
+      "width": 400,
+      "height": 300,
+      "color": "#f472b6"
+    },
+    {
+      "id": "ml03featureeng00",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/feature-engineering.md",
+      "x": 1800,
+      "y": 10360,
+      "width": 400,
+      "height": 300,
+      "color": "#34d399"
+    },
+    {
+      "id": "ml04arboles00000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/arboles-y-ensembles.md",
+      "x": 1800,
+      "y": 11200,
+      "width": 400,
+      "height": 300,
+      "color": "#f472b6"
+    },
+    {
+      "id": "ml05rn100000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/redes-neuronales-1.md",
+      "x": 1800,
+      "y": 12040,
+      "width": 400,
+      "height": 300,
+      "color": "#f472b6"
+    },
+    {
+      "id": "ml06deeplearning",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/deep-learning.md",
+      "x": 1800,
+      "y": 12880,
+      "width": 400,
+      "height": 300,
+      "color": "#f472b6"
+    },
+    {
+      "id": "ml07transformers",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/transformers.md",
+      "x": 1800,
+      "y": 13720,
+      "width": 400,
+      "height": 300,
+      "color": "#f472b6"
+    },
+    {
+      "id": "5c6d7e8f9a0b1c2d",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/ia-avanzada.md",
+      "x": 1800,
+      "y": 14560,
+      "width": 400,
+      "height": 300,
+      "color": "#f472b6"
+    },
+    {
+      "id": "0d1e2f3a4b5c6d7e",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/game-dev-basico.md",
+      "x": 1300,
+      "y": 6160,
+      "width": 400,
+      "height": 300,
+      "color": "#fb923c"
+    },
+    {
+      "id": "4b5c6d7e8f9a0b1c",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/game-dev-avanzado.md",
+      "x": 1300,
+      "y": 6830,
+      "width": 400,
+      "height": 300,
+      "color": "#fb923c"
+    },
+    {
+      "id": "sa01bash00000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/bash-y-shell-scripting.md",
+      "x": -1700,
+      "y": 1120,
+      "width": 400,
+      "height": 300,
+      "color": "#c084fc"
+    },
+    {
+      "id": "sa02adminlinux00",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/administracion-linux.md",
+      "x": -1700,
+      "y": 1960,
+      "width": 400,
+      "height": 300,
+      "color": "#c084fc"
+    },
+    {
+      "id": "sa03procesos0000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/procesos-y-servicios.md",
+      "x": -1700,
+      "y": 2800,
+      "width": 400,
+      "height": 300,
+      "color": "#c084fc"
+    },
+    {
+      "id": "sa04virtualizaci",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/virtualizacion.md",
+      "x": -1700,
+      "y": 3640,
+      "width": 400,
+      "height": 300,
+      "color": "#c084fc"
+    },
+    {
+      "id": "sa05contenedores",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/contenedores.md",
+      "x": -1720,
+      "y": 4480,
+      "width": 400,
+      "height": 300,
+      "color": "#c084fc"
+    },
+    {
+      "id": "sa06kubernetes00",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/orquestacion-kubernetes.md",
+      "x": -1700,
+      "y": 5320,
+      "width": 400,
+      "height": 300,
+      "color": "#c084fc"
+    },
+    {
+      "id": "sa07iac000000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/infraestructura-como-codigo.md",
+      "x": -1700,
+      "y": 6160,
+      "width": 400,
+      "height": 300,
+      "color": "#c084fc"
+    },
+    {
+      "id": "sa08cloudsre0000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/cloud-y-sre.md",
+      "x": -1700,
+      "y": 6830,
+      "width": 400,
+      "height": 300,
+      "color": "#c084fc"
+    },
+    {
+      "id": "62225ab2160e4562",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/redes-1.md",
+      "x": -2200,
+      "y": 1120,
+      "width": 400,
+      "height": 300,
+      "color": "#60a5fa"
+    },
+    {
+      "id": "nw01subnetting00",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/subnetting-y-direccionamiento.md",
+      "x": -2200,
+      "y": 2800,
+      "width": 400,
+      "height": 300,
+      "color": "#60a5fa"
+    },
+    {
+      "id": "nw02tcpipfondo00",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/tcp-ip-a-fondo.md",
+      "x": -2200,
+      "y": 4480,
+      "width": 400,
+      "height": 300,
+      "color": "#60a5fa"
+    },
+    {
+      "id": "nw03switching000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/switching-y-vlans.md",
+      "x": -2200,
+      "y": 1960,
+      "width": 400,
+      "height": 300,
+      "color": "#60a5fa"
+    },
+    {
+      "id": "nw04routing00000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/routing-dinamico.md",
+      "x": -2200,
+      "y": 3640,
+      "width": 400,
+      "height": 300,
+      "color": "#60a5fa"
+    },
+    {
+      "id": "nw05dns000000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/dns-y-servicios-de-red.md",
+      "x": -2200,
+      "y": 5320,
+      "width": 400,
+      "height": 300,
+      "color": "#60a5fa"
+    },
+    {
+      "id": "nw06wifi00000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/wifi-y-redes-inalambricas.md",
+      "x": -2200,
+      "y": 6330,
+      "width": 400,
+      "height": 300,
+      "color": "#60a5fa"
+    },
+    {
+      "id": "nw07firewalls000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/firewalls-y-nat.md",
+      "x": -2200,
+      "y": 7000,
+      "width": 400,
+      "height": 300,
+      "color": "#60a5fa"
+    },
+    {
+      "id": "nw08vpns00000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/vpn-y-tuneles.md",
+      "x": -2200,
+      "y": 8010,
+      "width": 400,
+      "height": 300,
+      "color": "#60a5fa"
+    },
+    {
+      "id": "nw09sdn000000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/sdn.md",
+      "x": -2200,
+      "y": 8680,
+      "width": 400,
+      "height": 300,
+      "color": "#c084fc"
+    },
+    {
+      "id": "cb01ciber1000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/ciberseguridad-1.md",
+      "x": -2700,
+      "y": 1960,
+      "width": 400,
+      "height": 300,
+      "color": "#60a5fa"
+    },
+    {
+      "id": "cb02crypto100000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/criptografia-1.md",
+      "x": -2700,
+      "y": 2800,
+      "width": 400,
+      "height": 300,
+      "color": "#facc15"
+    },
+    {
+      "id": "cb03segsistemas0",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/seguridad-de-sistemas.md",
+      "x": -2700,
+      "y": 3640,
+      "width": 400,
+      "height": 300,
+      "color": "#818cf8"
+    },
+    {
+      "id": "cb04segredes0000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/seguridad-de-redes.md",
+      "x": -2700,
+      "y": 4480,
+      "width": 400,
+      "height": 300,
+      "color": "#60a5fa"
+    },
+    {
+      "id": "cb05hardening000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/hardening.md",
+      "x": -2700,
+      "y": 5320,
+      "width": 400,
+      "height": 300,
+      "color": "#818cf8"
+    },
+    {
+      "id": "cb06logging0bt00",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/logging-y-monitorizacion-seguridad.md",
+      "x": -2680,
+      "y": 5990,
+      "width": 400,
+      "height": 300,
+      "color": "#f87171"
+    },
+    {
+      "id": "cb07siem00000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/siem.md",
+      "x": -2700,
+      "y": 7000,
+      "width": 400,
+      "height": 300,
+      "color": "#2563eb"
+    },
+    {
+      "id": "cb08idsips000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/ids-ips.md",
+      "x": -2700,
+      "y": 7840,
+      "width": 400,
+      "height": 300,
+      "color": "#60a5fa"
+    },
+    {
+      "id": "cb09threatintel0",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/threat-intelligence.md",
+      "x": -2700,
+      "y": 8680,
+      "width": 400,
+      "height": 300,
+      "color": "#f87171"
+    },
+    {
+      "id": "cb10ir0000000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/incident-response.md",
+      "x": -2700,
+      "y": 9340,
+      "width": 400,
+      "height": 300,
+      "color": "#fb923c"
+    },
+    {
+      "id": "cb11forense00000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/forense-digital.md",
+      "x": -2700,
+      "y": 10710,
+      "width": 400,
+      "height": 300,
+      "color": "#f97316"
+    },
+    {
+      "id": "cb12threathunt00",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/threat-hunting.md",
+      "x": -2700,
+      "y": 11200,
+      "width": 400,
+      "height": 300,
+      "color": "#3b82f6"
+    },
+    {
+      "id": "rv01ensamblador0",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/ensamblador-x86.md",
+      "x": -3200,
+      "y": 4650,
+      "width": 400,
+      "height": 300,
+      "color": "#f87171"
+    },
+    {
+      "id": "rv02formatoejec0",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/formato-de-ejecutables.md",
+      "x": -3200,
+      "y": 5320,
+      "width": 400,
+      "height": 300,
+      "color": "#f87171"
+    },
+    {
+      "id": "rv03debuggers000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/debuggers-y-trazado.md",
+      "x": -3200,
+      "y": 6330,
+      "width": 400,
+      "height": 300,
+      "color": "#f87171"
+    },
+    {
+      "id": "rv04analisisesta",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/analisis-estatico.md",
+      "x": -3200,
+      "y": 7000,
+      "width": 400,
+      "height": 300,
+      "color": "#f87171"
+    },
+    {
+      "id": "rv05analisisdina",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/analisis-dinamico.md",
+      "x": -3200,
+      "y": 7840,
+      "width": 400,
+      "height": 300,
+      "color": "#f87171"
+    },
+    {
+      "id": "rv06analisismalw",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/analisis-de-malware.md",
+      "x": -3200,
+      "y": 8680,
+      "width": 400,
+      "height": 300,
+      "color": "#f87171"
+    },
+    {
+      "id": "rv07desarrolloex",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/desarrollo-de-exploits.md",
+      "x": -3200,
+      "y": 9520,
+      "width": 400,
+      "height": 300,
+      "color": "#f87171"
+    },
+    {
+      "id": "of01osint0000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/reconocimiento-y-osint.md",
+      "x": -3700,
+      "y": 5320,
+      "width": 400,
+      "height": 300,
+      "color": "#dc2626"
+    },
+    {
+      "id": "of02escaneo00000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/escaneo-y-enumeracion.md",
+      "x": -3700,
+      "y": 6160,
+      "width": 400,
+      "height": 300,
+      "color": "#dc2626"
+    },
+    {
+      "id": "of03webhacking00",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/web-hacking.md",
+      "x": -3700,
+      "y": 7000,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "of04privesc00000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/privilege-escalation.md",
+      "x": -3700,
+      "y": 7840,
+      "width": 400,
+      "height": 300,
+      "color": "#818cf8"
+    },
+    {
+      "id": "of05postexploit0",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/post-exploitation.md",
+      "x": -3700,
+      "y": 8680,
+      "width": 400,
+      "height": 300,
+      "color": "#dc2626"
+    },
+    {
+      "id": "of06c2redteam000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/c2-y-red-team.md",
+      "x": -3700,
+      "y": 9520,
+      "width": 400,
+      "height": 300,
+      "color": "#ef4444"
+    },
+    {
+      "id": "hw01electronica",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/electronica-basica.md",
+      "x": 300,
+      "y": 280,
+      "width": 400,
+      "height": 300,
+      "color": "#fbbf24"
+    },
+    {
+      "id": "hw02circdig0000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/circuitos-digitales.md",
+      "x": 300,
+      "y": 1120,
+      "width": 400,
+      "height": 300,
+      "color": "#fbbf24"
+    },
+    {
+      "id": "hw03microcontrol",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/microcontroladores.md",
+      "x": 300,
+      "y": 1960,
+      "width": 400,
+      "height": 300,
+      "color": "#f59e0b"
+    },
+    {
+      "id": "hw04fpgahdl00000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/fpga-y-hdl.md",
+      "x": 800,
+      "y": 1960,
+      "width": 400,
+      "height": 300,
+      "color": "#fbbf24"
+    },
+    {
+      "id": "hw05embeddedc000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/embedded-c.md",
+      "x": 300,
+      "y": 2800,
+      "width": 400,
+      "height": 300,
+      "color": "#f59e0b"
+    },
+    {
+      "id": "hw06procdesign00",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/diseno-de-procesadores.md",
+      "x": 800,
+      "y": 2970,
+      "width": 400,
+      "height": 300,
+      "color": "#fbbf24"
+    },
+    {
+      "id": "hw07rtos00000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/rtos.md",
+      "x": 300,
+      "y": 3980,
+      "width": 400,
+      "height": 300,
+      "color": "#f59e0b"
+    },
+    {
+      "id": "hw08embedded0000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/sistemas-embebidos.md",
+      "x": 300,
+      "y": 4480,
+      "width": 400,
+      "height": 300,
+      "color": "#f59e0b"
+    },
+    {
+      "id": "lang_sql",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/sql.md",
+      "x": 2700,
+      "y": 5320,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "lang_html",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/html.md",
+      "x": 3180,
+      "y": 5320,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "lang_css",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/css.md",
+      "x": 3660,
+      "y": 5320,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "lang_java",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/java.md",
+      "x": 4140,
+      "y": 5480,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "lang_rlang",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/r-lang.md",
+      "x": 4620,
+      "y": 5320,
+      "width": 400,
+      "height": 300,
+      "color": "#34d399"
+    },
+    {
+      "id": "lang_cpp",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/cpp.md",
+      "x": 5100,
+      "y": 5320,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "lang_csharp",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/csharp.md",
+      "x": 5580,
+      "y": 5350,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "lang_zig",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/zig.md",
+      "x": 2700,
+      "y": 6160,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "lang_php",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/php.md",
+      "x": 3180,
+      "y": 6160,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "lang_ruby",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/ruby.md",
+      "x": 3660,
+      "y": 6160,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "lang_scala",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/scala.md",
+      "x": 4140,
+      "y": 5820,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "lang_elixir",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/elixir.md",
+      "x": 4620,
+      "y": 6160,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "lang_haskell",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/haskell.md",
+      "x": 5100,
+      "y": 6160,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "lang_lua",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/lua.md",
+      "x": 5580,
+      "y": 6190,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "lang_ocaml",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/ocaml.md",
+      "x": 2700,
+      "y": 7000,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "lang_rust",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/rust.md",
+      "x": 3180,
+      "y": 7000,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "lang_julia",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/julia.md",
+      "x": 3660,
+      "y": 7000,
+      "width": 400,
+      "height": 300,
+      "color": "#34d399"
+    },
+    {
+      "id": "lang_graphql",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/graphql.md",
+      "x": 4140,
+      "y": 7000,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "lang_postgresql",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/postgresql.md",
+      "x": 4620,
+      "y": 7000,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "lang_mongodb",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/mongodb.md",
+      "x": 5100,
+      "y": 7000,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "lang_redis",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/redis.md",
+      "x": 5580,
+      "y": 7030,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "lang_prisma",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/prisma.md",
+      "x": 2700,
+      "y": 7840,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "lang_powershell",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/powershell.md",
+      "x": 3180,
+      "y": 7670,
+      "width": 400,
+      "height": 300,
+      "color": "#818cf8"
+    },
+    {
+      "id": "lang_terraform",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/terraform.md",
+      "x": 3660,
+      "y": 7840,
+      "width": 400,
+      "height": 300,
+      "color": "#c084fc"
+    },
+    {
+      "id": "lang_matlab",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/matlab.md",
+      "x": 4140,
+      "y": 7840,
+      "width": 400,
+      "height": 300,
+      "color": "#34d399"
+    },
+    {
+      "id": "lang_latex",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/latex.md",
+      "x": 4620,
+      "y": 7840,
+      "width": 400,
+      "height": 300,
+      "color": "#fde047"
+    },
+    {
+      "id": "lang_huggingface",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/hugging-face.md",
+      "x": 5100,
+      "y": 7840,
+      "width": 400,
+      "height": 300,
+      "color": "#f472b6"
+    },
+    {
+      "id": "lang_astro",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/astro.md",
+      "x": 5580,
+      "y": 7870,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "lang_mobile00000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/mobile.md",
+      "x": 5800,
+      "y": 4200,
+      "width": 400,
+      "height": 300,
+      "color": "#a3e635"
+    },
+    {
+      "id": "lang_swift",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/swift.md",
+      "x": 5800,
+      "y": 5850,
+      "width": 400,
+      "height": 300,
+      "color": "#a3e635"
+    },
+    {
+      "id": "lang_kotlin",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/kotlin.md",
+      "x": 5800,
+      "y": 5010,
+      "width": 400,
+      "height": 300,
+      "color": "#a3e635"
+    },
+    {
+      "id": "lang_dart",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/dart.md",
+      "x": 5800,
+      "y": 6690,
+      "width": 400,
+      "height": 300,
+      "color": "#a3e635"
+    },
+    {
+      "id": "lang_react",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/react.md",
+      "x": 4620,
+      "y": 8680,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "lang_nodejs",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/nodejs.md",
+      "x": 5100,
+      "y": 8680,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "lang_vue",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/vue.md",
+      "x": 5580,
+      "y": 8680,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "lang_nuxt",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/nuxt.md",
+      "x": 2720,
+      "y": 9520,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "lang_angular",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/angular.md",
+      "x": 3180,
+      "y": 9520,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "lang_svelte",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/svelte.md",
+      "x": 3660,
+      "y": 9520,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "lang_pytorch",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/pytorch.md",
+      "x": 4140,
+      "y": 9520,
+      "width": 400,
+      "height": 300,
+      "color": "#f472b6"
+    },
+    {
+      "id": "lang_tensorflow",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/tensorflow.md",
+      "x": 4620,
+      "y": 9520,
+      "width": 400,
+      "height": 300,
+      "color": "#f472b6"
+    },
+    {
+      "id": "cy_seginfo0000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/seguridad-de-la-informacion.md",
+      "x": -5800,
+      "y": 4940,
+      "width": 400,
+      "height": 300,
+      "color": "#fca5a5"
+    },
+    {
+      "id": "cy_cryptoapp0000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/criptografia-aplicada.md",
+      "x": -4400,
+      "y": 3260,
+      "width": 400,
+      "height": 300,
+      "color": "#facc15"
+    },
+    {
+      "id": "cy_quantum000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/computacion-cuantica.md",
+      "x": -5100,
+      "y": 4940,
+      "width": 400,
+      "height": 300,
+      "color": "#c4b5fd"
+    },
+    {
+      "id": "cy_soc000000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/soc.md",
+      "x": -6500,
+      "y": 10710,
+      "width": 400,
+      "height": 300,
+      "color": "#2563eb"
+    },
+    {
+      "id": "cy_blueteam00000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/blue-team.md",
+      "x": -7200,
+      "y": 10710,
+      "width": 400,
+      "height": 300,
+      "color": "#3b82f6"
+    },
+    {
+      "id": "cy_rtredes000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/red-team-redes.md",
+      "x": -11400,
+      "y": 4940,
+      "width": 400,
+      "height": 300,
+      "color": "#ef4444"
+    },
+    {
+      "id": "cy_rtweb00000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/red-team-web.md",
+      "x": -12100,
+      "y": 4940,
+      "width": 400,
+      "height": 300,
+      "color": "#ef4444"
+    },
+    {
+      "id": "cy_purpleteam000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/purple-team.md",
+      "x": -9300,
+      "y": 10880,
+      "width": 400,
+      "height": 300,
+      "color": "#a855f7"
+    },
+    {
+      "id": "cy_socialeng0000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/social-engineering.md",
+      "x": -9620,
+      "y": 9870,
+      "width": 400,
+      "height": 300,
+      "color": "#fb7185"
+    },
+    {
+      "id": "cy_websec000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/web-security.md",
+      "x": -700,
+      "y": 9520,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "cy_securedev0000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/secure-development.md",
+      "x": -700,
+      "y": 5320,
+      "width": 400,
+      "height": 300,
+      "color": "#a78bfa"
+    },
+    {
+      "id": "cy_hacklinux000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/hacking-linux.md",
+      "x": -4400,
+      "y": 7840,
+      "width": 400,
+      "height": 300,
+      "color": "#dc2626"
+    },
+    {
+      "id": "cy_hackwindows0",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/hacking-windows.md",
+      "x": -4400,
+      "y": 8680,
+      "width": 400,
+      "height": 300,
+      "color": "#dc2626"
+    },
+    {
+      "id": "cy_wireless0000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/wireless-hacking.md",
+      "x": -4400,
+      "y": 9520,
+      "width": 400,
+      "height": 300,
+      "color": "#dc2626"
+    },
+    {
+      "id": "cy_opsec0000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/opsec.md",
+      "x": -4400,
+      "y": 10360,
+      "width": 400,
+      "height": 300,
+      "color": "#dc2626"
+    },
+    {
+      "id": "nw_mantenim0000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/mantenimiento-de-redes.md",
+      "x": -2200,
+      "y": 9520,
+      "width": 400,
+      "height": 300,
+      "color": "#60a5fa"
+    },
+    {
+      "id": "nw_telecom00000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/telecomunicaciones.md",
+      "x": -12800,
+      "y": 4940,
+      "width": 400,
+      "height": 300,
+      "color": "#22d3ee"
+    },
+    {
+      "id": "sa_sysadmin0000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/systems-administrator.md",
+      "x": -13500,
+      "y": 5780,
+      "width": 400,
+      "height": 300,
+      "color": "#4ade80"
+    },
+    {
+      "id": "ux_diseno000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/diseno-ux-ui.md",
+      "x": -700,
+      "y": 14560,
+      "width": 400,
+      "height": 300,
+      "color": "#fda4af"
+    },
+    {
+      "id": "ia_prompteng000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/prompt-engineering.md",
+      "x": 6300,
+      "y": 14700,
+      "width": 400,
+      "height": 300,
+      "color": "#d946ef"
+    },
+    {
+      "id": "ia_vibecoding00",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/vibe-coding.md",
+      "x": 6300,
+      "y": 18060,
+      "width": 400,
+      "height": 300,
+      "color": "#d946ef"
+    },
+    {
+      "id": "ia_mcp000000000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/mcp.md",
+      "x": 6300,
+      "y": 16380,
+      "width": 400,
+      "height": 300,
+      "color": "#d946ef"
+    },
+    {
+      "id": "g_logicaymatematicadiscr",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/logica-y-matematica-discreta.md",
+      "x": 1300,
+      "y": -560,
+      "width": 400,
+      "height": 300,
+      "color": "#fde047"
+    },
+    {
+      "id": "g_algebralineal",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/algebra-lineal.md",
+      "x": 1300,
+      "y": 280,
+      "width": 400,
+      "height": 300,
+      "color": "#fde047"
+    },
+    {
+      "id": "g_calculoyoptimizacion",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/calculo-y-optimizacion.md",
+      "x": 1300,
+      "y": 1120,
+      "width": 400,
+      "height": 300,
+      "color": "#fde047"
+    },
+    {
+      "id": "g_probabilidad",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/probabilidad.md",
+      "x": 1300,
+      "y": 1960,
+      "width": 400,
+      "height": 300,
+      "color": "#fde047"
+    },
+    {
+      "id": "g_teoriadenumeros",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/teoria-de-numeros.md",
+      "x": 1300,
+      "y": 2800,
+      "width": 400,
+      "height": 300,
+      "color": "#facc15"
+    },
+    {
+      "id": "g_matematicasaplicadas",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/matematicas-aplicadas.md",
+      "x": 1300,
+      "y": 3640,
+      "width": 400,
+      "height": 300,
+      "color": "#fde047"
+    },
+    {
+      "id": "g_cifradosimetrico",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/cifrado-simetrico.md",
+      "x": -4400,
+      "y": 1580,
+      "width": 400,
+      "height": 300,
+      "color": "#facc15"
+    },
+    {
+      "id": "g_cifradoasimetrico",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/cifrado-asimetrico.md",
+      "x": -4400,
+      "y": 2420,
+      "width": 400,
+      "height": 300,
+      "color": "#facc15"
+    },
+    {
+      "id": "g_criptografiapostcuanti",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/criptografia-post-cuantica.md",
+      "x": -4400,
+      "y": 4100,
+      "width": 400,
+      "height": 300,
+      "color": "#facc15"
+    },
+    {
+      "id": "g_mecanicacuanticabasica",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/mecanica-cuantica-basica.md",
+      "x": -5100,
+      "y": 1580,
+      "width": 400,
+      "height": 300,
+      "color": "#c4b5fd"
+    },
+    {
+      "id": "g_qubitsypuertas",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/qubits-y-puertas.md",
+      "x": -5100,
+      "y": 2420,
+      "width": 400,
+      "height": 300,
+      "color": "#c4b5fd"
+    },
+    {
+      "id": "g_circuitosyalgoritmoscu",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/circuitos-y-algoritmos-cuanticos.md",
+      "x": -5100,
+      "y": 3260,
+      "width": 400,
+      "height": 300,
+      "color": "#c4b5fd"
+    },
+    {
+      "id": "g_hardwarecuantico",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/hardware-cuantico.md",
+      "x": -5100,
+      "y": 4100,
+      "width": 400,
+      "height": 300,
+      "color": "#c4b5fd"
+    },
+    {
+      "id": "g_triadacia",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/triada-cia.md",
+      "x": -5800,
+      "y": 1580,
+      "width": 400,
+      "height": 300,
+      "color": "#fca5a5"
+    },
+    {
+      "id": "g_gestionderiesgo",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/gestion-de-riesgo.md",
+      "x": -5800,
+      "y": 2420,
+      "width": 400,
+      "height": 300,
+      "color": "#fca5a5"
+    },
+    {
+      "id": "g_politicasycumplimiento",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/politicas-y-cumplimiento.md",
+      "x": -5800,
+      "y": 3260,
+      "width": 400,
+      "height": 300,
+      "color": "#fca5a5"
+    },
+    {
+      "id": "g_continuidaddenegocio",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/continuidad-de-negocio.md",
+      "x": -5800,
+      "y": 4100,
+      "width": 400,
+      "height": 300,
+      "color": "#fca5a5"
+    },
+    {
+      "id": "g_nivelessoc",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/niveles-soc.md",
+      "x": -6500,
+      "y": 7350,
+      "width": 400,
+      "height": 300,
+      "color": "#2563eb"
+    },
+    {
+      "id": "g_monitorizacionyalertas",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/monitorizacion-y-alertas.md",
+      "x": -6500,
+      "y": 8190,
+      "width": 400,
+      "height": 300,
+      "color": "#2563eb"
+    },
+    {
+      "id": "g_triajeeinvestigacion",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/triaje-e-investigacion.md",
+      "x": -6500,
+      "y": 9030,
+      "width": 400,
+      "height": 300,
+      "color": "#2563eb"
+    },
+    {
+      "id": "g_deteccionycasosdeuso",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/deteccion-y-casos-de-uso.md",
+      "x": -6500,
+      "y": 9870,
+      "width": 400,
+      "height": 300,
+      "color": "#2563eb"
+    },
+    {
+      "id": "g_defensaenprofundidad",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/defensa-en-profundidad.md",
+      "x": -7200,
+      "y": 7350,
+      "width": 400,
+      "height": 300,
+      "color": "#3b82f6"
+    },
+    {
+      "id": "g_detectionengineering",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/detection-engineering.md",
+      "x": -7200,
+      "y": 8190,
+      "width": 400,
+      "height": 300,
+      "color": "#3b82f6"
+    },
+    {
+      "id": "g_seguridadendpoint",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/seguridad-endpoint.md",
+      "x": -7200,
+      "y": 9030,
+      "width": 400,
+      "height": 300,
+      "color": "#3b82f6"
+    },
+    {
+      "id": "g_defensadered",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/defensa-de-red.md",
+      "x": -7200,
+      "y": 9870,
+      "width": 400,
+      "height": 300,
+      "color": "#3b82f6"
+    },
+    {
+      "id": "g_cadenadecustodia",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/cadena-de-custodia.md",
+      "x": -7900,
+      "y": 7350,
+      "width": 400,
+      "height": 300,
+      "color": "#f97316"
+    },
+    {
+      "id": "g_adquisiciondeevidencia",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/adquisicion-de-evidencia.md",
+      "x": -7900,
+      "y": 8190,
+      "width": 400,
+      "height": 300,
+      "color": "#f97316"
+    },
+    {
+      "id": "g_forensededisco",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/forense-de-disco.md",
+      "x": -7900,
+      "y": 9030,
+      "width": 400,
+      "height": 300,
+      "color": "#f97316"
+    },
+    {
+      "id": "g_forensedememoria",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/forense-de-memoria.md",
+      "x": -7900,
+      "y": 9870,
+      "width": 400,
+      "height": 300,
+      "color": "#f97316"
+    },
+    {
+      "id": "g_forensedered",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/forense-de-red.md",
+      "x": -7900,
+      "y": 10710,
+      "width": 400,
+      "height": 300,
+      "color": "#f97316"
+    },
+    {
+      "id": "g_informepericial",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/informe-pericial.md",
+      "x": -7900,
+      "y": 11550,
+      "width": 400,
+      "height": 300,
+      "color": "#f97316"
+    },
+    {
+      "id": "g_irpreparacion",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/ir-preparacion.md",
+      "x": -8600,
+      "y": 7350,
+      "width": 400,
+      "height": 300,
+      "color": "#fb923c"
+    },
+    {
+      "id": "g_irdeteccionyanalisis",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/ir-deteccion-y-analisis.md",
+      "x": -8600,
+      "y": 8190,
+      "width": 400,
+      "height": 300,
+      "color": "#fb923c"
+    },
+    {
+      "id": "g_ircontencionyerradicac",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/ir-contencion-y-erradicacion.md",
+      "x": -8600,
+      "y": 9030,
+      "width": 400,
+      "height": 300,
+      "color": "#fb923c"
+    },
+    {
+      "id": "g_irrecuperacion",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/ir-recuperacion.md",
+      "x": -8600,
+      "y": 9870,
+      "width": 400,
+      "height": 300,
+      "color": "#fb923c"
+    },
+    {
+      "id": "g_irlecccionesaprendidas",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/ir-lecciones-aprendidas.md",
+      "x": -8600,
+      "y": 10710,
+      "width": 400,
+      "height": 300,
+      "color": "#fb923c"
+    },
+    {
+      "id": "g_mitreattack",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/mitre-attack.md",
+      "x": -9300,
+      "y": 7350,
+      "width": 400,
+      "height": 300,
+      "color": "#a855f7"
+    },
+    {
+      "id": "g_emulaciondeadversarios",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/emulacion-de-adversarios.md",
+      "x": -9300,
+      "y": 8190,
+      "width": 400,
+      "height": 300,
+      "color": "#a855f7"
+    },
+    {
+      "id": "g_deteccioncomocodigo",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/deteccion-como-codigo.md",
+      "x": -9300,
+      "y": 9030,
+      "width": 400,
+      "height": 300,
+      "color": "#3b82f6"
+    },
+    {
+      "id": "g_validaciondecontroles",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/validacion-de-controles.md",
+      "x": -9180,
+      "y": 9870,
+      "width": 400,
+      "height": 300,
+      "color": "#a855f7"
+    },
+    {
+      "id": "g_psicologiadelapersuasi",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/psicologia-de-la-persuasion.md",
+      "x": -10000,
+      "y": 7350,
+      "width": 400,
+      "height": 300,
+      "color": "#fb7185"
+    },
+    {
+      "id": "g_osintparatargeting",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/osint-para-targeting.md",
+      "x": -10000,
+      "y": 8190,
+      "width": 400,
+      "height": 300,
+      "color": "#dc2626"
+    },
+    {
+      "id": "g_phishing",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/phishing.md",
+      "x": -10500,
+      "y": 9870,
+      "width": 400,
+      "height": 300,
+      "color": "#dc2626"
+    },
+    {
+      "id": "g_pretextingyvishing",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/pretexting-y-vishing.md",
+      "x": -10220,
+      "y": 10710,
+      "width": 400,
+      "height": 300,
+      "color": "#dc2626"
+    },
+    {
+      "id": "g_redteamplanificacion",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/red-team-planificacion.md",
+      "x": -10700,
+      "y": 1580,
+      "width": 400,
+      "height": 300,
+      "color": "#ef4444"
+    },
+    {
+      "id": "g_redteamemulacion",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/red-team-emulacion.md",
+      "x": -10700,
+      "y": 2420,
+      "width": 400,
+      "height": 300,
+      "color": "#ef4444"
+    },
+    {
+      "id": "g_rtredesactivedirectory",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/rt-redes-active-directory.md",
+      "x": -11400,
+      "y": 3260,
+      "width": 400,
+      "height": 300,
+      "color": "#ef4444"
+    },
+    {
+      "id": "g_rtredesmovimientolater",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/rt-redes-movimiento-lateral.md",
+      "x": -11400,
+      "y": 4100,
+      "width": 400,
+      "height": 300,
+      "color": "#ef4444"
+    },
+    {
+      "id": "g_rtwebexplotacionowasp",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/rt-web-explotacion-owasp.md",
+      "x": -12100,
+      "y": 3260,
+      "width": 400,
+      "height": 300,
+      "color": "#ef4444"
+    },
+    {
+      "id": "g_rtwebbypassauth",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/rt-web-bypass-auth.md",
+      "x": -12100,
+      "y": 4100,
+      "width": 400,
+      "height": 300,
+      "color": "#ef4444"
+    },
+    {
+      "id": "g_senalesysistemas",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/senales-y-sistemas.md",
+      "x": -12800,
+      "y": 1580,
+      "width": 400,
+      "height": 300,
+      "color": "#22d3ee"
+    },
+    {
+      "id": "g_mediosdetransmision",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/medios-de-transmision.md",
+      "x": -12800,
+      "y": 2420,
+      "width": 400,
+      "height": 300,
+      "color": "#22d3ee"
+    },
+    {
+      "id": "g_modulacionycodificacio",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/modulacion-y-codificacion.md",
+      "x": -12800,
+      "y": 3260,
+      "width": 400,
+      "height": 300,
+      "color": "#22d3ee"
+    },
+    {
+      "id": "g_redesmoviles",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/redes-moviles.md",
+      "x": -12800,
+      "y": 4100,
+      "width": 400,
+      "height": 300,
+      "color": "#22d3ee"
+    },
+    {
+      "id": "g_gestionusuariosypermis",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/gestion-usuarios-y-permisos.md",
+      "x": -13500,
+      "y": 1580,
+      "width": 400,
+      "height": 300,
+      "color": "#4ade80"
+    },
+    {
+      "id": "g_serviciosydemonios",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/servicios-y-demonios.md",
+      "x": -13500,
+      "y": 2420,
+      "width": 400,
+      "height": 300,
+      "color": "#4ade80"
+    },
+    {
+      "id": "g_backupsyalmacenamiento",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/backups-y-almacenamiento.md",
+      "x": -13500,
+      "y": 3260,
+      "width": 400,
+      "height": 300,
+      "color": "#4ade80"
+    },
+    {
+      "id": "g_monitorizaciondesistem",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/monitorizacion-de-sistemas.md",
+      "x": -13500,
+      "y": 4100,
+      "width": 400,
+      "height": 300,
+      "color": "#4ade80"
+    },
+    {
+      "id": "g_automatizacionansible",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/automatizacion-ansible.md",
+      "x": -13500,
+      "y": 4940,
+      "width": 400,
+      "height": 300,
+      "color": "#4ade80"
+    },
+    {
+      "id": "g_disenovisual",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/diseno-visual.md",
+      "x": -700,
+      "y": 12040,
+      "width": 400,
+      "height": 300,
+      "color": "#fda4af"
+    },
+    {
+      "id": "g_colorytipografia",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/color-y-tipografia.md",
+      "x": -700,
+      "y": 12880,
+      "width": 400,
+      "height": 300,
+      "color": "#fda4af"
+    },
+    {
+      "id": "g_uxresearch",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/ux-research.md",
+      "x": -700,
+      "y": 11200,
+      "width": 400,
+      "height": 300,
+      "color": "#fda4af"
+    },
+    {
+      "id": "g_prototipadofigma",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/prototipado-figma.md",
+      "x": -700,
+      "y": 13720,
+      "width": 400,
+      "height": 300,
+      "color": "#fda4af"
+    },
+    {
+      "id": "g_contextoyrag",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/contexto-y-rag.md",
+      "x": 6300,
+      "y": 15540,
+      "width": 400,
+      "height": 300,
+      "color": "#d946ef"
+    },
+    {
+      "id": "g_agentesia",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/agentes-ia.md",
+      "x": 6300,
+      "y": 17220,
+      "width": 400,
+      "height": 300,
+      "color": "#d946ef"
+    },
+    {
+      "id": "g_publicacionmovil",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/publicacion-movil.md",
+      "x": 5800,
+      "y": 7530,
+      "width": 400,
+      "height": 300,
+      "color": "#a3e635"
+    },
+    {
+      "id": "g_pentestingderedes",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/pentesting-de-redes.md",
+      "x": -5100,
+      "y": 9450,
+      "width": 400,
+      "height": 300,
+      "color": "#dc2626"
+    },
+    {
+      "id": "r_gitycontroldeversiones",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/git-y-control-de-versiones.md",
+      "x": -1250,
+      "y": 1960,
+      "width": 400,
+      "height": 300,
+      "color": "#c084fc"
+    },
+    {
+      "id": "r_eticaprofesionalyresponsabilidad",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/etica-profesional-y-responsabilidad.md",
+      "x": 1260,
+      "y": 5150,
+      "width": 400,
+      "height": 300,
+      "color": "#a78bfa"
+    },
+    {
+      "id": "r_teoriadelacomputacion",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/teoria-de-la-computacion.md",
+      "x": -220,
+      "y": 3640,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "r_sistemasoperativos2",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/sistemas-operativos-2.md",
+      "x": -650,
+      "y": 1120,
+      "width": 400,
+      "height": 300,
+      "color": "#818cf8"
+    },
+    {
+      "id": "r_ingenieriadedatos",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/ingenieria-de-datos.md",
+      "x": -1200,
+      "y": 5320,
+      "width": 400,
+      "height": 300,
+      "color": "#2dd4bf"
+    },
+    {
+      "id": "r_pipelinesetlelt",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/pipelines-etl-elt.md",
+      "x": -1200,
+      "y": 5990,
+      "width": 400,
+      "height": 300,
+      "color": "#2dd4bf"
+    },
+    {
+      "id": "r_ingestaystreaming",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/ingesta-y-streaming.md",
+      "x": -1700,
+      "y": 7170,
+      "width": 400,
+      "height": 300,
+      "color": "#2dd4bf"
+    },
+    {
+      "id": "r_orquestaciondedatos",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/orquestacion-de-datos.md",
+      "x": -1070,
+      "y": 7000,
+      "width": 400,
+      "height": 300,
+      "color": "#2dd4bf"
+    },
+    {
+      "id": "r_transformaciondbt",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/transformacion-dbt.md",
+      "x": -690,
+      "y": 7840,
+      "width": 400,
+      "height": 300,
+      "color": "#2dd4bf"
+    },
+    {
+      "id": "r_calidadygobiernodedatos",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/calidad-y-gobierno-de-datos.md",
+      "x": -880,
+      "y": 8680,
+      "width": 400,
+      "height": 300,
+      "color": "#2dd4bf"
+    },
+    {
+      "id": "r_lakehouseyformatos",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/lakehouse-y-formatos.md",
+      "x": -200,
+      "y": 13720,
+      "width": 400,
+      "height": 300,
+      "color": "#2dd4bf"
+    },
+    {
+      "id": "r_aprendizajenosupervisado",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/aprendizaje-no-supervisado.md",
+      "x": 1300,
+      "y": 9520,
+      "width": 400,
+      "height": 300,
+      "color": "#f472b6"
+    },
+    {
+      "id": "r_reinforcementlearning",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/reinforcement-learning.md",
+      "x": 2280,
+      "y": 9520,
+      "width": 400,
+      "height": 300,
+      "color": "#f472b6"
+    },
+    {
+      "id": "r_nlpclasico",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/nlp-clasico.md",
+      "x": 1300,
+      "y": 10360,
+      "width": 400,
+      "height": 300,
+      "color": "#f472b6"
+    },
+    {
+      "id": "r_visionporcomputador",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/vision-por-computador.md",
+      "x": 1300,
+      "y": 13720,
+      "width": 400,
+      "height": 300,
+      "color": "#f472b6"
+    },
+    {
+      "id": "r_mlops",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/mlops.md",
+      "x": 2300,
+      "y": 13720,
+      "width": 400,
+      "height": 300,
+      "color": "#c084fc"
+    },
+    {
+      "id": "r_eticayequidadenia",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/etica-y-equidad-en-ia.md",
+      "x": 2300,
+      "y": 8680,
+      "width": 400,
+      "height": 300,
+      "color": "#f472b6"
+    },
+    {
+      "id": "r_modeladodeamenazas",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/modelado-de-amenazas.md",
+      "x": -3200,
+      "y": 4310,
+      "width": 400,
+      "height": 300,
+      "color": "#f87171"
+    },
+    {
+      "id": "r_cloudsecurity",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/cloud-security.md",
+      "x": -3120,
+      "y": 5990,
+      "width": 400,
+      "height": 300,
+      "color": "#c084fc"
+    },
+    {
+      "id": "r_gestiondeidentidadesiam",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/gestion-de-identidades-iam.md",
+      "x": -3700,
+      "y": 4480,
+      "width": 400,
+      "height": 300,
+      "color": "#f87171"
+    },
+    {
+      "id": "r_privacidadyprotecciondedatos",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/privacidad-y-proteccion-de-datos.md",
+      "x": -5800,
+      "y": 5780,
+      "width": 400,
+      "height": 300,
+      "color": "#f87171"
+    },
+    {
+      "id": "r_seguridadicsot",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/seguridad-ics-ot.md",
+      "x": -200,
+      "y": 8010,
+      "width": 400,
+      "height": 300,
+      "color": "#f59e0b"
+    },
+    {
+      "id": "r_mobilesecurity",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/mobile-security.md",
+      "x": -1100,
+      "y": 10530,
+      "width": 400,
+      "height": 300,
+      "color": "#f87171"
+    },
+    {
+      "id": "r_pretextingyelicitacion",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/pretexting-y-elicitacion.md",
+      "x": -10000,
+      "y": 9030,
+      "width": 400,
+      "height": 300,
+      "color": "#dc2626"
+    },
+    {
+      "id": "r_vectoresdeingenieriasocial",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/vectores-de-ingenieria-social.md",
+      "x": -10800,
+      "y": 10710,
+      "width": 400,
+      "height": 300,
+      "color": "#dc2626"
+    },
+    {
+      "id": "r_operacionesdeinfluenciaydesinformacion",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/operaciones-de-influencia-y-desinformacion.md",
+      "x": -9780,
+      "y": 10710,
+      "width": 400,
+      "height": 300,
+      "color": "#fb7185"
+    },
+    {
+      "id": "r_concienciacionydefensahumana",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/concienciacion-y-defensa-humana.md",
+      "x": -9200,
+      "y": 10540,
+      "width": 400,
+      "height": 300,
+      "color": "#3b82f6"
+    },
+    {
+      "id": "r_ciclodeinteligencia",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/ciclo-de-inteligencia.md",
+      "x": -4200,
+      "y": 6160,
+      "width": 400,
+      "height": 300,
+      "color": "#f87171"
+    },
+    {
+      "id": "r_osinttecnicasyherramientas",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/osint-tecnicas-y-herramientas.md",
+      "x": -4200,
+      "y": 7000,
+      "width": 400,
+      "height": 300,
+      "color": "#dc2626"
+    },
+    {
+      "id": "r_ctinivelesyciclo",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/cti-niveles-y-ciclo.md",
+      "x": -2700,
+      "y": 9680,
+      "width": 400,
+      "height": 300,
+      "color": "#3b82f6"
+    },
+    {
+      "id": "r_modelosdeanalisisdeintrusiones",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/modelos-de-analisis-de-intrusiones.md",
+      "x": -3200,
+      "y": 10360,
+      "width": 400,
+      "height": 300,
+      "color": "#3b82f6"
+    },
+    {
+      "id": "r_intercambiodeinteligencia",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/intercambio-de-inteligencia.md",
+      "x": -2700,
+      "y": 10020,
+      "width": 400,
+      "height": 300,
+      "color": "#3b82f6"
+    },
+    {
+      "id": "r_atribucionycontrainteligencia",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/atribucion-y-contrainteligencia.md",
+      "x": -3200,
+      "y": 11200,
+      "width": 400,
+      "height": 300,
+      "color": "#f87171"
+    },
+    {
+      "id": "r_aritmeticadecomputadores",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/aritmetica-de-computadores.md",
+      "x": 4100,
+      "y": 1960,
+      "width": 400,
+      "height": 300,
+      "color": "#fbbf24"
+    },
+    {
+      "id": "r_logicasecuencialyfsm",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/logica-secuencial-y-fsm.md",
+      "x": 4100,
+      "y": 2800,
+      "width": 400,
+      "height": 300,
+      "color": "#fbbf24"
+    },
+    {
+      "id": "r_organizaciondecomputadores",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/organizacion-de-computadores.md",
+      "x": 4100,
+      "y": 3640,
+      "width": 400,
+      "height": 300,
+      "color": "#fbbf24"
+    },
+    {
+      "id": "r_arquitecturaavanzada",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/arquitectura-avanzada.md",
+      "x": 4100,
+      "y": 5140,
+      "width": 400,
+      "height": 300,
+      "color": "#fbbf24"
+    },
+    {
+      "id": "r_arquitecturasparalelasygpu",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/arquitecturas-paralelas-y-gpu.md",
+      "x": 4100,
+      "y": 6510,
+      "width": 400,
+      "height": 300,
+      "color": "#fbbf24"
+    },
+    {
+      "id": "r_perifericosybusesembebidos",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/perifericos-y-buses-embebidos.md",
+      "x": 300,
+      "y": 3640,
+      "width": 400,
+      "height": 300,
+      "color": "#f59e0b"
+    },
+    {
+      "id": "r_bajoconsumoytiemporeal",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/bajo-consumo-y-tiempo-real.md",
+      "x": 300,
+      "y": 5150,
+      "width": 400,
+      "height": 300,
+      "color": "#f59e0b"
+    },
+    {
+      "id": "r_verificacionytiminghdl",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/verificacion-y-timing-hdl.md",
+      "x": 800,
+      "y": 2630,
+      "width": 400,
+      "height": 300,
+      "color": "#fbbf24"
+    },
+    {
+      "id": "r_disenosocyhls",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/diseno-soc-y-hls.md",
+      "x": 800,
+      "y": 3640,
+      "width": 400,
+      "height": 300,
+      "color": "#fbbf24"
+    },
+    {
+      "id": "r_hardwaresecurity",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/hardware-security.md",
+      "x": 300,
+      "y": 7170,
+      "width": 400,
+      "height": 300,
+      "color": "#facc15"
+    },
+    {
+      "id": "r_supplychainsecurity",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/supply-chain-security.md",
+      "x": 220,
+      "y": 11190,
+      "width": 400,
+      "height": 300,
+      "color": "#c084fc"
+    },
+    {
+      "id": "r_observabilidadotel",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/observabilidad-otel.md",
+      "x": -2200,
+      "y": 7670,
+      "width": 400,
+      "height": 300,
+      "color": "#c084fc"
+    },
+    {
+      "id": "r_zerotrust",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/zero-trust.md",
+      "x": -2700,
+      "y": 6330,
+      "width": 400,
+      "height": 300,
+      "color": "#60a5fa"
+    },
+    {
+      "id": "r_ebpfycilium",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/ebpf-y-cilium.md",
+      "x": -2200,
+      "y": 5990,
+      "width": 400,
+      "height": 300,
+      "color": "#c084fc"
+    },
+    {
+      "id": "r_wasmserverside",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/wasm-server-side.md",
+      "x": -1280,
+      "y": 4480,
+      "width": 400,
+      "height": 300,
+      "color": "#c084fc"
+    },
+    {
+      "id": "r_complejidadesencialvsaccidental",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/complejidad-esencial-vs-accidental.md",
+      "x": 800,
+      "y": 5320,
+      "width": 400,
+      "height": 300,
+      "color": "#a78bfa"
+    },
+    {
+      "id": "r_modularidadacoplamientoycohesion",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/modularidad-acoplamiento-y-cohesion.md",
+      "x": 800,
+      "y": 5990,
+      "width": 400,
+      "height": 300,
+      "color": "#a78bfa"
+    },
+    {
+      "id": "r_disenodesistemas",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/diseno-de-sistemas.md",
+      "x": 1730,
+      "y": 5320,
+      "width": 400,
+      "height": 300,
+      "color": "#a78bfa"
+    },
+    {
+      "id": "r_metricasdeentregadora",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/metricas-de-entrega-dora.md",
+      "x": 220,
+      "y": 12220,
+      "width": 400,
+      "height": 300,
+      "color": "#c084fc"
+    },
+    {
+      "id": "r_fiabilidadyresiliencia",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/fiabilidad-y-resiliencia.md",
+      "x": -1130,
+      "y": 7840,
+      "width": 400,
+      "height": 300,
+      "color": "#c084fc"
+    },
+    {
+      "id": "r_comunicaciontecnicayescritura",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/comunicacion-tecnica-y-escritura.md",
+      "x": -200,
+      "y": 5490,
+      "width": 400,
+      "height": 300,
+      "color": "#a78bfa"
+    },
+    {
+      "id": "r_aiengineeringllmops",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/ai-engineering-llmops.md",
+      "x": 1800,
+      "y": 15400,
+      "width": 400,
+      "height": 300,
+      "color": "#c084fc"
+    },
+    {
+      "id": "r_evaluaciondellms",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/evaluacion-de-llms.md",
+      "x": 1300,
+      "y": 16240,
+      "width": 400,
+      "height": 300,
+      "color": "#f472b6"
+    },
+    {
+      "id": "r_finetuningllms",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/fine-tuning-llms.md",
+      "x": 2300,
+      "y": 16240,
+      "width": 400,
+      "height": 300,
+      "color": "#f472b6"
+    },
+    {
+      "id": "r_aisafetyyetica",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/ai-safety-y-etica.md",
+      "x": 1300,
+      "y": 17080,
+      "width": 400,
+      "height": 300,
+      "color": "#f472b6"
+    },
+    {
+      "id": "r_ragavanzadoyvectordb",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/rag-avanzado-y-vector-db.md",
+      "x": 5800,
+      "y": 16380,
+      "width": 400,
+      "height": 300,
+      "color": "#f472b6"
+    },
+    {
+      "id": "r_seguridaddeagentesllm",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/seguridad-de-agentes-llm.md",
+      "x": 5800,
+      "y": 18060,
+      "width": 400,
+      "height": 300,
+      "color": "#e879f9"
+    },
+    {
+      "id": "r_paradigmasdeprogramacion",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/paradigmas-de-programacion.md",
+      "x": 1400,
+      "y": 4480,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "r_sistemasdetipos",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/sistemas-de-tipos.md",
+      "x": 1290,
+      "y": 5490,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "r_estructurasdedatosavanzadas",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/estructuras-de-datos-avanzadas.md",
+      "x": -700,
+      "y": 3640,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "r_programacionorientadaaobjetos",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/programacion-orientada-a-objetos.md",
+      "x": 300,
+      "y": 5490,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "r_sistemasdistribuidos",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/sistemas-distribuidos.md",
+      "x": 1380,
+      "y": 7170,
+      "width": 400,
+      "height": 300,
+      "color": "#a78bfa"
+    },
+    {
+      "id": "r_disenodeapis",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/diseno-de-apis.md",
+      "x": 2170,
+      "y": 5320,
+      "width": 400,
+      "height": 300,
+      "color": "#a78bfa"
+    },
+    {
+      "id": "r_modeladodedominioddd",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/modelado-de-dominio-ddd.md",
+      "x": 1950,
+      "y": 6160,
+      "width": 400,
+      "height": 300,
+      "color": "#a78bfa"
+    },
+    {
+      "id": "r_refactoringydeudatecnica",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/refactoring-y-deuda-tecnica.md",
+      "x": 300,
+      "y": 5990,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "r_accesibilidada11y",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/accesibilidad-a11y.md",
+      "x": -2550,
+      "y": 12040,
+      "width": 400,
+      "height": 300,
+      "color": "#fda4af"
+    },
+    {
+      "id": "r_rendimientoweb",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/rendimiento-web.md",
+      "x": -2000,
+      "y": 11200,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "r_ssrssg",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/ssr-ssg.md",
+      "x": -2000,
+      "y": 10360,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "r_statemanagement",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/state-management.md",
+      "x": -2550,
+      "y": 10370,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "r_responsivedesign",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/responsive-design.md",
+      "x": 4160,
+      "y": 6170,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "r_testingfrontendye2e",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/testing-frontend-y-e2e.md",
+      "x": -2000,
+      "y": 12040,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "r_owasp",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/owasp.md",
+      "x": -1200,
+      "y": 6330,
+      "width": 400,
+      "height": 300,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "r_disenoexperimentalycausalidad",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/diseno-experimental-y-causalidad.md",
+      "x": 800,
+      "y": 12040,
+      "width": 400,
+      "height": 300,
+      "color": "#34d399"
+    },
+    {
+      "id": "r_teoriadelainformacion",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/teoria-de-la-informacion.md",
+      "x": 1800,
+      "y": 2800,
+      "width": 400,
+      "height": 300,
+      "color": "#facc15"
+    },
+    {
+      "id": "r_pensamientocomputacional",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/pensamiento-computacional.md",
+      "x": -900,
+      "y": -2050,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "r_arquitecturayorganizaciondeequipos",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/arquitectura-y-organizacion-de-equipos.md",
+      "x": -220,
+      "y": 12040,
+      "width": 400,
+      "height": 300,
+      "color": "#c084fc"
+    },
+    {
+      "id": "r_estimacionygestiondeincertidumbre",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/estimacion-y-gestion-de-incertidumbre.md",
+      "x": 1950,
+      "y": 4480,
+      "width": 400,
+      "height": 300,
+      "color": "#a78bfa"
+    },
+    {
+      "id": "r_rustsistemas",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/rust-sistemas.md",
+      "x": 3180,
+      "y": 8010,
+      "width": 400,
+      "height": 300,
+      "color": "#8b95ff"
+    },
+    {
+      "id": "grcgobiernod0000",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/gobierno-de-ti.md",
+      "x": -5800,
+      "y": 6300,
+      "width": 400,
+      "height": 300
+    },
+    {
+      "id": "grcgestionde0001",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/gestion-de-riesgos.md",
+      "x": -5100,
+      "y": 6300,
+      "width": 400,
+      "height": 300
+    },
+    {
+      "id": "grcclasifica0002",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/clasificacion-y-manejo-de-la-informacion.md",
+      "x": -5800,
+      "y": 7140,
+      "width": 400,
+      "height": 300
+    },
+    {
+      "id": "grcmarcosnor0003",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/marcos-normativos-y-estandares.md",
+      "x": -5100,
+      "y": 7140,
+      "width": 400,
+      "height": 300
+    },
+    {
+      "id": "grcauditoria0004",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/auditoria-y-controles.md",
+      "x": -5800,
+      "y": 7980,
+      "width": 400,
+      "height": 300
+    },
+    {
+      "id": "grcrgpdymarc0005",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/rgpd-y-marco-legal-de-datos.md",
+      "x": -5100,
+      "y": 7980,
+      "width": 400,
+      "height": 300
+    },
+    {
+      "id": "grcprivacida0006",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/privacidad-por-diseno.md",
+      "x": -5800,
+      "y": 8820,
+      "width": 400,
+      "height": 300
+    },
+    {
+      "id": "grcdidactica0007",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/didactica-de-la-programacion.md",
+      "x": -5100,
+      "y": 8820,
+      "width": 400,
+      "height": 300
+    },
+    {
+      "id": "grccomunicac0008",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/comunicacion-tecnica-y-divulgacion.md",
+      "x": -5800,
+      "y": 9660,
+      "width": 400,
+      "height": 300
+    },
+    {
+      "id": "grcmentoriay0009",
+      "type": "file",
+      "file": "Camara/Contenido/cs-roadmap/nodos/mentoria-y-code-review-formativo.md",
+      "x": -5800,
+      "y": 10500,
+      "width": 400,
+      "height": 300
+    }
+  ],
+  "edges": [
+    {
+      "id": "e001arqbool",
+      "fromNode": "afc034e71a76b118",
+      "fromSide": "bottom",
+      "toNode": "61b03a9040004588",
+      "toSide": "top",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "e002boolso",
+      "fromNode": "61b03a9040004588",
+      "fromSide": "bottom",
+      "toNode": "1a2b3c4d5e6f7a8b",
+      "toSide": "top",
+      "color": "#818cf8"
+    },
+    {
+      "id": "e003sobash",
+      "fromNode": "1a2b3c4d5e6f7a8b",
+      "fromSide": "bottom",
+      "toNode": "sa01bash00000000",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "e004soredes",
+      "fromNode": "1a2b3c4d5e6f7a8b",
+      "fromSide": "bottom",
+      "toNode": "62225ab2160e4562",
+      "toSide": "top",
+      "color": "#60a5fa"
+    },
+    {
+      "id": "e005sopf",
+      "fromNode": "1a2b3c4d5e6f7a8b",
+      "fromSide": "bottom",
+      "toNode": "fba5d75a75afa5ac",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "e006bashadmin",
+      "fromNode": "sa01bash00000000",
+      "fromSide": "bottom",
+      "toNode": "sa02adminlinux00",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "e007adminproc",
+      "fromNode": "sa02adminlinux00",
+      "fromSide": "bottom",
+      "toNode": "sa03procesos0000",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "e008procvirt",
+      "fromNode": "sa03procesos0000",
+      "fromSide": "bottom",
+      "toNode": "sa04virtualizaci",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "e009virtcont",
+      "fromNode": "sa04virtualizaci",
+      "fromSide": "bottom",
+      "toNode": "sa05contenedores",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "e010contk8s",
+      "fromNode": "sa05contenedores",
+      "fromSide": "bottom",
+      "toNode": "sa06kubernetes00",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "e011k8siac",
+      "fromNode": "sa06kubernetes00",
+      "fromSide": "bottom",
+      "toNode": "sa07iac000000000",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "e012iaccloud",
+      "fromNode": "sa07iac000000000",
+      "fromSide": "bottom",
+      "toNode": "sa08cloudsre0000",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "e014redesciber",
+      "fromNode": "62225ab2160e4562",
+      "fromSide": "bottom",
+      "toNode": "cb01ciber1000000",
+      "toSide": "top",
+      "color": "#60a5fa"
+    },
+    {
+      "id": "e019dnswifi",
+      "fromNode": "nw05dns000000000",
+      "fromSide": "bottom",
+      "toNode": "nw06wifi00000000",
+      "toSide": "top",
+      "color": "#60a5fa"
+    },
+    {
+      "id": "e020wififw",
+      "fromNode": "nw06wifi00000000",
+      "fromSide": "bottom",
+      "toNode": "nw07firewalls000",
+      "toSide": "top",
+      "color": "#60a5fa"
+    },
+    {
+      "id": "e021fwvpn",
+      "fromNode": "nw07firewalls000",
+      "fromSide": "bottom",
+      "toNode": "nw08vpns00000000",
+      "toSide": "top",
+      "color": "#60a5fa"
+    },
+    {
+      "id": "e022vpnsdn",
+      "fromNode": "nw08vpns00000000",
+      "fromSide": "bottom",
+      "toNode": "nw09sdn000000000",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "e023ciberkripto",
+      "fromNode": "cb01ciber1000000",
+      "fromSide": "bottom",
+      "toNode": "cb02crypto100000",
+      "toSide": "top",
+      "color": "#facc15"
+    },
+    {
+      "id": "e024cryptoseg",
+      "fromNode": "cb02crypto100000",
+      "fromSide": "bottom",
+      "toNode": "cb03segsistemas0",
+      "toSide": "top",
+      "color": "#818cf8"
+    },
+    {
+      "id": "e025segsiseg",
+      "fromNode": "cb03segsistemas0",
+      "fromSide": "bottom",
+      "toNode": "cb04segredes0000",
+      "toSide": "top",
+      "color": "#60a5fa"
+    },
+    {
+      "id": "e026segsisens",
+      "fromNode": "cb03segsistemas0",
+      "fromSide": "bottom",
+      "toNode": "rv01ensamblador0",
+      "toSide": "top",
+      "color": "#f87171"
+    },
+    {
+      "id": "e027segredhard",
+      "fromNode": "cb04segredes0000",
+      "fromSide": "bottom",
+      "toNode": "cb05hardening000",
+      "toSide": "top",
+      "color": "#818cf8"
+    },
+    {
+      "id": "e028segredosint",
+      "fromNode": "cb04segredes0000",
+      "fromSide": "bottom",
+      "toNode": "of01osint0000000",
+      "toSide": "top",
+      "color": "#dc2626"
+    },
+    {
+      "id": "e029hardlog",
+      "fromNode": "cb05hardening000",
+      "fromSide": "bottom",
+      "toNode": "cb06logging0bt00",
+      "toSide": "top",
+      "color": "#f87171"
+    },
+    {
+      "id": "e030logsiem",
+      "fromNode": "cb06logging0bt00",
+      "fromSide": "bottom",
+      "toNode": "cb07siem00000000",
+      "toSide": "top",
+      "color": "#2563eb"
+    },
+    {
+      "id": "e031siemids",
+      "fromNode": "cb07siem00000000",
+      "fromSide": "bottom",
+      "toNode": "cb08idsips000000",
+      "toSide": "top",
+      "color": "#60a5fa"
+    },
+    {
+      "id": "e032idsthreat",
+      "fromNode": "cb08idsips000000",
+      "fromSide": "bottom",
+      "toNode": "cb09threatintel0",
+      "toSide": "top",
+      "color": "#f87171"
+    },
+    {
+      "id": "e033threatir",
+      "fromNode": "cb09threatintel0",
+      "fromSide": "bottom",
+      "toNode": "cb10ir0000000000",
+      "toSide": "top",
+      "color": "#fb923c"
+    },
+    {
+      "id": "e034irforense",
+      "fromNode": "cb10ir0000000000",
+      "fromSide": "bottom",
+      "toNode": "cb11forense00000",
+      "toSide": "top",
+      "color": "#f97316"
+    },
+    {
+      "id": "e035forensthunt",
+      "fromNode": "cb11forense00000",
+      "fromSide": "bottom",
+      "toNode": "cb12threathunt00",
+      "toSide": "top",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "e036ensformat",
+      "fromNode": "rv01ensamblador0",
+      "fromSide": "bottom",
+      "toNode": "rv02formatoejec0",
+      "toSide": "top",
+      "color": "#f87171"
+    },
+    {
+      "id": "e037formatdebug",
+      "fromNode": "rv02formatoejec0",
+      "fromSide": "bottom",
+      "toNode": "rv03debuggers000",
+      "toSide": "top",
+      "color": "#f87171"
+    },
+    {
+      "id": "e038debuganaest",
+      "fromNode": "rv03debuggers000",
+      "fromSide": "bottom",
+      "toNode": "rv04analisisesta",
+      "toSide": "top",
+      "color": "#f87171"
+    },
+    {
+      "id": "e039anaestanadi",
+      "fromNode": "rv04analisisesta",
+      "fromSide": "bottom",
+      "toNode": "rv05analisisdina",
+      "toSide": "top",
+      "color": "#f87171"
+    },
+    {
+      "id": "e040anadianamal",
+      "fromNode": "rv05analisisdina",
+      "fromSide": "bottom",
+      "toNode": "rv06analisismalw",
+      "toSide": "top",
+      "color": "#f87171"
+    },
+    {
+      "id": "e041anamalexp",
+      "fromNode": "rv06analisismalw",
+      "fromSide": "bottom",
+      "toNode": "rv07desarrolloex",
+      "toSide": "top",
+      "color": "#f87171"
+    },
+    {
+      "id": "e042osintescan",
+      "fromNode": "of01osint0000000",
+      "fromSide": "bottom",
+      "toNode": "of02escaneo00000",
+      "toSide": "top",
+      "color": "#dc2626"
+    },
+    {
+      "id": "e043escanwebhack",
+      "fromNode": "of02escaneo00000",
+      "fromSide": "bottom",
+      "toNode": "of03webhacking00",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "e044webhackpriv",
+      "fromNode": "of03webhacking00",
+      "fromSide": "bottom",
+      "toNode": "of04privesc00000",
+      "toSide": "top",
+      "color": "#818cf8"
+    },
+    {
+      "id": "e045privpost",
+      "fromNode": "of04privesc00000",
+      "fromSide": "bottom",
+      "toNode": "of05postexploit0",
+      "toSide": "top",
+      "color": "#dc2626"
+    },
+    {
+      "id": "e046postc2",
+      "fromNode": "of05postexploit0",
+      "fromSide": "bottom",
+      "toNode": "of06c2redteam000",
+      "toSide": "top",
+      "color": "#ef4444"
+    },
+    {
+      "id": "e047pfclang",
+      "fromNode": "fba5d75a75afa5ac",
+      "fromSide": "bottom",
+      "toNode": "f76c54aefc93f716",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "e050algobd",
+      "fromNode": "2b3c4d5e6f7a8b9c",
+      "fromSide": "bottom",
+      "toNode": "pr02bdrelacional",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "e051algopy",
+      "fromNode": "2b3c4d5e6f7a8b9c",
+      "fromSide": "bottom",
+      "toNode": "5e6f7a8b9c0d1e2f",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "e052algosw",
+      "fromNode": "2b3c4d5e6f7a8b9c",
+      "fromSide": "bottom",
+      "toNode": "6f7a8b9c0d1e2f3a",
+      "toSide": "top",
+      "color": "#a78bfa"
+    },
+    {
+      "id": "e054patconc",
+      "fromNode": "sw01patrones0000",
+      "fromSide": "bottom",
+      "toNode": "sw02concurrencia",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "e055concgo",
+      "fromNode": "sw02concurrencia",
+      "fromSide": "bottom",
+      "toNode": "4b4c17c6bb8c0ec0",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "e056pytest",
+      "fromNode": "5e6f7a8b9c0d1e2f",
+      "fromSide": "bottom",
+      "toNode": "pr03testing00000",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "e057testweb",
+      "fromNode": "pr03testing00000",
+      "fromSide": "bottom",
+      "toNode": "8b9c0d1e2f3a4b5c",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "e058testds",
+      "fromNode": "pr03testing00000",
+      "fromSide": "bottom",
+      "toNode": "9c0d1e2f3a4b5c6d",
+      "toSide": "top",
+      "color": "#34d399"
+    },
+    {
+      "id": "e059testgd",
+      "fromNode": "pr03testing00000",
+      "fromSide": "bottom",
+      "toNode": "0d1e2f3a4b5c6d7e",
+      "toSide": "top",
+      "color": "#fb923c"
+    },
+    {
+      "id": "e060webhttp",
+      "fromNode": "8b9c0d1e2f3a4b5c",
+      "fromSide": "bottom",
+      "toNode": "we01httpprotocol",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "e061httpjs",
+      "fromNode": "we01httpprotocol",
+      "fromSide": "bottom",
+      "toNode": "we02jsavanzado00",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "e062httpapis",
+      "fromNode": "we01httpprotocol",
+      "fromSide": "bottom",
+      "toNode": "we06apisrest0000",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "e063jsts",
+      "fromNode": "we02jsavanzado00",
+      "fromSide": "bottom",
+      "toNode": "we03typescript00",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "e064tsfw",
+      "fromNode": "we03typescript00",
+      "fromSide": "bottom",
+      "toNode": "we04frameworks00",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "e065fwbuild",
+      "fromNode": "we04frameworks00",
+      "fromSide": "bottom",
+      "toNode": "we05buildtooling",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "e066buildfront",
+      "fromNode": "we05buildtooling",
+      "fromSide": "bottom",
+      "toNode": "1e2f3a4b5c6d7e8f",
+      "toSide": "top",
+      "color": "#fda4af"
+    },
+    {
+      "id": "e067apisback",
+      "fromNode": "we06apisrest0000",
+      "fromSide": "bottom",
+      "toNode": "2f3a4b5c6d7e8f9a",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "e068backauth",
+      "fromNode": "2f3a4b5c6d7e8f9a",
+      "fromSide": "bottom",
+      "toNode": "we07authweb00000",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "e069authcicd",
+      "fromNode": "we07authweb00000",
+      "fromSide": "bottom",
+      "toNode": "we08cicd00000000",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "e070cicdmicro",
+      "fromNode": "we08cicd00000000",
+      "fromSide": "bottom",
+      "toNode": "we09microservici",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "e071dsmatdat",
+      "fromNode": "9c0d1e2f3a4b5c6d",
+      "fromSide": "bottom",
+      "toNode": "ds01matdatos0000",
+      "toSide": "top",
+      "color": "#34d399"
+    },
+    {
+      "id": "e072dsmatml",
+      "fromNode": "9c0d1e2f3a4b5c6d",
+      "fromSide": "bottom",
+      "toNode": "ml00matml0000000",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "e075npdsql",
+      "fromNode": "ds03numpypandas0",
+      "fromSide": "bottom",
+      "toNode": "ds04sqlanalisis0",
+      "toSide": "top",
+      "color": "#34d399"
+    },
+    {
+      "id": "e076sqllimp",
+      "fromNode": "ds04sqlanalisis0",
+      "fromSide": "bottom",
+      "toNode": "ds05limpieza0000",
+      "toSide": "top",
+      "color": "#34d399"
+    },
+    {
+      "id": "e078vismod",
+      "fromNode": "ds06visualizacio",
+      "fromSide": "bottom",
+      "toNode": "ds07modeladoesta",
+      "toSide": "top",
+      "color": "#34d399"
+    },
+    {
+      "id": "e079modbd",
+      "fromNode": "ds07modeladoesta",
+      "fromSide": "bottom",
+      "toNode": "ds08bigdata00000",
+      "toSide": "top",
+      "color": "#34d399"
+    },
+    {
+      "id": "e080bdcom",
+      "fromNode": "ds08bigdata00000",
+      "fromSide": "bottom",
+      "toNode": "ds09comunicacion",
+      "toSide": "top",
+      "color": "#34d399"
+    },
+    {
+      "id": "e081matmlml",
+      "fromNode": "ml00matml0000000",
+      "fromSide": "bottom",
+      "toNode": "3a4b5c6d7e8f9a0b",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "e082mlclas",
+      "fromNode": "3a4b5c6d7e8f9a0b",
+      "fromSide": "bottom",
+      "toNode": "ml01mlclasico000",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "e083clasmet",
+      "fromNode": "ml01mlclasico000",
+      "fromSide": "bottom",
+      "toNode": "ml02metricas0000",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "e084metfe",
+      "fromNode": "ml02metricas0000",
+      "fromSide": "bottom",
+      "toNode": "ml03featureeng00",
+      "toSide": "top",
+      "color": "#34d399"
+    },
+    {
+      "id": "e085fearb",
+      "fromNode": "ml03featureeng00",
+      "fromSide": "bottom",
+      "toNode": "ml04arboles00000",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "e086arbrn",
+      "fromNode": "ml04arboles00000",
+      "fromSide": "bottom",
+      "toNode": "ml05rn100000000",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "e087rndl",
+      "fromNode": "ml05rn100000000",
+      "fromSide": "bottom",
+      "toNode": "ml06deeplearning",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "e088dltrans",
+      "fromNode": "ml06deeplearning",
+      "fromSide": "bottom",
+      "toNode": "ml07transformers",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "e089transia",
+      "fromNode": "ml07transformers",
+      "fromSide": "bottom",
+      "toNode": "5c6d7e8f9a0b1c2d",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "e090gdgdav",
+      "fromNode": "0d1e2f3a4b5c6d7e",
+      "fromSide": "bottom",
+      "toNode": "4b5c6d7e8f9a0b1c",
+      "toSide": "top",
+      "color": "#fb923c"
+    },
+    {
+      "id": "e091boolele",
+      "fromNode": "61b03a9040004588",
+      "fromSide": "bottom",
+      "toNode": "hw01electronica",
+      "toSide": "top",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "e092elecirc",
+      "fromNode": "hw01electronica",
+      "fromSide": "bottom",
+      "toNode": "hw02circdig0000",
+      "toSide": "top",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "e093circmicro",
+      "fromNode": "hw02circdig0000",
+      "fromSide": "bottom",
+      "toNode": "hw03microcontrol",
+      "toSide": "top",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "e094circfpga",
+      "fromNode": "hw02circdig0000",
+      "fromSide": "bottom",
+      "toNode": "hw04fpgahdl00000",
+      "toSide": "top",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "e095microemb",
+      "fromNode": "hw03microcontrol",
+      "fromSide": "bottom",
+      "toNode": "hw05embeddedc000",
+      "toSide": "top",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "x_61b03a9040004588_g_logicaymatematicadi",
+      "fromNode": "61b03a9040004588",
+      "fromSide": "bottom",
+      "toNode": "g_logicaymatematicadiscr",
+      "toSide": "top",
+      "color": "#fde047"
+    },
+    {
+      "id": "x_g_logicaymatematicadiscr_g_algebraline",
+      "fromNode": "g_logicaymatematicadiscr",
+      "fromSide": "bottom",
+      "toNode": "g_algebralineal",
+      "toSide": "top",
+      "color": "#fde047"
+    },
+    {
+      "id": "x_g_algebralineal_g_calculoyoptimizacion",
+      "fromNode": "g_algebralineal",
+      "fromSide": "bottom",
+      "toNode": "g_calculoyoptimizacion",
+      "toSide": "top",
+      "color": "#fde047"
+    },
+    {
+      "id": "x_g_calculoyoptimizacion_g_probabilidad",
+      "fromNode": "g_calculoyoptimizacion",
+      "fromSide": "bottom",
+      "toNode": "g_probabilidad",
+      "toSide": "top",
+      "color": "#fde047"
+    },
+    {
+      "id": "x_g_probabilidad_g_teoriadenumeros",
+      "fromNode": "g_probabilidad",
+      "fromSide": "bottom",
+      "toNode": "g_teoriadenumeros",
+      "toSide": "top",
+      "color": "#facc15"
+    },
+    {
+      "id": "x_g_teoriadenumeros_g_matematicasaplicad",
+      "fromNode": "g_teoriadenumeros",
+      "fromSide": "bottom",
+      "toNode": "g_matematicasaplicadas",
+      "toSide": "top",
+      "color": "#fde047"
+    },
+    {
+      "id": "x_g_probabilidad_ds02estinf000000",
+      "fromNode": "g_probabilidad",
+      "fromSide": "bottom",
+      "toNode": "ds02estinf000000",
+      "toSide": "top",
+      "color": "#34d399"
+    },
+    {
+      "id": "x_g_algebralineal_ml00matml0000000",
+      "fromNode": "g_algebralineal",
+      "fromSide": "bottom",
+      "toNode": "ml00matml0000000",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "x_g_matematicasaplicadas_ds01matdatos000",
+      "fromNode": "g_matematicasaplicadas",
+      "fromSide": "bottom",
+      "toNode": "ds01matdatos0000",
+      "toSide": "top",
+      "color": "#34d399"
+    },
+    {
+      "id": "x_g_teoriadenumeros_cb02crypto100000",
+      "fromNode": "g_teoriadenumeros",
+      "fromSide": "bottom",
+      "toNode": "cb02crypto100000",
+      "toSide": "top",
+      "color": "#facc15"
+    },
+    {
+      "id": "x_cb02crypto100000_g_cifradosimetrico",
+      "fromNode": "cb02crypto100000",
+      "fromSide": "bottom",
+      "toNode": "g_cifradosimetrico",
+      "toSide": "top",
+      "color": "#facc15"
+    },
+    {
+      "id": "x_g_cifradosimetrico_g_cifradoasimetrico",
+      "fromNode": "g_cifradosimetrico",
+      "fromSide": "bottom",
+      "toNode": "g_cifradoasimetrico",
+      "toSide": "top",
+      "color": "#facc15"
+    },
+    {
+      "id": "x_g_cifradoasimetrico_cy_cryptoapp0000",
+      "fromNode": "g_cifradoasimetrico",
+      "fromSide": "bottom",
+      "toNode": "cy_cryptoapp0000",
+      "toSide": "top",
+      "color": "#facc15"
+    },
+    {
+      "id": "x_cy_cryptoapp0000_g_criptografiapostcua",
+      "fromNode": "cy_cryptoapp0000",
+      "fromSide": "bottom",
+      "toNode": "g_criptografiapostcuanti",
+      "toSide": "top",
+      "color": "#facc15"
+    },
+    {
+      "id": "x_cb02crypto100000_g_mecanicacuanticabas",
+      "fromNode": "cb02crypto100000",
+      "fromSide": "bottom",
+      "toNode": "g_mecanicacuanticabasica",
+      "toSide": "top",
+      "color": "#c4b5fd"
+    },
+    {
+      "id": "x_g_mecanicacuanticabasica_g_qubitsypuer",
+      "fromNode": "g_mecanicacuanticabasica",
+      "fromSide": "bottom",
+      "toNode": "g_qubitsypuertas",
+      "toSide": "top",
+      "color": "#c4b5fd"
+    },
+    {
+      "id": "x_g_qubitsypuertas_g_circuitosyalgoritmo",
+      "fromNode": "g_qubitsypuertas",
+      "fromSide": "bottom",
+      "toNode": "g_circuitosyalgoritmoscu",
+      "toSide": "top",
+      "color": "#c4b5fd"
+    },
+    {
+      "id": "x_g_circuitosyalgoritmoscu_g_hardwarecua",
+      "fromNode": "g_circuitosyalgoritmoscu",
+      "fromSide": "bottom",
+      "toNode": "g_hardwarecuantico",
+      "toSide": "top",
+      "color": "#c4b5fd"
+    },
+    {
+      "id": "x_g_hardwarecuantico_cy_quantum000000",
+      "fromNode": "g_hardwarecuantico",
+      "fromSide": "bottom",
+      "toNode": "cy_quantum000000",
+      "toSide": "top",
+      "color": "#c4b5fd"
+    },
+    {
+      "id": "x_g_circuitosyalgoritmoscu_g_criptografi",
+      "fromNode": "g_circuitosyalgoritmoscu",
+      "fromSide": "bottom",
+      "toNode": "g_criptografiapostcuanti",
+      "toSide": "top",
+      "color": "#facc15"
+    },
+    {
+      "id": "x_g_algebralineal_g_mecanicacuanticabasi",
+      "fromNode": "g_algebralineal",
+      "fromSide": "bottom",
+      "toNode": "g_mecanicacuanticabasica",
+      "toSide": "top",
+      "color": "#c4b5fd"
+    },
+    {
+      "id": "x_cb01ciber1000000_g_triadacia",
+      "fromNode": "cb01ciber1000000",
+      "fromSide": "bottom",
+      "toNode": "g_triadacia",
+      "toSide": "top",
+      "color": "#fca5a5"
+    },
+    {
+      "id": "x_g_triadacia_g_gestionderiesgo",
+      "fromNode": "g_triadacia",
+      "fromSide": "bottom",
+      "toNode": "g_gestionderiesgo",
+      "toSide": "top",
+      "color": "#fca5a5"
+    },
+    {
+      "id": "x_g_gestionderiesgo_g_politicasycumplimi",
+      "fromNode": "g_gestionderiesgo",
+      "fromSide": "bottom",
+      "toNode": "g_politicasycumplimiento",
+      "toSide": "top",
+      "color": "#fca5a5"
+    },
+    {
+      "id": "x_g_politicasycumplimiento_g_continuidad",
+      "fromNode": "g_politicasycumplimiento",
+      "fromSide": "bottom",
+      "toNode": "g_continuidaddenegocio",
+      "toSide": "top",
+      "color": "#fca5a5"
+    },
+    {
+      "id": "x_g_continuidaddenegocio_cy_seginfo00000",
+      "fromNode": "g_continuidaddenegocio",
+      "fromSide": "bottom",
+      "toNode": "cy_seginfo0000000",
+      "toSide": "top",
+      "color": "#fca5a5"
+    },
+    {
+      "id": "x_cb07siem00000000_g_nivelessoc",
+      "fromNode": "cb07siem00000000",
+      "fromSide": "bottom",
+      "toNode": "g_nivelessoc",
+      "toSide": "top",
+      "color": "#2563eb"
+    },
+    {
+      "id": "x_g_nivelessoc_g_monitorizacionyalertas",
+      "fromNode": "g_nivelessoc",
+      "fromSide": "bottom",
+      "toNode": "g_monitorizacionyalertas",
+      "toSide": "top",
+      "color": "#2563eb"
+    },
+    {
+      "id": "x_g_monitorizacionyalertas_g_triajeeinve",
+      "fromNode": "g_monitorizacionyalertas",
+      "fromSide": "bottom",
+      "toNode": "g_triajeeinvestigacion",
+      "toSide": "top",
+      "color": "#2563eb"
+    },
+    {
+      "id": "x_g_triajeeinvestigacion_g_deteccionycas",
+      "fromNode": "g_triajeeinvestigacion",
+      "fromSide": "bottom",
+      "toNode": "g_deteccionycasosdeuso",
+      "toSide": "top",
+      "color": "#2563eb"
+    },
+    {
+      "id": "x_g_deteccionycasosdeuso_cy_soc000000000",
+      "fromNode": "g_deteccionycasosdeuso",
+      "fromSide": "bottom",
+      "toNode": "cy_soc000000000",
+      "toSide": "top",
+      "color": "#2563eb"
+    },
+    {
+      "id": "x_cb12threathunt00_g_defensaenprofundida",
+      "fromNode": "cb12threathunt00",
+      "fromSide": "bottom",
+      "toNode": "g_defensaenprofundidad",
+      "toSide": "top",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "x_g_defensaenprofundidad_g_detectionengi",
+      "fromNode": "g_defensaenprofundidad",
+      "fromSide": "bottom",
+      "toNode": "g_detectionengineering",
+      "toSide": "top",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "x_g_detectionengineering_g_seguridadendp",
+      "fromNode": "g_detectionengineering",
+      "fromSide": "bottom",
+      "toNode": "g_seguridadendpoint",
+      "toSide": "top",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "x_g_seguridadendpoint_g_defensadered",
+      "fromNode": "g_seguridadendpoint",
+      "fromSide": "bottom",
+      "toNode": "g_defensadered",
+      "toSide": "top",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "x_g_defensadered_cy_blueteam00000",
+      "fromNode": "g_defensadered",
+      "fromSide": "bottom",
+      "toNode": "cy_blueteam00000",
+      "toSide": "top",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "x_g_detectionengineering_cb12threathunt0",
+      "fromNode": "g_detectionengineering",
+      "fromSide": "bottom",
+      "toNode": "cb12threathunt00",
+      "toSide": "top",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "x_cb11forense00000_g_cadenadecustodia",
+      "fromNode": "cb11forense00000",
+      "fromSide": "bottom",
+      "toNode": "g_cadenadecustodia",
+      "toSide": "top",
+      "color": "#f97316"
+    },
+    {
+      "id": "x_g_cadenadecustodia_g_adquisiciondeevid",
+      "fromNode": "g_cadenadecustodia",
+      "fromSide": "bottom",
+      "toNode": "g_adquisiciondeevidencia",
+      "toSide": "top",
+      "color": "#f97316"
+    },
+    {
+      "id": "x_g_adquisiciondeevidencia_g_forensededi",
+      "fromNode": "g_adquisiciondeevidencia",
+      "fromSide": "bottom",
+      "toNode": "g_forensededisco",
+      "toSide": "top",
+      "color": "#f97316"
+    },
+    {
+      "id": "x_g_forensededisco_g_forensedememoria",
+      "fromNode": "g_forensededisco",
+      "fromSide": "bottom",
+      "toNode": "g_forensedememoria",
+      "toSide": "top",
+      "color": "#f97316"
+    },
+    {
+      "id": "x_g_forensedememoria_g_forensedered",
+      "fromNode": "g_forensedememoria",
+      "fromSide": "bottom",
+      "toNode": "g_forensedered",
+      "toSide": "top",
+      "color": "#f97316"
+    },
+    {
+      "id": "x_g_forensedered_g_informepericial",
+      "fromNode": "g_forensedered",
+      "fromSide": "bottom",
+      "toNode": "g_informepericial",
+      "toSide": "top",
+      "color": "#f97316"
+    },
+    {
+      "id": "x_cb10ir0000000000_g_irpreparacion",
+      "fromNode": "cb10ir0000000000",
+      "fromSide": "bottom",
+      "toNode": "g_irpreparacion",
+      "toSide": "top",
+      "color": "#fb923c"
+    },
+    {
+      "id": "x_g_irpreparacion_g_irdeteccionyanalisis",
+      "fromNode": "g_irpreparacion",
+      "fromSide": "bottom",
+      "toNode": "g_irdeteccionyanalisis",
+      "toSide": "top",
+      "color": "#fb923c"
+    },
+    {
+      "id": "x_g_irdeteccionyanalisis_g_ircontenciony",
+      "fromNode": "g_irdeteccionyanalisis",
+      "fromSide": "bottom",
+      "toNode": "g_ircontencionyerradicac",
+      "toSide": "top",
+      "color": "#fb923c"
+    },
+    {
+      "id": "x_g_ircontencionyerradicac_g_irrecuperac",
+      "fromNode": "g_ircontencionyerradicac",
+      "fromSide": "bottom",
+      "toNode": "g_irrecuperacion",
+      "toSide": "top",
+      "color": "#fb923c"
+    },
+    {
+      "id": "x_g_irrecuperacion_g_irlecccionesaprendi",
+      "fromNode": "g_irrecuperacion",
+      "fromSide": "bottom",
+      "toNode": "g_irlecccionesaprendidas",
+      "toSide": "top",
+      "color": "#fb923c"
+    },
+    {
+      "id": "x_cy_blueteam00000_g_irpreparacion",
+      "fromNode": "cy_blueteam00000",
+      "fromSide": "bottom",
+      "toNode": "g_irpreparacion",
+      "toSide": "top",
+      "color": "#fb923c"
+    },
+    {
+      "id": "x_of06c2redteam000_g_mitreattack",
+      "fromNode": "of06c2redteam000",
+      "fromSide": "bottom",
+      "toNode": "g_mitreattack",
+      "toSide": "top",
+      "color": "#a855f7"
+    },
+    {
+      "id": "x_g_mitreattack_g_emulaciondeadversarios",
+      "fromNode": "g_mitreattack",
+      "fromSide": "bottom",
+      "toNode": "g_emulaciondeadversarios",
+      "toSide": "top",
+      "color": "#a855f7"
+    },
+    {
+      "id": "x_g_emulaciondeadversarios_g_deteccionco",
+      "fromNode": "g_emulaciondeadversarios",
+      "fromSide": "bottom",
+      "toNode": "g_deteccioncomocodigo",
+      "toSide": "top",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "x_g_deteccioncomocodigo_g_validaciondeco",
+      "fromNode": "g_deteccioncomocodigo",
+      "fromSide": "bottom",
+      "toNode": "g_validaciondecontroles",
+      "toSide": "top",
+      "color": "#a855f7"
+    },
+    {
+      "id": "x_g_validaciondecontroles_cy_purpleteam0",
+      "fromNode": "g_validaciondecontroles",
+      "fromSide": "bottom",
+      "toNode": "cy_purpleteam000",
+      "toSide": "top",
+      "color": "#a855f7"
+    },
+    {
+      "id": "x_cy_blueteam00000_cy_purpleteam000",
+      "fromNode": "cy_blueteam00000",
+      "fromSide": "bottom",
+      "toNode": "cy_purpleteam000",
+      "toSide": "top",
+      "color": "#a855f7"
+    },
+    {
+      "id": "x_of01osint0000000_g_psicologiadelapersu",
+      "fromNode": "of01osint0000000",
+      "fromSide": "bottom",
+      "toNode": "g_psicologiadelapersuasi",
+      "toSide": "top",
+      "color": "#fb7185"
+    },
+    {
+      "id": "x_g_psicologiadelapersuasi_g_osintparata",
+      "fromNode": "g_psicologiadelapersuasi",
+      "fromSide": "bottom",
+      "toNode": "g_osintparatargeting",
+      "toSide": "top",
+      "color": "#dc2626"
+    },
+    {
+      "id": "x_g_phishing_g_pretextingyvishing",
+      "fromNode": "g_phishing",
+      "fromSide": "bottom",
+      "toNode": "g_pretextingyvishing",
+      "toSide": "top",
+      "color": "#dc2626"
+    },
+    {
+      "id": "x_of06c2redteam000_g_redteamplanificacio",
+      "fromNode": "of06c2redteam000",
+      "fromSide": "bottom",
+      "toNode": "g_redteamplanificacion",
+      "toSide": "top",
+      "color": "#ef4444"
+    },
+    {
+      "id": "x_g_redteamplanificacion_g_redteamemulac",
+      "fromNode": "g_redteamplanificacion",
+      "fromSide": "bottom",
+      "toNode": "g_redteamemulacion",
+      "toSide": "top",
+      "color": "#ef4444"
+    },
+    {
+      "id": "x_g_redteamemulacion_g_rtredesactivedire",
+      "fromNode": "g_redteamemulacion",
+      "fromSide": "bottom",
+      "toNode": "g_rtredesactivedirectory",
+      "toSide": "top",
+      "color": "#ef4444"
+    },
+    {
+      "id": "x_g_rtredesactivedirectory_g_rtredesmovi",
+      "fromNode": "g_rtredesactivedirectory",
+      "fromSide": "bottom",
+      "toNode": "g_rtredesmovimientolater",
+      "toSide": "top",
+      "color": "#ef4444"
+    },
+    {
+      "id": "x_g_rtredesmovimientolater_cy_rtredes000",
+      "fromNode": "g_rtredesmovimientolater",
+      "fromSide": "bottom",
+      "toNode": "cy_rtredes000000",
+      "toSide": "top",
+      "color": "#ef4444"
+    },
+    {
+      "id": "x_g_redteamemulacion_g_rtwebexplotaciono",
+      "fromNode": "g_redteamemulacion",
+      "fromSide": "bottom",
+      "toNode": "g_rtwebexplotacionowasp",
+      "toSide": "top",
+      "color": "#ef4444"
+    },
+    {
+      "id": "x_g_rtwebexplotacionowasp_g_rtwebbypassa",
+      "fromNode": "g_rtwebexplotacionowasp",
+      "fromSide": "bottom",
+      "toNode": "g_rtwebbypassauth",
+      "toSide": "top",
+      "color": "#ef4444"
+    },
+    {
+      "id": "x_g_rtwebbypassauth_cy_rtweb00000000",
+      "fromNode": "g_rtwebbypassauth",
+      "fromSide": "bottom",
+      "toNode": "cy_rtweb00000000",
+      "toSide": "top",
+      "color": "#ef4444"
+    },
+    {
+      "id": "x_of03webhacking00_g_rtwebexplotacionowa",
+      "fromNode": "of03webhacking00",
+      "fromSide": "bottom",
+      "toNode": "g_rtwebexplotacionowasp",
+      "toSide": "top",
+      "color": "#ef4444"
+    },
+    {
+      "id": "x_cb04segredes0000_g_rtredesactivedirect",
+      "fromNode": "cb04segredes0000",
+      "fromSide": "bottom",
+      "toNode": "g_rtredesactivedirectory",
+      "toSide": "top",
+      "color": "#ef4444"
+    },
+    {
+      "id": "x_62225ab2160e4562_g_senalesysistemas",
+      "fromNode": "62225ab2160e4562",
+      "fromSide": "bottom",
+      "toNode": "g_senalesysistemas",
+      "toSide": "top",
+      "color": "#22d3ee"
+    },
+    {
+      "id": "x_g_senalesysistemas_g_mediosdetransmisi",
+      "fromNode": "g_senalesysistemas",
+      "fromSide": "bottom",
+      "toNode": "g_mediosdetransmision",
+      "toSide": "top",
+      "color": "#22d3ee"
+    },
+    {
+      "id": "x_g_mediosdetransmision_g_modulacionycod",
+      "fromNode": "g_mediosdetransmision",
+      "fromSide": "bottom",
+      "toNode": "g_modulacionycodificacio",
+      "toSide": "top",
+      "color": "#22d3ee"
+    },
+    {
+      "id": "x_g_modulacionycodificacio_g_redesmovile",
+      "fromNode": "g_modulacionycodificacio",
+      "fromSide": "bottom",
+      "toNode": "g_redesmoviles",
+      "toSide": "top",
+      "color": "#22d3ee"
+    },
+    {
+      "id": "x_g_redesmoviles_nw_telecom00000",
+      "fromNode": "g_redesmoviles",
+      "fromSide": "bottom",
+      "toNode": "nw_telecom00000",
+      "toSide": "top",
+      "color": "#22d3ee"
+    },
+    {
+      "id": "x_sa02adminlinux00_g_gestionusuariosyper",
+      "fromNode": "sa02adminlinux00",
+      "fromSide": "bottom",
+      "toNode": "g_gestionusuariosypermis",
+      "toSide": "top",
+      "color": "#4ade80"
+    },
+    {
+      "id": "x_g_gestionusuariosypermis_g_serviciosyd",
+      "fromNode": "g_gestionusuariosypermis",
+      "fromSide": "bottom",
+      "toNode": "g_serviciosydemonios",
+      "toSide": "top",
+      "color": "#4ade80"
+    },
+    {
+      "id": "x_g_serviciosydemonios_g_backupsyalmacen",
+      "fromNode": "g_serviciosydemonios",
+      "fromSide": "bottom",
+      "toNode": "g_backupsyalmacenamiento",
+      "toSide": "top",
+      "color": "#4ade80"
+    },
+    {
+      "id": "x_g_backupsyalmacenamiento_g_monitorizac",
+      "fromNode": "g_backupsyalmacenamiento",
+      "fromSide": "bottom",
+      "toNode": "g_monitorizaciondesistem",
+      "toSide": "top",
+      "color": "#4ade80"
+    },
+    {
+      "id": "x_g_monitorizaciondesistem_g_automatizac",
+      "fromNode": "g_monitorizaciondesistem",
+      "fromSide": "bottom",
+      "toNode": "g_automatizacionansible",
+      "toSide": "top",
+      "color": "#4ade80"
+    },
+    {
+      "id": "x_g_automatizacionansible_sa_sysadmin000",
+      "fromNode": "g_automatizacionansible",
+      "fromSide": "bottom",
+      "toNode": "sa_sysadmin0000",
+      "toSide": "top",
+      "color": "#4ade80"
+    },
+    {
+      "id": "x_g_disenovisual_g_colorytipografia",
+      "fromNode": "g_disenovisual",
+      "fromSide": "bottom",
+      "toNode": "g_colorytipografia",
+      "toSide": "top",
+      "color": "#fda4af"
+    },
+    {
+      "id": "x_g_prototipadofigma_ux_diseno000000",
+      "fromNode": "g_prototipadofigma",
+      "fromSide": "bottom",
+      "toNode": "ux_diseno000000",
+      "toSide": "top",
+      "color": "#fda4af"
+    },
+    {
+      "id": "x_5c6d7e8f9a0b1c2d_ia_prompteng000",
+      "fromNode": "5c6d7e8f9a0b1c2d",
+      "fromSide": "bottom",
+      "toNode": "ia_prompteng000",
+      "toSide": "top",
+      "color": "#d946ef"
+    },
+    {
+      "id": "x_ia_prompteng000_g_contextoyrag",
+      "fromNode": "ia_prompteng000",
+      "fromSide": "bottom",
+      "toNode": "g_contextoyrag",
+      "toSide": "top",
+      "color": "#d946ef"
+    },
+    {
+      "id": "x_g_contextoyrag_ia_mcp000000000",
+      "fromNode": "g_contextoyrag",
+      "fromSide": "bottom",
+      "toNode": "ia_mcp000000000",
+      "toSide": "top",
+      "color": "#d946ef"
+    },
+    {
+      "id": "x_ia_mcp000000000_g_agentesia",
+      "fromNode": "ia_mcp000000000",
+      "fromSide": "bottom",
+      "toNode": "g_agentesia",
+      "toSide": "top",
+      "color": "#d946ef"
+    },
+    {
+      "id": "x_g_agentesia_ia_vibecoding00",
+      "fromNode": "g_agentesia",
+      "fromSide": "bottom",
+      "toNode": "ia_vibecoding00",
+      "toSide": "top",
+      "color": "#d946ef"
+    },
+    {
+      "id": "x_2b3c4d5e6f7a8b9c_lang_mobile00000",
+      "fromNode": "2b3c4d5e6f7a8b9c",
+      "fromSide": "bottom",
+      "toNode": "lang_mobile00000",
+      "toSide": "top",
+      "color": "#a3e635"
+    },
+    {
+      "id": "x_lang_mobile00000_lang_kotlin",
+      "fromNode": "lang_mobile00000",
+      "fromSide": "bottom",
+      "toNode": "lang_kotlin",
+      "toSide": "top",
+      "color": "#a3e635"
+    },
+    {
+      "id": "x_lang_kotlin_lang_swift",
+      "fromNode": "lang_kotlin",
+      "fromSide": "bottom",
+      "toNode": "lang_swift",
+      "toSide": "top",
+      "color": "#a3e635"
+    },
+    {
+      "id": "x_lang_swift_lang_dart",
+      "fromNode": "lang_swift",
+      "fromSide": "bottom",
+      "toNode": "lang_dart",
+      "toSide": "top",
+      "color": "#a3e635"
+    },
+    {
+      "id": "x_lang_dart_g_publicacionmovil",
+      "fromNode": "lang_dart",
+      "fromSide": "bottom",
+      "toNode": "g_publicacionmovil",
+      "toSide": "top",
+      "color": "#a3e635"
+    },
+    {
+      "id": "x_pr03testing00000_cy_securedev0000",
+      "fromNode": "pr03testing00000",
+      "fromSide": "bottom",
+      "toNode": "cy_securedev0000",
+      "toSide": "top",
+      "color": "#a78bfa"
+    },
+    {
+      "id": "x_we07authweb00000_cy_websec000000",
+      "fromNode": "we07authweb00000",
+      "fromSide": "bottom",
+      "toNode": "cy_websec000000",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "x_of03webhacking00_cy_websec000000",
+      "fromNode": "of03webhacking00",
+      "fromSide": "bottom",
+      "toNode": "cy_websec000000",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "x_cy_securedev0000_cy_websec000000",
+      "fromNode": "cy_securedev0000",
+      "fromSide": "bottom",
+      "toNode": "cy_websec000000",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "x_of04privesc00000_cy_hacklinux000",
+      "fromNode": "of04privesc00000",
+      "fromSide": "bottom",
+      "toNode": "cy_hacklinux000",
+      "toSide": "top",
+      "color": "#dc2626"
+    },
+    {
+      "id": "x_of04privesc00000_cy_hackwindows0",
+      "fromNode": "of04privesc00000",
+      "fromSide": "bottom",
+      "toNode": "cy_hackwindows0",
+      "toSide": "top",
+      "color": "#dc2626"
+    },
+    {
+      "id": "x_of05postexploit0_cy_hackwindows0",
+      "fromNode": "of05postexploit0",
+      "fromSide": "bottom",
+      "toNode": "cy_hackwindows0",
+      "toSide": "top",
+      "color": "#dc2626"
+    },
+    {
+      "id": "x_nw06wifi00000000_cy_wireless0000",
+      "fromNode": "nw06wifi00000000",
+      "fromSide": "bottom",
+      "toNode": "cy_wireless0000",
+      "toSide": "top",
+      "color": "#dc2626"
+    },
+    {
+      "id": "x_of02escaneo00000_cy_wireless0000",
+      "fromNode": "of02escaneo00000",
+      "fromSide": "bottom",
+      "toNode": "cy_wireless0000",
+      "toSide": "top",
+      "color": "#dc2626"
+    },
+    {
+      "id": "x_of06c2redteam000_cy_opsec0000000",
+      "fromNode": "of06c2redteam000",
+      "fromSide": "bottom",
+      "toNode": "cy_opsec0000000",
+      "toSide": "top",
+      "color": "#dc2626"
+    },
+    {
+      "id": "x_nw09sdn000000000_nw_mantenim0000",
+      "fromNode": "nw09sdn000000000",
+      "fromSide": "bottom",
+      "toNode": "nw_mantenim0000",
+      "toSide": "top",
+      "color": "#60a5fa"
+    },
+    {
+      "id": "x_of02escaneo00000_g_pentestingderedes",
+      "fromNode": "of02escaneo00000",
+      "fromSide": "bottom",
+      "toNode": "g_pentestingderedes",
+      "toSide": "top",
+      "color": "#dc2626"
+    },
+    {
+      "id": "x_cb04segredes0000_g_pentestingderedes",
+      "fromNode": "cb04segredes0000",
+      "fromSide": "bottom",
+      "toNode": "g_pentestingderedes",
+      "toSide": "top",
+      "color": "#dc2626"
+    },
+    {
+      "id": "x_8b9c0d1e2f3a4b5c_lang_html",
+      "fromNode": "8b9c0d1e2f3a4b5c",
+      "fromSide": "bottom",
+      "toNode": "lang_html",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "x_lang_html_lang_css",
+      "fromNode": "lang_html",
+      "fromSide": "bottom",
+      "toNode": "lang_css",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "x_8b9c0d1e2f3a4b5c_lang_php",
+      "fromNode": "8b9c0d1e2f3a4b5c",
+      "fromSide": "bottom",
+      "toNode": "lang_php",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "x_8b9c0d1e2f3a4b5c_lang_ruby",
+      "fromNode": "8b9c0d1e2f3a4b5c",
+      "fromSide": "bottom",
+      "toNode": "lang_ruby",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "x_we06apisrest0000_lang_graphql",
+      "fromNode": "we06apisrest0000",
+      "fromSide": "bottom",
+      "toNode": "lang_graphql",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "x_we06apisrest0000_lang_prisma",
+      "fromNode": "we06apisrest0000",
+      "fromSide": "bottom",
+      "toNode": "lang_prisma",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "x_we04frameworks00_lang_astro",
+      "fromNode": "we04frameworks00",
+      "fromSide": "bottom",
+      "toNode": "lang_astro",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "x_we04frameworks00_lang_react",
+      "fromNode": "we04frameworks00",
+      "fromSide": "bottom",
+      "toNode": "lang_react",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "x_we04frameworks00_lang_vue",
+      "fromNode": "we04frameworks00",
+      "fromSide": "bottom",
+      "toNode": "lang_vue",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "x_we04frameworks00_lang_svelte",
+      "fromNode": "we04frameworks00",
+      "fromSide": "bottom",
+      "toNode": "lang_svelte",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "x_we04frameworks00_lang_angular",
+      "fromNode": "we04frameworks00",
+      "fromSide": "bottom",
+      "toNode": "lang_angular",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "x_lang_vue_lang_nuxt",
+      "fromNode": "lang_vue",
+      "fromSide": "bottom",
+      "toNode": "lang_nuxt",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "x_we06apisrest0000_lang_nodejs",
+      "fromNode": "we06apisrest0000",
+      "fromSide": "bottom",
+      "toNode": "lang_nodejs",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "x_pr02bdrelacional_lang_sql",
+      "fromNode": "pr02bdrelacional",
+      "fromSide": "bottom",
+      "toNode": "lang_sql",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "x_lang_sql_lang_postgresql",
+      "fromNode": "lang_sql",
+      "fromSide": "bottom",
+      "toNode": "lang_postgresql",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "x_pr02bdrelacional_lang_mongodb",
+      "fromNode": "pr02bdrelacional",
+      "fromSide": "bottom",
+      "toNode": "lang_mongodb",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "x_pr02bdrelacional_lang_redis",
+      "fromNode": "pr02bdrelacional",
+      "fromSide": "bottom",
+      "toNode": "lang_redis",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "x_f76c54aefc93f716_lang_cpp",
+      "fromNode": "f76c54aefc93f716",
+      "fromSide": "bottom",
+      "toNode": "lang_cpp",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "x_lang_cpp_lang_rust",
+      "fromNode": "lang_cpp",
+      "fromSide": "bottom",
+      "toNode": "lang_rust",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "x_f76c54aefc93f716_lang_zig",
+      "fromNode": "f76c54aefc93f716",
+      "fromSide": "bottom",
+      "toNode": "lang_zig",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "x_9c0d1e2f3a4b5c6d_lang_rlang",
+      "fromNode": "9c0d1e2f3a4b5c6d",
+      "fromSide": "bottom",
+      "toNode": "lang_rlang",
+      "toSide": "top",
+      "color": "#34d399"
+    },
+    {
+      "id": "x_9c0d1e2f3a4b5c6d_lang_julia",
+      "fromNode": "9c0d1e2f3a4b5c6d",
+      "fromSide": "bottom",
+      "toNode": "lang_julia",
+      "toSide": "top",
+      "color": "#34d399"
+    },
+    {
+      "id": "x_ds01matdatos0000_lang_matlab",
+      "fromNode": "ds01matdatos0000",
+      "fromSide": "bottom",
+      "toNode": "lang_matlab",
+      "toSide": "top",
+      "color": "#34d399"
+    },
+    {
+      "id": "x_ds08bigdata00000_lang_scala",
+      "fromNode": "ds08bigdata00000",
+      "fromSide": "bottom",
+      "toNode": "lang_scala",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "x_ml06deeplearning_lang_pytorch",
+      "fromNode": "ml06deeplearning",
+      "fromSide": "bottom",
+      "toNode": "lang_pytorch",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "x_ml06deeplearning_lang_tensorflow",
+      "fromNode": "ml06deeplearning",
+      "fromSide": "bottom",
+      "toNode": "lang_tensorflow",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "x_ml07transformers_lang_huggingface",
+      "fromNode": "ml07transformers",
+      "fromSide": "bottom",
+      "toNode": "lang_huggingface",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "x_sa02adminlinux00_lang_powershell",
+      "fromNode": "sa02adminlinux00",
+      "fromSide": "bottom",
+      "toNode": "lang_powershell",
+      "toSide": "top",
+      "color": "#818cf8"
+    },
+    {
+      "id": "x_sa07iac000000000_lang_terraform",
+      "fromNode": "sa07iac000000000",
+      "fromSide": "bottom",
+      "toNode": "lang_terraform",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "x_fba5d75a75afa5ac_lang_haskell",
+      "fromNode": "fba5d75a75afa5ac",
+      "fromSide": "bottom",
+      "toNode": "lang_haskell",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "x_fba5d75a75afa5ac_lang_ocaml",
+      "fromNode": "fba5d75a75afa5ac",
+      "fromSide": "bottom",
+      "toNode": "lang_ocaml",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "x_sw02concurrencia_lang_elixir",
+      "fromNode": "sw02concurrencia",
+      "fromSide": "bottom",
+      "toNode": "lang_elixir",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "x_0d1e2f3a4b5c6d7e_lang_lua",
+      "fromNode": "0d1e2f3a4b5c6d7e",
+      "fromSide": "bottom",
+      "toNode": "lang_lua",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "x_0d1e2f3a4b5c6d7e_lang_csharp",
+      "fromNode": "0d1e2f3a4b5c6d7e",
+      "fromSide": "bottom",
+      "toNode": "lang_csharp",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "x_6f7a8b9c0d1e2f3a_lang_java",
+      "fromNode": "6f7a8b9c0d1e2f3a",
+      "fromSide": "bottom",
+      "toNode": "lang_java",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "x_g_matematicasaplicadas_lang_latex",
+      "fromNode": "g_matematicasaplicadas",
+      "fromSide": "bottom",
+      "toNode": "lang_latex",
+      "toSide": "top",
+      "color": "#fde047"
+    },
+    {
+      "id": "re_62225ab2160e4562_nw03switching000",
+      "fromNode": "62225ab2160e4562",
+      "toNode": "nw03switching000",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#60a5fa"
+    },
+    {
+      "id": "re_nw03switching000_nw01subnetting00",
+      "fromNode": "nw03switching000",
+      "toNode": "nw01subnetting00",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#60a5fa"
+    },
+    {
+      "id": "re_nw01subnetting00_nw04routing00000",
+      "fromNode": "nw01subnetting00",
+      "toNode": "nw04routing00000",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#60a5fa"
+    },
+    {
+      "id": "re_nw04routing00000_nw02tcpipfondo00",
+      "fromNode": "nw04routing00000",
+      "toNode": "nw02tcpipfondo00",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#60a5fa"
+    },
+    {
+      "id": "re_nw02tcpipfondo00_nw05dns000000000",
+      "fromNode": "nw02tcpipfondo00",
+      "toNode": "nw05dns000000000",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#60a5fa"
+    },
+    {
+      "id": "re_9c0d1e2f3a4b5c6d_ds03numpypandas0",
+      "fromNode": "9c0d1e2f3a4b5c6d",
+      "toNode": "ds03numpypandas0",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#34d399"
+    },
+    {
+      "id": "re_ds05limpieza0000_ds02estinf000000",
+      "fromNode": "ds05limpieza0000",
+      "toNode": "ds02estinf000000",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#34d399"
+    },
+    {
+      "id": "re_ds02estinf000000_ds06visualizacio",
+      "fromNode": "ds02estinf000000",
+      "toNode": "ds06visualizacio",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#34d399"
+    },
+    {
+      "id": "re_1e2f3a4b5c6d7e8f_g_uxresearch",
+      "fromNode": "1e2f3a4b5c6d7e8f",
+      "toNode": "g_uxresearch",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#fda4af"
+    },
+    {
+      "id": "re_g_uxresearch_g_disenovisual",
+      "fromNode": "g_uxresearch",
+      "toNode": "g_disenovisual",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#fda4af"
+    },
+    {
+      "id": "re_g_colorytipografia_g_prototipadofigma",
+      "fromNode": "g_colorytipografia",
+      "toNode": "g_prototipadofigma",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#fda4af"
+    },
+    {
+      "id": "re_sa01bash00000000_r_gitycontroldeversiones",
+      "fromNode": "sa01bash00000000",
+      "toNode": "r_gitycontroldeversiones",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "re_r_gitycontroldeversiones_we08cicd00000000",
+      "fromNode": "r_gitycontroldeversiones",
+      "toNode": "we08cicd00000000",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "re_r_gitycontroldeversiones_sa07iac000000000",
+      "fromNode": "r_gitycontroldeversiones",
+      "toNode": "sa07iac000000000",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "re_6f7a8b9c0d1e2f3a_r_eticaprofesionalyresponsabilidad",
+      "fromNode": "6f7a8b9c0d1e2f3a",
+      "toNode": "r_eticaprofesionalyresponsabilidad",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#a78bfa"
+    },
+    {
+      "id": "re_r_eticaprofesionalyresponsabilidad_3a4b5c6d7e8f9a0b",
+      "fromNode": "r_eticaprofesionalyresponsabilidad",
+      "toNode": "3a4b5c6d7e8f9a0b",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "re_r_eticaprofesionalyresponsabilidad_cy_seginfo0000000",
+      "fromNode": "r_eticaprofesionalyresponsabilidad",
+      "toNode": "cy_seginfo0000000",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#fca5a5"
+    },
+    {
+      "id": "re_1a2b3c4d5e6f7a8b_r_sistemasoperativos2",
+      "fromNode": "1a2b3c4d5e6f7a8b",
+      "toNode": "r_sistemasoperativos2",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#818cf8"
+    },
+    {
+      "id": "re_r_organizaciondecomputadores_r_sistemasoperativos2",
+      "fromNode": "r_organizaciondecomputadores",
+      "toNode": "r_sistemasoperativos2",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#818cf8"
+    },
+    {
+      "id": "re_pr02bdrelacional_r_ingenieriadedatos",
+      "fromNode": "pr02bdrelacional",
+      "toNode": "r_ingenieriadedatos",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#2dd4bf"
+    },
+    {
+      "id": "re_r_ingenieriadedatos_r_pipelinesetlelt",
+      "fromNode": "r_ingenieriadedatos",
+      "toNode": "r_pipelinesetlelt",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#2dd4bf"
+    },
+    {
+      "id": "re_r_pipelinesetlelt_r_ingestaystreaming",
+      "fromNode": "r_pipelinesetlelt",
+      "toNode": "r_ingestaystreaming",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#2dd4bf"
+    },
+    {
+      "id": "re_sw02concurrencia_r_ingestaystreaming",
+      "fromNode": "sw02concurrencia",
+      "toNode": "r_ingestaystreaming",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#2dd4bf"
+    },
+    {
+      "id": "re_r_pipelinesetlelt_r_orquestaciondedatos",
+      "fromNode": "r_pipelinesetlelt",
+      "toNode": "r_orquestaciondedatos",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#2dd4bf"
+    },
+    {
+      "id": "re_r_orquestaciondedatos_r_transformaciondbt",
+      "fromNode": "r_orquestaciondedatos",
+      "toNode": "r_transformaciondbt",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#2dd4bf"
+    },
+    {
+      "id": "re_r_transformaciondbt_r_calidadygobiernodedatos",
+      "fromNode": "r_transformaciondbt",
+      "toNode": "r_calidadygobiernodedatos",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#2dd4bf"
+    },
+    {
+      "id": "re_r_calidadygobiernodedatos_r_mlops",
+      "fromNode": "r_calidadygobiernodedatos",
+      "toNode": "r_mlops",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "re_ds08bigdata00000_r_lakehouseyformatos",
+      "fromNode": "ds08bigdata00000",
+      "toNode": "r_lakehouseyformatos",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#2dd4bf"
+    },
+    {
+      "id": "re_ml01mlclasico000_r_aprendizajenosupervisado",
+      "fromNode": "ml01mlclasico000",
+      "toNode": "r_aprendizajenosupervisado",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "re_3a4b5c6d7e8f9a0b_r_reinforcementlearning",
+      "fromNode": "3a4b5c6d7e8f9a0b",
+      "toNode": "r_reinforcementlearning",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "re_ml01mlclasico000_r_nlpclasico",
+      "fromNode": "ml01mlclasico000",
+      "toNode": "r_nlpclasico",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "re_r_nlpclasico_ml07transformers",
+      "fromNode": "r_nlpclasico",
+      "toNode": "ml07transformers",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "re_ml06deeplearning_r_visionporcomputador",
+      "fromNode": "ml06deeplearning",
+      "toNode": "r_visionporcomputador",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "re_ml06deeplearning_r_mlops",
+      "fromNode": "ml06deeplearning",
+      "toNode": "r_mlops",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "re_we08cicd00000000_r_mlops",
+      "fromNode": "we08cicd00000000",
+      "toNode": "r_mlops",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "re_3a4b5c6d7e8f9a0b_r_eticayequidadenia",
+      "fromNode": "3a4b5c6d7e8f9a0b",
+      "toNode": "r_eticayequidadenia",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "re_r_eticaprofesionalyresponsabilidad_r_eticayequidadenia",
+      "fromNode": "r_eticaprofesionalyresponsabilidad",
+      "toNode": "r_eticayequidadenia",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "re_cb03segsistemas0_r_modeladodeamenazas",
+      "fromNode": "cb03segsistemas0",
+      "toNode": "r_modeladodeamenazas",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f87171"
+    },
+    {
+      "id": "re_r_modeladodeamenazas_cy_securedev0000",
+      "fromNode": "r_modeladodeamenazas",
+      "toNode": "cy_securedev0000",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#a78bfa"
+    },
+    {
+      "id": "re_cb05hardening000_r_cloudsecurity",
+      "fromNode": "cb05hardening000",
+      "toNode": "r_cloudsecurity",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "re_sa08cloudsre0000_r_cloudsecurity",
+      "fromNode": "sa08cloudsre0000",
+      "toNode": "r_cloudsecurity",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "re_cb03segsistemas0_r_gestiondeidentidadesiam",
+      "fromNode": "cb03segsistemas0",
+      "toNode": "r_gestiondeidentidadesiam",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f87171"
+    },
+    {
+      "id": "re_r_gestiondeidentidadesiam_we07authweb00000",
+      "fromNode": "r_gestiondeidentidadesiam",
+      "toNode": "we07authweb00000",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "re_cy_seginfo0000000_r_privacidadyprotecciondedatos",
+      "fromNode": "cy_seginfo0000000",
+      "toNode": "r_privacidadyprotecciondedatos",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f87171"
+    },
+    {
+      "id": "re_r_eticaprofesionalyresponsabilidad_r_privacidadyprotecciondedatos",
+      "fromNode": "r_eticaprofesionalyresponsabilidad",
+      "toNode": "r_privacidadyprotecciondedatos",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f87171"
+    },
+    {
+      "id": "re_hw08embedded0000_r_seguridadicsot",
+      "fromNode": "hw08embedded0000",
+      "toNode": "r_seguridadicsot",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "re_cb04segredes0000_r_seguridadicsot",
+      "fromNode": "cb04segredes0000",
+      "toNode": "r_seguridadicsot",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "re_cy_websec000000_r_mobilesecurity",
+      "fromNode": "cy_websec000000",
+      "toNode": "r_mobilesecurity",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f87171"
+    },
+    {
+      "id": "re_lang_mobile00000_r_mobilesecurity",
+      "fromNode": "lang_mobile00000",
+      "toNode": "r_mobilesecurity",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f87171"
+    },
+    {
+      "id": "re_of01osint0000000_r_ciclodeinteligencia",
+      "fromNode": "of01osint0000000",
+      "toNode": "r_ciclodeinteligencia",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f87171"
+    },
+    {
+      "id": "re_r_ciclodeinteligencia_r_osinttecnicasyherramientas",
+      "fromNode": "r_ciclodeinteligencia",
+      "toNode": "r_osinttecnicasyherramientas",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#dc2626"
+    },
+    {
+      "id": "re_g_osintparatargeting_r_osinttecnicasyherramientas",
+      "fromNode": "g_osintparatargeting",
+      "toNode": "r_osinttecnicasyherramientas",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#dc2626"
+    },
+    {
+      "id": "re_of02escaneo00000_r_osinttecnicasyherramientas",
+      "fromNode": "of02escaneo00000",
+      "toNode": "r_osinttecnicasyherramientas",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#dc2626"
+    },
+    {
+      "id": "re_cb09threatintel0_r_ctinivelesyciclo",
+      "fromNode": "cb09threatintel0",
+      "toNode": "r_ctinivelesyciclo",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "re_r_ctinivelesyciclo_r_modelosdeanalisisdeintrusiones",
+      "fromNode": "r_ctinivelesyciclo",
+      "toNode": "r_modelosdeanalisisdeintrusiones",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "re_g_mitreattack_r_modelosdeanalisisdeintrusiones",
+      "fromNode": "g_mitreattack",
+      "toNode": "r_modelosdeanalisisdeintrusiones",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "re_r_ctinivelesyciclo_r_intercambiodeinteligencia",
+      "fromNode": "r_ctinivelesyciclo",
+      "toNode": "r_intercambiodeinteligencia",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "re_r_modelosdeanalisisdeintrusiones_r_atribucionycontrainteligencia",
+      "fromNode": "r_modelosdeanalisisdeintrusiones",
+      "toNode": "r_atribucionycontrainteligencia",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f87171"
+    },
+    {
+      "id": "re_cy_opsec0000000_r_atribucionycontrainteligencia",
+      "fromNode": "cy_opsec0000000",
+      "toNode": "r_atribucionycontrainteligencia",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f87171"
+    },
+    {
+      "id": "re_hw02circdig0000_r_aritmeticadecomputadores",
+      "fromNode": "hw02circdig0000",
+      "toNode": "r_aritmeticadecomputadores",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "re_r_aritmeticadecomputadores_r_logicasecuencialyfsm",
+      "fromNode": "r_aritmeticadecomputadores",
+      "toNode": "r_logicasecuencialyfsm",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "re_hw02circdig0000_r_logicasecuencialyfsm",
+      "fromNode": "hw02circdig0000",
+      "toNode": "r_logicasecuencialyfsm",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "re_r_logicasecuencialyfsm_r_organizaciondecomputadores",
+      "fromNode": "r_logicasecuencialyfsm",
+      "toNode": "r_organizaciondecomputadores",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "re_afc034e71a76b118_r_organizaciondecomputadores",
+      "fromNode": "afc034e71a76b118",
+      "toNode": "r_organizaciondecomputadores",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "re_r_organizaciondecomputadores_hw06procdesign00",
+      "fromNode": "r_organizaciondecomputadores",
+      "toNode": "hw06procdesign00",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "re_r_organizaciondecomputadores_1a2b3c4d5e6f7a8b",
+      "fromNode": "r_organizaciondecomputadores",
+      "toNode": "1a2b3c4d5e6f7a8b",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#818cf8"
+    },
+    {
+      "id": "re_r_organizaciondecomputadores_rv01ensamblador0",
+      "fromNode": "r_organizaciondecomputadores",
+      "toNode": "rv01ensamblador0",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f87171"
+    },
+    {
+      "id": "re_hw06procdesign00_r_arquitecturaavanzada",
+      "fromNode": "hw06procdesign00",
+      "toNode": "r_arquitecturaavanzada",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "re_r_arquitecturaavanzada_r_arquitecturasparalelasygpu",
+      "fromNode": "r_arquitecturaavanzada",
+      "toNode": "r_arquitecturasparalelasygpu",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "re_ml06deeplearning_r_arquitecturasparalelasygpu",
+      "fromNode": "ml06deeplearning",
+      "toNode": "r_arquitecturasparalelasygpu",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "re_hw05embeddedc000_r_perifericosybusesembebidos",
+      "fromNode": "hw05embeddedc000",
+      "toNode": "r_perifericosybusesembebidos",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "re_r_perifericosybusesembebidos_hw07rtos00000000",
+      "fromNode": "r_perifericosybusesembebidos",
+      "toNode": "hw07rtos00000000",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "re_hw07rtos00000000_r_bajoconsumoytiemporeal",
+      "fromNode": "hw07rtos00000000",
+      "toNode": "r_bajoconsumoytiemporeal",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "re_r_bajoconsumoytiemporeal_hw08embedded0000",
+      "fromNode": "r_bajoconsumoytiemporeal",
+      "toNode": "hw08embedded0000",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "re_hw04fpgahdl00000_r_verificacionytiminghdl",
+      "fromNode": "hw04fpgahdl00000",
+      "toNode": "r_verificacionytiminghdl",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "re_r_verificacionytiminghdl_r_disenosocyhls",
+      "fromNode": "r_verificacionytiminghdl",
+      "toNode": "r_disenosocyhls",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "re_hw08embedded0000_r_hardwaresecurity",
+      "fromNode": "hw08embedded0000",
+      "toNode": "r_hardwaresecurity",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#facc15"
+    },
+    {
+      "id": "re_cy_cryptoapp0000_r_hardwaresecurity",
+      "fromNode": "cy_cryptoapp0000",
+      "toNode": "r_hardwaresecurity",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#facc15"
+    },
+    {
+      "id": "re_we08cicd00000000_r_supplychainsecurity",
+      "fromNode": "we08cicd00000000",
+      "toNode": "r_supplychainsecurity",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "re_cy_securedev0000_r_supplychainsecurity",
+      "fromNode": "cy_securedev0000",
+      "toNode": "r_supplychainsecurity",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "re_sa08cloudsre0000_r_observabilidadotel",
+      "fromNode": "sa08cloudsre0000",
+      "toNode": "r_observabilidadotel",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "re_cb05hardening000_r_zerotrust",
+      "fromNode": "cb05hardening000",
+      "toNode": "r_zerotrust",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#60a5fa"
+    },
+    {
+      "id": "re_cb04segredes0000_r_zerotrust",
+      "fromNode": "cb04segredes0000",
+      "toNode": "r_zerotrust",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#60a5fa"
+    },
+    {
+      "id": "re_sa06kubernetes00_r_ebpfycilium",
+      "fromNode": "sa06kubernetes00",
+      "toNode": "r_ebpfycilium",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "re_1a2b3c4d5e6f7a8b_r_ebpfycilium",
+      "fromNode": "1a2b3c4d5e6f7a8b",
+      "toNode": "r_ebpfycilium",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "re_sa05contenedores_r_wasmserverside",
+      "fromNode": "sa05contenedores",
+      "toNode": "r_wasmserverside",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "re_6f7a8b9c0d1e2f3a_r_complejidadesencialvsaccidental",
+      "fromNode": "6f7a8b9c0d1e2f3a",
+      "toNode": "r_complejidadesencialvsaccidental",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#a78bfa"
+    },
+    {
+      "id": "re_r_complejidadesencialvsaccidental_r_modularidadacoplamientoycohesion",
+      "fromNode": "r_complejidadesencialvsaccidental",
+      "toNode": "r_modularidadacoplamientoycohesion",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#a78bfa"
+    },
+    {
+      "id": "re_6f7a8b9c0d1e2f3a_r_disenodesistemas",
+      "fromNode": "6f7a8b9c0d1e2f3a",
+      "toNode": "r_disenodesistemas",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#a78bfa"
+    },
+    {
+      "id": "re_r_disenodesistemas_we09microservici",
+      "fromNode": "r_disenodesistemas",
+      "toNode": "we09microservici",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "re_r_disenodesistemas_we06apisrest0000",
+      "fromNode": "r_disenodesistemas",
+      "toNode": "we06apisrest0000",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "re_we08cicd00000000_r_metricasdeentregadora",
+      "fromNode": "we08cicd00000000",
+      "toNode": "r_metricasdeentregadora",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "re_sa08cloudsre0000_r_fiabilidadyresiliencia",
+      "fromNode": "sa08cloudsre0000",
+      "toNode": "r_fiabilidadyresiliencia",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "re_5e6f7a8b9c0d1e2f_r_comunicaciontecnicayescritura",
+      "fromNode": "5e6f7a8b9c0d1e2f",
+      "toNode": "r_comunicaciontecnicayescritura",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#a78bfa"
+    },
+    {
+      "id": "re_r_comunicaciontecnicayescritura_lang_latex",
+      "fromNode": "r_comunicaciontecnicayescritura",
+      "toNode": "lang_latex",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#fde047"
+    },
+    {
+      "id": "re_5c6d7e8f9a0b1c2d_r_aiengineeringllmops",
+      "fromNode": "5c6d7e8f9a0b1c2d",
+      "toNode": "r_aiengineeringllmops",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "re_r_aiengineeringllmops_r_evaluaciondellms",
+      "fromNode": "r_aiengineeringllmops",
+      "toNode": "r_evaluaciondellms",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "re_r_aiengineeringllmops_r_finetuningllms",
+      "fromNode": "r_aiengineeringllmops",
+      "toNode": "r_finetuningllms",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "re_lang_huggingface_r_finetuningllms",
+      "fromNode": "lang_huggingface",
+      "toNode": "r_finetuningllms",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "re_r_evaluaciondellms_r_aisafetyyetica",
+      "fromNode": "r_evaluaciondellms",
+      "toNode": "r_aisafetyyetica",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "re_r_eticayequidadenia_r_aisafetyyetica",
+      "fromNode": "r_eticayequidadenia",
+      "toNode": "r_aisafetyyetica",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "re_g_contextoyrag_r_ragavanzadoyvectordb",
+      "fromNode": "g_contextoyrag",
+      "toNode": "r_ragavanzadoyvectordb",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#f472b6"
+    },
+    {
+      "id": "re_g_agentesia_r_seguridaddeagentesllm",
+      "fromNode": "g_agentesia",
+      "toNode": "r_seguridaddeagentesllm",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#e879f9"
+    },
+    {
+      "id": "re_cy_websec000000_r_seguridaddeagentesllm",
+      "fromNode": "cy_websec000000",
+      "toNode": "r_seguridaddeagentesllm",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#e879f9"
+    },
+    {
+      "id": "re_f76c54aefc93f716_2b3c4d5e6f7a8b9c",
+      "fromNode": "f76c54aefc93f716",
+      "toNode": "2b3c4d5e6f7a8b9c",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "re_2b3c4d5e6f7a8b9c_r_teoriadelacomputacion",
+      "fromNode": "2b3c4d5e6f7a8b9c",
+      "toNode": "r_teoriadelacomputacion",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "re_g_logicaymatematicadiscr_r_teoriadelacomputacion",
+      "fromNode": "g_logicaymatematicadiscr",
+      "toNode": "r_teoriadelacomputacion",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "re_r_teoriadelacomputacion_pr01compiladores",
+      "fromNode": "r_teoriadelacomputacion",
+      "toNode": "pr01compiladores",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "re_r_modularidadacoplamientoycohesion_sw01patrones0000",
+      "fromNode": "r_modularidadacoplamientoycohesion",
+      "toNode": "sw01patrones0000",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "re_g_osintparatargeting_r_pretextingyelicitacion",
+      "fromNode": "g_osintparatargeting",
+      "toNode": "r_pretextingyelicitacion",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#dc2626"
+    },
+    {
+      "id": "re_r_pretextingyelicitacion_g_phishing",
+      "fromNode": "r_pretextingyelicitacion",
+      "toNode": "g_phishing",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#dc2626"
+    },
+    {
+      "id": "re_r_pretextingyelicitacion_cy_socialeng0000",
+      "fromNode": "r_pretextingyelicitacion",
+      "toNode": "cy_socialeng0000",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#fb7185"
+    },
+    {
+      "id": "re_g_phishing_r_vectoresdeingenieriasocial",
+      "fromNode": "g_phishing",
+      "toNode": "r_vectoresdeingenieriasocial",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#dc2626"
+    },
+    {
+      "id": "re_cy_socialeng0000_r_operacionesdeinfluenciaydesinformacion",
+      "fromNode": "cy_socialeng0000",
+      "toNode": "r_operacionesdeinfluenciaydesinformacion",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#fb7185"
+    },
+    {
+      "id": "re_cy_socialeng0000_r_concienciacionydefensahumana",
+      "fromNode": "cy_socialeng0000",
+      "toNode": "r_concienciacionydefensahumana",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "re_cy_blueteam00000_r_concienciacionydefensahumana",
+      "fromNode": "cy_blueteam00000",
+      "toNode": "r_concienciacionydefensahumana",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "re_pr01compiladores_r_paradigmasdeprogramacion",
+      "fromNode": "pr01compiladores",
+      "toNode": "r_paradigmasdeprogramacion",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "re_fba5d75a75afa5ac_r_paradigmasdeprogramacion",
+      "fromNode": "fba5d75a75afa5ac",
+      "toNode": "r_paradigmasdeprogramacion",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "re_5e6f7a8b9c0d1e2f_r_paradigmasdeprogramacion",
+      "fromNode": "5e6f7a8b9c0d1e2f",
+      "toNode": "r_paradigmasdeprogramacion",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "re_r_paradigmasdeprogramacion_r_sistemasdetipos",
+      "fromNode": "r_paradigmasdeprogramacion",
+      "toNode": "r_sistemasdetipos",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "re_pr01compiladores_r_sistemasdetipos",
+      "fromNode": "pr01compiladores",
+      "toNode": "r_sistemasdetipos",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "re_r_sistemasdetipos_lang_rust",
+      "fromNode": "r_sistemasdetipos",
+      "toNode": "lang_rust",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "re_2b3c4d5e6f7a8b9c_r_estructurasdedatosavanzadas",
+      "fromNode": "2b3c4d5e6f7a8b9c",
+      "toNode": "r_estructurasdedatosavanzadas",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "re_r_estructurasdedatosavanzadas_pr02bdrelacional",
+      "fromNode": "r_estructurasdedatosavanzadas",
+      "toNode": "pr02bdrelacional",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "re_5e6f7a8b9c0d1e2f_r_programacionorientadaaobjetos",
+      "fromNode": "5e6f7a8b9c0d1e2f",
+      "toNode": "r_programacionorientadaaobjetos",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "re_r_programacionorientadaaobjetos_sw01patrones0000",
+      "fromNode": "r_programacionorientadaaobjetos",
+      "toNode": "sw01patrones0000",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "re_6f7a8b9c0d1e2f3a_r_sistemasdistribuidos",
+      "fromNode": "6f7a8b9c0d1e2f3a",
+      "toNode": "r_sistemasdistribuidos",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#a78bfa"
+    },
+    {
+      "id": "re_sw02concurrencia_r_sistemasdistribuidos",
+      "fromNode": "sw02concurrencia",
+      "toNode": "r_sistemasdistribuidos",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#a78bfa"
+    },
+    {
+      "id": "re_r_sistemasdistribuidos_4b4c17c6bb8c0ec0",
+      "fromNode": "r_sistemasdistribuidos",
+      "toNode": "4b4c17c6bb8c0ec0",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "re_6f7a8b9c0d1e2f3a_r_disenodeapis",
+      "fromNode": "6f7a8b9c0d1e2f3a",
+      "toNode": "r_disenodeapis",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#a78bfa"
+    },
+    {
+      "id": "re_r_disenodeapis_we06apisrest0000",
+      "fromNode": "r_disenodeapis",
+      "toNode": "we06apisrest0000",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "re_6f7a8b9c0d1e2f3a_r_modeladodedominioddd",
+      "fromNode": "6f7a8b9c0d1e2f3a",
+      "toNode": "r_modeladodedominioddd",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#a78bfa"
+    },
+    {
+      "id": "re_pr03testing00000_r_refactoringydeudatecnica",
+      "fromNode": "pr03testing00000",
+      "toNode": "r_refactoringydeudatecnica",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "re_sw01patrones0000_r_refactoringydeudatecnica",
+      "fromNode": "sw01patrones0000",
+      "toNode": "r_refactoringydeudatecnica",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "re_1e2f3a4b5c6d7e8f_r_accesibilidada11y",
+      "fromNode": "1e2f3a4b5c6d7e8f",
+      "toNode": "r_accesibilidada11y",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#fda4af"
+    },
+    {
+      "id": "re_g_uxresearch_r_accesibilidada11y",
+      "fromNode": "g_uxresearch",
+      "toNode": "r_accesibilidada11y",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#fda4af"
+    },
+    {
+      "id": "re_we05buildtooling_r_rendimientoweb",
+      "fromNode": "we05buildtooling",
+      "toNode": "r_rendimientoweb",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "re_we04frameworks00_r_ssrssg",
+      "fromNode": "we04frameworks00",
+      "toNode": "r_ssrssg",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "re_we04frameworks00_r_statemanagement",
+      "fromNode": "we04frameworks00",
+      "toNode": "r_statemanagement",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "re_lang_css_r_responsivedesign",
+      "fromNode": "lang_css",
+      "toNode": "r_responsivedesign",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "re_1e2f3a4b5c6d7e8f_r_testingfrontendye2e",
+      "fromNode": "1e2f3a4b5c6d7e8f",
+      "toNode": "r_testingfrontendye2e",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "re_pr03testing00000_r_testingfrontendye2e",
+      "fromNode": "pr03testing00000",
+      "toNode": "r_testingfrontendye2e",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "re_cy_securedev0000_r_owasp",
+      "fromNode": "cy_securedev0000",
+      "toNode": "r_owasp",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "re_r_owasp_cy_websec000000",
+      "fromNode": "r_owasp",
+      "toNode": "cy_websec000000",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "re_ds02estinf000000_r_disenoexperimentalycausalidad",
+      "fromNode": "ds02estinf000000",
+      "toNode": "r_disenoexperimentalycausalidad",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#34d399"
+    },
+    {
+      "id": "re_g_probabilidad_r_teoriadelainformacion",
+      "fromNode": "g_probabilidad",
+      "toNode": "r_teoriadelainformacion",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#facc15"
+    },
+    {
+      "id": "re_r_teoriadelainformacion_cb02crypto100000",
+      "fromNode": "r_teoriadelainformacion",
+      "toNode": "cb02crypto100000",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#facc15"
+    },
+    {
+      "id": "re_r_pensamientocomputacional_afc034e71a76b118",
+      "fromNode": "r_pensamientocomputacional",
+      "toNode": "afc034e71a76b118",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#5b6478"
+    },
+    {
+      "id": "re_we09microservici_r_arquitecturayorganizaciondeequipos",
+      "fromNode": "we09microservici",
+      "toNode": "r_arquitecturayorganizaciondeequipos",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#c084fc"
+    },
+    {
+      "id": "re_6f7a8b9c0d1e2f3a_r_estimacionygestiondeincertidumbre",
+      "fromNode": "6f7a8b9c0d1e2f3a",
+      "toNode": "r_estimacionygestiondeincertidumbre",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#a78bfa"
+    },
+    {
+      "id": "re_lang_rust_r_rustsistemas",
+      "fromNode": "lang_rust",
+      "toNode": "r_rustsistemas",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "#8b95ff"
+    },
+    {
+      "id": "egrcgobiernod000",
+      "fromNode": "cy_seginfo0000000",
+      "toNode": "grcgobiernod0000",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "egrcgestionde000",
+      "fromNode": "cy_seginfo0000000",
+      "toNode": "grcgestionde0001",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "egrcclasifica000",
+      "fromNode": "cy_seginfo0000000",
+      "toNode": "grcclasifica0002",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "egrcmarcosnor000",
+      "fromNode": "g_politicasycumplimiento",
+      "toNode": "grcmarcosnor0003",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "egrcauditoria000",
+      "fromNode": "grcmarcosnor0003",
+      "toNode": "grcauditoria0004",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "egrcrgpdymarc000",
+      "fromNode": "r_privacidadyprotecciondedatos",
+      "toNode": "grcrgpdymarc0005",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "egrcprivacida000",
+      "fromNode": "r_privacidadyprotecciondedatos",
+      "toNode": "grcprivacida0006",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "egrcdidactica000",
+      "fromNode": "r_pensamientocomputacional",
+      "toNode": "grcdidactica0007",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "egrccomunicac000",
+      "fromNode": "r_pensamientocomputacional",
+      "toNode": "grccomunicac0008",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "egrcmentoriay000",
+      "fromNode": "grcdidactica0007",
+      "toNode": "grcmentoriay0009",
+      "fromSide": "bottom",
+      "toSide": "top"
+    }
+  ]
 }

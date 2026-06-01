@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>cs-roadmap — hoja de ruta de informática</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar__brand">
+        <span class="topbar__logo" aria-hidden="true"></span>
+        <div>
+          <h1>cs-roadmap</h1>
+          <span class="topbar__tagline">hoja de ruta de informática</span>
+        </div>
+      </div>
+
+      <div class="topbar__controls">
+        <div class="filter">
+          <button id="filter-btn" class="btn filter__btn" aria-expanded="false" aria-haspopup="true">
+            <span class="filter__grid" aria-hidden="true"></span>
+            <span>Filtrar por tag</span>
+            <span id="filter-count" class="filter__count" hidden>0</span>
+            <span class="filter__caret" aria-hidden="true">▾</span>
+          </button>
+          <div id="filter-menu" class="filter__menu" role="menu" hidden>
+            <div class="filter__head">
+              <span class="filter__headtitle">Selecciona uno o varios tags</span>
+              <button id="filter-clear" class="filter__clear" disabled>Limpiar</button>
+            </div>
+            <div id="filter-groups" class="filter__groups"></div>
+          </div>
+        </div>
+        <button id="reset-view" class="btn" title="Centrar vista">Centrar</button>
+        <button id="show-tesis" class="btn btn--accent" title="Ver tesis">Tesis</button>
+      </div>
+    </header>
+
+    <main class="viewport">
+      <svg id="canvas" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arrow" viewBox="0 -5 10 10" refX="8" refY="0"
+            markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0,-4L8,0L0,4" class="arrow-head" />
+          </marker>
+          <marker id="arrow-strong" viewBox="0 -6 12 12" refX="9" refY="0"
+            markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+            <path d="M0,-5L10,0L0,5" class="arrow-head arrow-head--strong" />
+          </marker>
+        </defs>
+        <g id="root">
+          <g id="edges"></g>
+          <g id="nodes"></g>
+        </g>
+      </svg>
+
+      <!-- chips de filtros activos -->
+      <div id="active-filters" class="active-filters" hidden></div>
+
+      <div class="hint" id="hint">Click en un nodo · arrastra para mover · rueda para zoom · «Filtrar por tag» para resaltar un path</div>
+    </main>
+
+    <aside id="panel" class="panel" aria-hidden="true">
+      <button class="panel__close" id="panel-close" aria-label="Cerrar">×</button>
+      <header class="panel__header">
+        <div id="panel-accent" class="panel__accent"></div>
+        <h2 id="panel-title"></h2>
+        <div id="panel-tags" class="tag-row"></div>
+      </header>
+      <section class="panel__body">
+        <p id="panel-description"></p>
+        <h3 class="panel__subtitle" id="panel-resources-title">Recursos</h3>
+        <ul id="panel-resources" class="resources"></ul>
+
+        <h3 class="panel__subtitle">Siguiente nodo</h3>
+        <ul id="panel-next" class="next-list"></ul>
+      </section>
+    </aside>
+
+    <dialog id="tesis-modal" class="tesis">
+      <button class="panel__close" id="tesis-close" aria-label="Cerrar">×</button>
+      <div id="tesis-content"></div>
+    </dialog>
+
+    <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

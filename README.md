@@ -10,7 +10,7 @@ El roadmap es un árbol invertido: la raíz es lo más fundamental y menos abstr
 
 **Especialidades previstas:**
 - Programación general → Web Dev, Game Dev, Software Architecture
-- Datos e IA → Data Science, Machine Learning / IA
+- Datos e IA → Data Science, Ingeniería de Datos, Machine Learning / IA
 - Sistemas → Ciberseguridad, Redes / Infraestructura
 - Bajo nivel → Hardware, Embedded / FPGA
 
@@ -33,7 +33,7 @@ En construcción. Se está elaborando el esquema de referencia (el grafo en `roa
 1. Haz fork del repositorio y clónalo.
 2. Abre la carpeta del repo como vault en Obsidian.
 3. Si añades un nuevo nodo:
-   - Crea el archivo `.md` en `/categorias/` siguiendo el [formato de nodo](#formato-de-nodo).
+   - Crea el archivo `.md` en `/nodos/` siguiendo el [formato de nodo](#formato-de-nodo).
    - Añade el nodo al canvas (`roadmap.canvas`) como referencia al archivo, no como texto suelto.
    - Conéctalo con una arista al nodo padre correspondiente.
 4. Abre una Pull Request describiendo la posición del nodo en el grafo y por qué encaja en ese punto.
@@ -60,7 +60,7 @@ Tags de nodo: mínimo 1 tag de especialidad (path final del nodo). Tags adiciona
 
 | Categoría | Tags |
 |-----------|------|
-| **Especialidad (path)** | `#programacion` `#web-dev` `#game-dev` `#data-science` `#machine-learning` `#ia` `#ciberseguridad` `#redes` `#hardware` `#embedded` `#software-architecture` `#devops` `#ux-dev` `#sistemas-operativos` |
+| **Especialidad (path)** | `#programacion` `#web-dev` `#game-dev` `#data-science` `#data-engineering` `#machine-learning` `#ia` `#ciberseguridad` `#redes` `#hardware` `#embedded` `#software-architecture` `#devops` `#ux-dev` `#sistemas-operativos` |
 | **Lenguaje** | `#c` `#cpp` `#c-sharp` `#python` `#javascript` `#typescript` `#golang` `#rust` `#java` `#bash` `#sql` |
 | **Concepto** | `#low-level` `#concurrencia` `#punteros` `#memoria` `#algoritmos` `#estructuras-de-datos` `#patrones-de-diseno` `#compiladores` `#estadistica` `#criptografia` `#rest-api` |
 | **Tecnología** | `#html` `#css` `#nodejs` `#react` `#vue` `#numpy` `#pandas` `#deep-learning` `#redes-neuronales` `#tcp-ip` `#protocolos` `#http` `#hacking` `#pentesting` `#fpga` `#arduino` `#electronica` |
@@ -78,7 +78,7 @@ Ejemplo: `# Golang 1 #programacion #golang #concurrencia`
 
 1. Alineación con la premisa: árbol invertido, menos abstracto arriba → más abstracto abajo.
 2. La información debe ser fiable y verificable.
-3. Todo nodo en `/categorias/` debe estar referenciado y conectado en `roadmap.canvas`.
+3. Todo nodo en `/nodos/` debe estar referenciado y conectado en `roadmap.canvas`.
 4. Los nodos del canvas deben ser referencias a archivos, nunca "post-its" de texto suelto.
 
 ![Roadmap de informática](assets/roadmap.svg)
