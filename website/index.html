@@ -18,7 +18,12 @@
 
       <div class="topbar__controls">
         <div class="filter">
-          <button id="filter-btn" class="btn filter__btn" aria-expanded="false" aria-haspopup="true">
+          <button
+            id="filter-btn"
+            class="btn filter__btn"
+            aria-expanded="false"
+            aria-haspopup="true"
+          >
             <span class="filter__grid" aria-hidden="true"></span>
             <span>Filtrar por tag</span>
             <span id="filter-count" class="filter__count" hidden>0</span>
@@ -26,26 +31,51 @@
           </button>
           <div id="filter-menu" class="filter__menu" role="menu" hidden>
             <div class="filter__head">
-              <span class="filter__headtitle">Selecciona uno o varios tags</span>
-              <button id="filter-clear" class="filter__clear" disabled>Limpiar</button>
+              <span class="filter__headtitle"
+                >Selecciona uno o varios tags</span
+              >
+              <button id="filter-clear" class="filter__clear" disabled>
+                Limpiar
+              </button>
             </div>
             <div id="filter-groups" class="filter__groups"></div>
           </div>
         </div>
-        <button id="reset-view" class="btn" title="Centrar vista">Centrar</button>
-        <button id="show-tesis" class="btn btn--accent" title="Ver tesis">Tesis</button>
+        <button id="reset-view" class="btn" title="Centrar vista">
+          Centrar
+        </button>
+        <button id="show-tesis" class="btn btn--accent" title="Ver tesis">
+          Tesis
+        </button>
+        <button id="show-about" class="btn" title="Acerca del proyecto">
+          Acerca de
+        </button>
       </div>
     </header>
 
     <main class="viewport">
       <svg id="canvas" xmlns="http://www.w3.org/2000/svg">
         <defs>
-          <marker id="arrow" viewBox="0 -5 10 10" refX="8" refY="0"
-            markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <marker
+            id="arrow"
+            viewBox="0 -5 10 10"
+            refX="8"
+            refY="0"
+            markerWidth="7"
+            markerHeight="7"
+            orient="auto-start-reverse"
+          >
             <path d="M0,-4L8,0L0,4" class="arrow-head" />
           </marker>
-          <marker id="arrow-strong" viewBox="0 -6 12 12" refX="9" refY="0"
-            markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+          <marker
+            id="arrow-strong"
+            viewBox="0 -6 12 12"
+            refX="9"
+            refY="0"
+            markerWidth="9"
+            markerHeight="9"
+            orient="auto-start-reverse"
+          >
             <path d="M0,-5L10,0L0,5" class="arrow-head arrow-head--strong" />
           </marker>
         </defs>
@@ -58,11 +88,16 @@
       <!-- chips de filtros activos -->
       <div id="active-filters" class="active-filters" hidden></div>
 
-      <div class="hint" id="hint">Click en un nodo · arrastra para mover · rueda para zoom · «Filtrar por tag» para resaltar un path</div>
+      <div class="hint" id="hint">
+        Click en un nodo · arrastra para mover · rueda para zoom · «Filtrar por
+        tag» para resaltar un path
+      </div>
     </main>
 
     <aside id="panel" class="panel" aria-hidden="true">
-      <button class="panel__close" id="panel-close" aria-label="Cerrar">×</button>
+      <button class="panel__close" id="panel-close" aria-label="Cerrar">
+        ×
+      </button>
       <header class="panel__header">
         <div id="panel-accent" class="panel__accent"></div>
         <h2 id="panel-title"></h2>
@@ -79,8 +114,45 @@
     </aside>
 
     <dialog id="tesis-modal" class="tesis">
-      <button class="panel__close" id="tesis-close" aria-label="Cerrar">×</button>
+      <button class="panel__close" id="tesis-close" aria-label="Cerrar">
+        ×
+      </button>
       <div id="tesis-content"></div>
+    </dialog>
+
+    <dialog id="about-modal" class="tesis">
+      <button class="panel__close" id="about-close" aria-label="Cerrar">
+        ×
+      </button>
+      <div id="about-content">
+        <h1>cs-roadmap</h1>
+        <p>
+          Este proyecto pretende ser una guía de referencia para novatos en el
+          mundo de la informática y los ordenadores. La premisa central de la
+          estructura y el orden del grafo con el que queremos guiar a los
+          aprendices es que subir capas de abstracción es más intuitivo y
+          eficiente que intentar bajarlas (más sobre esto en el botón de
+          <strong>tesis</strong>).
+        </p>
+        <h2>Se necesitan contribuciones</h2>
+        <p>
+          El proyecto se encuentra de momento en desarrollo. Aunque la interfaz
+          y la web no deberían ser muy distintas de lo que ves ahora mismo, hay
+          que validar y pulir el diagrama. Para ello, se aceptan contribuciones
+          tanto por el método oficial indicado en el repositorio de GitHub, como
+          vía texto plano con las mejoras a sugerir o incluso bocetos.<br />
+          Se puede averiguar más sobre el proyecto en el reposotorio.
+        </p>
+        <p class="about__repo">
+          <a
+            href="https://github.com/galizaragoza/computer-science-roadmap"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver repositorio en GitHub ↗
+          </a>
+        </p>
+      </div>
     </dialog>
 
     <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>

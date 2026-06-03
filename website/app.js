@@ -513,6 +513,13 @@
     if (typeof tesisModal.showModal === "function") tesisModal.showModal();
   });
   document.getElementById("tesis-close").addEventListener("click", () => tesisModal.close());
+
+  /* about modal */
+  const aboutModal = document.getElementById("about-modal");
+  document.getElementById("show-about").addEventListener("click", () => {
+    if (typeof aboutModal.showModal === "function") aboutModal.showModal();
+  });
+  document.getElementById("about-close").addEventListener("click", () => aboutModal.close());
   function renderTesis(md) {
     const html = [];
     let listType = null; // "ul" | "ol" | null
@@ -548,6 +555,7 @@
       if (!filterMenu.hidden) { closeMenu(); return; }
       closePanel(); clearActive();
       if (tesisModal.open) tesisModal.close();
+      if (aboutModal.open) aboutModal.close();
     }
   });
 })();

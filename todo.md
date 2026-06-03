@@ -1,9 +1,4 @@
 - Revisar CLAUDE.md y README.md
-- Path gobierno
-- Path cumplimiento
-- Path protección de datos
-- Path derecho de la informática
-- Path docencia
 - Repasar todos los nodos 1 a 1
 	- Añadir contenido provisional a todos
 	- Expandir razonamiento en cada nodo
