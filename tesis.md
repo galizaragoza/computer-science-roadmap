@@ -9,7 +9,7 @@ En definitiva, ganar una base sólida y empezar a construir hacia arriba es mejo
 
 ## Matices honestos sobre la estructura
 
-La validación académica del roadmap (ver `RESEARCH.md`) deja claros tres límites de la metáfora del "árbol invertido con un único eje". Conviene asumirlos abiertamente en lugar de pretender que un solo eje captura todo:
+La validación académica del roadmap deja claros tres límites de la metáfora del "árbol invertido con un único eje". Conviene asumirlos abiertamente en lugar de pretender que un solo eje captura todo:
 
 1. **Es un DAG, no un árbol.** Hay nodos con varios padres (intersecciones reales entre paths: criptografía, matemáticas para ML, sistemas distribuidos, teoría de la información…). La estructura es un grafo dirigido acíclico de prerrequisitos; la palabra "árbol" es una simplificación narrativa, no la realidad topológica.
 

@@ -1,5 +1,5 @@
 {
-  "tesis": "# Tesis\nToda esta hoja de ruta y su orden están basados en una idea principal: la abstracción.\n\nEn informática, la abstracción es el proceso de eliminar la gestión manual de ciertos procesos para simplificar una tarea. Cuando se habla de *capas de abstraccion*, lo que se está haciendo es clasificar la tecnología en distintos \"grupos\" en función de su nivel de abstracción.\n\nEste roadmap se basa en la premisa de que es **mucho más fácil** subir capas que bajarlas. Aunque entender, y sobre todo saber manejar, conceptos bajos pueda suponer un reto más grande al principio, cuánto más se profundiza en informática más aumenta el valor de ese conocimiento. Comprender bien cimientos que sostienen la capa superior hace mucho más fácil entender la tecnología, y desarrolla un criterio más completo.\n\nEn definitiva, ganar una base sólida y empezar a construir hacia arriba es mejor que hacer tejados en el cielo e intentar cimentarlos.\n\n## Matices honestos sobre la estructura\n\nLa validación académica del roadmap (ver `RESEARCH.md`) deja claros tres límites de la metáfora del \"árbol invertido con un único eje\". Conviene asumirlos abiertamente en lugar de pretender que un solo eje captura todo:\n\n1. **Es un DAG, no un árbol.** Hay nodos con varios padres (intersecciones reales entre paths: criptografía, matemáticas para ML, sistemas distribuidos, teoría de la información…). La estructura es un grafo dirigido acíclico de prerrequisitos; la palabra \"árbol\" es una simplificación narrativa, no la realidad topológica.\n\n2. **El eje vertical mezcla dos ejes distintos.** No es solo \"abstracción\": conviven (a) la **cercanía al hardware** (de la puerta NAND al software) y (b) el **rigor de razonamiento / diseño** (p. ej. la programación funcional es *más* abstracta que C, pero se coloca antes por su valor formativo). Un nodo puede ser poco abstracto pero de nivel avanzado. Además hay conocimiento **transversal** (ética, control de versiones, accesibilidad, comunicación) que es fundacional en sentido formativo pero no tiene una capa de abstracción natural: se ancla pronto en el tronco, no porque sea \"lo menos abstracto\".\n\n3. **La raíz es una elección de diseño, no una verdad curricular universal.** Arrancar por `arquitectura-de-ordenadores-1` (estilo nand2tetris) es coherente con esta tesis y excelente para un perfil autodidacta orientado a fundamentos, pero **no es la convención mayoritaria** (la mayoría de currículos arrancan por programación). Por eso se añade `pensamiento-computacional` (Wing/Denning) como **segunda raíz / punto de entrada conceptual** de bajo coste cognitivo, conectada al tronco antes de la arquitectura: abstracción y descomposición como lo verdaderamente fundacional.",
+  "tesis": "# Tesis\nToda esta hoja de ruta y su orden están basados en una idea principal: la abstracción.\n\nEn informática, la abstracción es el proceso de eliminar la gestión manual de ciertos procesos para simplificar una tarea. Cuando se habla de *capas de abstraccion*, lo que se está haciendo es clasificar la tecnología en distintos \"grupos\" en función de su nivel de abstracción.\n\nEste roadmap se basa en la premisa de que es **mucho más fácil** subir capas que bajarlas. Aunque entender, y sobre todo saber manejar, conceptos bajos pueda suponer un reto más grande al principio, cuánto más se profundiza en informática más aumenta el valor de ese conocimiento. Comprender bien cimientos que sostienen la capa superior hace mucho más fácil entender la tecnología, y desarrolla un criterio más completo.\n\nEn definitiva, ganar una base sólida y empezar a construir hacia arriba es mejor que hacer tejados en el cielo e intentar cimentarlos.\n\n## Matices honestos sobre la estructura\n\nLa validación académica del roadmap deja claros tres límites de la metáfora del \"árbol invertido con un único eje\". Conviene asumirlos abiertamente en lugar de pretender que un solo eje captura todo:\n\n1. **Es un DAG, no un árbol.** Hay nodos con varios padres (intersecciones reales entre paths: criptografía, matemáticas para ML, sistemas distribuidos, teoría de la información…). La estructura es un grafo dirigido acíclico de prerrequisitos; la palabra \"árbol\" es una simplificación narrativa, no la realidad topológica.\n\n2. **El eje vertical mezcla dos ejes distintos.** No es solo \"abstracción\": conviven (a) la **cercanía al hardware** (de la puerta NAND al software) y (b) el **rigor de razonamiento / diseño** (p. ej. la programación funcional es *más* abstracta que C, pero se coloca antes por su valor formativo). Un nodo puede ser poco abstracto pero de nivel avanzado. Además hay conocimiento **transversal** (ética, control de versiones, accesibilidad, comunicación) que es fundacional en sentido formativo pero no tiene una capa de abstracción natural: se ancla pronto en el tronco, no porque sea \"lo menos abstracto\".\n\n3. **La raíz es una elección de diseño, no una verdad curricular universal.** Arrancar por `arquitectura-de-ordenadores-1` (estilo nand2tetris) es coherente con esta tesis y excelente para un perfil autodidacta orientado a fundamentos, pero **no es la convención mayoritaria** (la mayoría de currículos arrancan por programación). Por eso se añade `pensamiento-computacional` (Wing/Denning) como **segunda raíz / punto de entrada conceptual** de bajo coste cognitivo, conectada al tronco antes de la arquitectura: abstracción y descomposición como lo verdaderamente fundacional.",
   "nodes": [
     {
       "id": "afc034e71a76b118",
@@ -4167,8 +4167,8 @@
           "description": "Programa de concienciación y simulación de phishing."
         },
         {
-          "text": "NIST — Phish Scale",
-          "url": "https://www.nist.gov/news-events/news/2020/09/phish-scale-new-method-helps-organizations-better-train-their-employees",
+          "text": "NIST — Phish Scale User Guide",
+          "url": "https://www.nist.gov/publications/nist-phish-scale-user-guide",
           "kind": "Artículo",
           "description": "Método para medir la dificultad de los phishing de prueba."
         }
@@ -4514,8 +4514,8 @@
           "description": "Data-Level Parallelism y arquitecturas de dominio."
         },
         {
-          "text": "NVIDIA — CUDA C++ Programming Guide",
-          "url": "https://docs.nvidia.com/cuda/cuda-c-programming-guide/",
+          "text": "NVIDIA — CUDA Programming Guide",
+          "url": "https://docs.nvidia.com/cuda/cuda-programming-guide/",
           "kind": "Artículo",
           "description": "Modelo SIMT y jerarquía de memoria de GPU."
         },
@@ -4845,7 +4845,7 @@
       "resources": [
         {
           "text": "Parnas — On the Criteria To Be Used in Decomposing Systems into Modules",
-          "url": "http://sunnyday.mit.edu/16.355/parnas-criteria.html",
+          "url": "https://wstomv.win.tue.nl/edu/2ip30/references/criteria_for_modularization.pdf",
           "kind": "Paper",
           "description": "Information hiding y descomposición modular."
         }
@@ -5095,10 +5095,10 @@
       "description": "Hub conceptual que explica los ejes que diferencian a los lenguajes en lugar de razonarlos uno a uno: imperativo/declarativo, funcional/OOP/lógico, tipado estático/dinámico, gestión de memoria y modelos de evaluación. Recibe de la programación funcional y de la OOP básica, y da sentido a por qué cada familia de lenguajes cuelga donde cuelga. Es el contenido del cap. 1 de Sebesta y de la KA FPL de CS2023.",
       "resources": [
         {
-          "text": "Concepts of Programming Languages — Sebesta (PDF)",
-          "url": "https://www.sci.brooklyn.cuny.edu/~chuang/books/sebesta.pdf",
-          "kind": "Libro",
-          "description": "Referencia canónica sobre conceptos transversales de lenguajes."
+          "text": "Van Roy — Programming Paradigms for Dummies: What Every Programmer Should Know",
+          "url": "https://webperso.info.ucl.ac.be/~pvr/VanRoyChapter.pdf",
+          "kind": "Paper",
+          "description": "Introducción a los principales paradigmas, los conceptos en que se basan y las relaciones entre ellos."
         },
         {
           "text": "CS2023 — Foundations of Programming Languages (KA)",
@@ -5697,10 +5697,10 @@
           "description": "Marco de referencia para gobierno y gestión de TI empresarial: objetivos, principios y componentes."
         },
         {
-          "text": "NIST — Information Technology Governance",
-          "url": "https://csrc.nist.gov/glossary/term/it_governance",
+          "text": "NIST — Cybersecurity Framework 2.0",
+          "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
           "kind": "Artículo",
-          "description": "Definiciones y guía oficial sobre gobernanza de TI y su relación con el riesgo."
+          "description": "Marco oficial cuya función «Govern» conecta la gobernanza con la gestión del riesgo de ciberseguridad."
         }
       ]
     },
@@ -5810,7 +5810,7 @@
         },
         {
           "text": "ISACA — IT Audit Framework (ITAF)",
-          "url": "https://www.isaca.org/resources/itaf",
+          "url": "https://www.isaca.org/resources/frameworks-standards-and-models",
           "kind": "Artículo",
           "description": "Marco profesional de auditoría de sistemas de información: normas, directrices y procedimientos."
         }
@@ -5838,7 +5838,7 @@
         },
         {
           "text": "AEPD — Guías y recursos para responsables",
-          "url": "https://www.aepd.es/guias-y-herramientas",
+          "url": "https://www.aepd.es/guias-y-herramientas/guias",
           "kind": "Herramienta",
           "description": "Guías oficiales de la Agencia Española de Protección de Datos para aplicar el RGPD."
         }
@@ -5859,7 +5859,7 @@
       "resources": [
         {
           "text": "Privacy by Design — los 7 principios fundacionales (Cavoukian)",
-          "url": "https://iapp.org/resources/article/privacy-by-design-the-7-foundational-principles/",
+          "url": "https://iapp.org/media/pdf/resource_center/pbd_implement_7found_principles.pdf",
           "kind": "Artículo",
           "description": "Principios originales que definen privacidad por diseño y por defecto."
         },
@@ -6762,8 +6762,8 @@
       "toSide": "top"
     },
     {
-      "id": "x_cb12threathunt00_g_defensaenprofundida",
-      "from": "cb12threathunt00",
+      "id": "x_cb03segsistemas0_g_defensaenprofundida",
+      "from": "cb03segsistemas0",
       "to": "g_defensaenprofundidad",
       "fromSide": "bottom",
       "toSide": "top"

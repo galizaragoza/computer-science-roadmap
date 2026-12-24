@@ -1,9 +1,9 @@
 {
   "permissions": {
     "allow": [
-      "Read(categorias/**)",
-      "Write(categorias/**)",
-      "Edit(categorias/**)",
+      "Read(nodos/**)",
+      "Write(nodos/**)",
+      "Edit(nodos/**)",
       "Read(roadmap.canvas)",
       "Edit(roadmap.canvas)",
       "Read(assets/**)",

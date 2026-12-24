@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Parsea roadmap.canvas + categorias/*.md → data.json
+ * Parsea roadmap.canvas + nodos/*.md → data.json
  * Ejecutar desde la raíz del proyecto: node website/build.js
  */
 const fs = require("fs");
@@ -8,7 +8,7 @@ const path = require("path");
 
 const ROOT = path.resolve(__dirname, "..");
 const CANVAS = path.join(ROOT, "roadmap.canvas");
-const CATEGORIAS = path.join(ROOT, "nodos");
+const NODOS = path.join(ROOT, "nodos");
 const TESIS_FILE = path.join(ROOT, "tesis.md");
 const OUT = path.join(__dirname, "data.json");
 
@@ -76,7 +76,7 @@ function parseMarkdown(content) {
 }
 
 function vaultRelToFile(vaultPath) {
-  // canvas usa rutas tipo "Camara/Contenido/cs-roadmap/categorias/foo.md"
+  // canvas usa rutas tipo "Camara/Contenido/cs-roadmap/nodos/foo.md"
   // queremos el basename
   return path.basename(vaultPath);
 }
@@ -94,7 +94,7 @@ function main() {
     }
     if (n.type !== "file") continue;
     const filename = vaultRelToFile(n.file);
-    const filePath = path.join(CATEGORIAS, filename);
+    const filePath = path.join(NODOS, filename);
     let parsed = { title: filename, tags: [], description: "", resources: [] };
     if (fs.existsSync(filePath)) {
       const content = fs.readFileSync(filePath, "utf8");
@@ -137,4 +137,6 @@ function main() {
   );
 }
 
-main();
+if (require.main === module) main();
+
+module.exports = { parseMarkdown };

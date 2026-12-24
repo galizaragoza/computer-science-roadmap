@@ -3,5 +3,5 @@ Define cómo la tecnología se alinea con los objetivos de la organización: qui
 
 [COBIT 2019 — Introducción (ISACA)](https://www.isaca.org/resources/cobit) #Artículo
 Marco de referencia para gobierno y gestión de TI empresarial: objetivos, principios y componentes.
-[NIST — Information Technology Governance](https://csrc.nist.gov/glossary/term/it_governance) #Artículo
-Definiciones y guía oficial sobre gobernanza de TI y su relación con el riesgo.
+[NIST — Cybersecurity Framework 2.0](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf) #Artículo
+Marco oficial cuya función «Govern» conecta la gobernanza con la gestión del riesgo de ciberseguridad.

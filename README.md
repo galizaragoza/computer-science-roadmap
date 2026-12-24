@@ -36,7 +36,8 @@ En construcción. Se está elaborando el esquema de referencia (el grafo en `roa
    - Crea el archivo `.md` en `/nodos/` siguiendo el [formato de nodo](#formato-de-nodo).
    - Añade el nodo al canvas (`roadmap.canvas`) como referencia al archivo, no como texto suelto.
    - Conéctalo con una arista al nodo padre correspondiente.
-4. Abre una Pull Request describiendo la posición del nodo en el grafo y por qué encaja en ese punto.
+4. Ejecuta `node website/validate.js` y corrige los errores que indique (la PR también lo comprueba).
+5. Abre una Pull Request describiendo la posición del nodo en el grafo y por qué encaja en ese punto.
 
 > ⚠️ **Rutas en el canvas:** las referencias de archivo usan rutas relativas al vault de Obsidian, no al repositorio. Si tu vault tiene una estructura diferente, ajusta el prefijo de ruta en el JSON del canvas.
 
@@ -60,9 +61,9 @@ Tags de nodo: mínimo 1 tag de especialidad (path final del nodo). Tags adiciona
 
 | Categoría | Tags |
 |-----------|------|
-| **Especialidad (path)** | `#programacion` `#web-dev` `#game-dev` `#data-science` `#data-engineering` `#machine-learning` `#ia` `#ciberseguridad` `#redes` `#hardware` `#embedded` `#software-architecture` `#devops` `#ux-dev` `#sistemas-operativos` |
+| **Especialidad (path)** | `#programacion` `#web-dev` `#game-dev` `#data-science` `#data-engineering` `#machine-learning` `#ia` `#ciberseguridad` `#redes` `#hardware` `#embedded` `#software-architecture` `#devops` `#ux-dev` `#sistemas-operativos` `#sysadmin` `#telecomunicaciones` `#mobile` `#vibe-coding` `#computacion-cuantica` `#seguridad-informacion` `#blue-team` `#soc` `#forense` `#incident-response` `#red-team` `#purple-team` `#social-engineering` `#gobernanza` `#cumplimiento` `#proteccion-de-datos` `#docencia` |
 | **Lenguaje** | `#c` `#cpp` `#c-sharp` `#python` `#javascript` `#typescript` `#golang` `#rust` `#java` `#bash` `#sql` |
-| **Concepto** | `#low-level` `#concurrencia` `#punteros` `#memoria` `#algoritmos` `#estructuras-de-datos` `#patrones-de-diseno` `#compiladores` `#estadistica` `#criptografia` `#rest-api` |
+| **Concepto** | `#low-level` `#concurrencia` `#punteros` `#memoria` `#algoritmos` `#estructuras-de-datos` `#patrones-de-diseno` `#compiladores` `#estadistica` `#criptografia` `#rest-api` `#matematicas` `#fundamentos` `#arquitectura` `#big-data` |
 | **Tecnología** | `#html` `#css` `#nodejs` `#react` `#vue` `#numpy` `#pandas` `#deep-learning` `#redes-neuronales` `#tcp-ip` `#protocolos` `#http` `#hacking` `#pentesting` `#fpga` `#arduino` `#electronica` |
 
 Ejemplo: `# Golang 1 #programacion #golang #concurrencia`

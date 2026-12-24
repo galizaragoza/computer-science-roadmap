@@ -3,5 +3,5 @@ Security awareness: human firewall, simulaciones de phishing controladas, métri
 
 [SANS — Security Awareness (Phishing)](https://www.sans.org/for-organizations/workforce/security-awareness-training/phishing) #Curso
 Programa de concienciación y simulación de phishing.
-[NIST — Phish Scale](https://www.nist.gov/news-events/news/2020/09/phish-scale-new-method-helps-organizations-better-train-their-employees) #Artículo
+[NIST — Phish Scale User Guide](https://www.nist.gov/publications/nist-phish-scale-user-guide) #Artículo
 Método para medir la dificultad de los phishing de prueba.

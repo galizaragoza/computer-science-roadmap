@@ -1,0 +1,22 @@
+name: Comprobar enlaces
+
+# Independiente del despliegue: un enlace roto avisa, pero no bloquea nada.
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Comprobar enlaces de recursos
+        run: node website/check-links.js

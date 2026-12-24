@@ -2,7 +2,7 @@
 ## Proyecto
 Hoja de ruta de aprendizaje de informática. Estructurada como un árbol invertido: la raíz son los temas más fundamentales/menos abstractos, las hojas son los más especializados/abstractos. Es más fácil subir capas de abstracción que bajarlas. El canvas de Obsidian (`roadmap.canvas`) define el grafo. El contenido vive en `nodos/`.
 
-**Matices estructurales (ver `tesis.md` y `RESEARCH.md`):** en realidad es un **DAG de prerrequisitos**, no un árbol — hay nodos multi-padre (intersecciones entre paths). El eje vertical mezcla **cercanía al hardware** y **rigor de diseño** (un nodo puede ser poco abstracto pero avanzado). El conocimiento **transversal** (ética, git, accesibilidad, comunicación) se ancla pronto en el tronco por valor formativo, no por nivel de abstracción. La raíz `arquitectura-de-ordenadores-1` es una elección de diseño (no la convención mayoritaria); `pensamiento-computacional` actúa como segunda raíz / entrada conceptual.
+**Matices estructurales (ver `tesis.md`):** en realidad es un **DAG de prerrequisitos**, no un árbol — hay nodos multi-padre (intersecciones entre paths). El eje vertical mezcla **cercanía al hardware** y **rigor de diseño** (un nodo puede ser poco abstracto pero avanzado). El conocimiento **transversal** (ética, git, accesibilidad, comunicación) se ancla pronto en el tronco por valor formativo, no por nivel de abstracción. La raíz `arquitectura-de-ordenadores-1` es una elección de diseño (no la convención mayoritaria); `pensamiento-computacional` actúa como segunda raíz / entrada conceptual.
 ## Estructura
 
 - `roadmap.canvas` — definición del grafo (nodos + aristas en JSON). Dos tipos de nodo:
@@ -39,9 +39,9 @@ Tags de recurso: `#YouTube`, `#Paper`, `#Libro`, `#Curso`, `#Herramienta`, `#Art
 
 | Categoría | Tags disponibles |
 |-----------|-----------------|
-| **Especialidad (path)** | `#programacion` `#web-dev` `#game-dev` `#data-science` `#data-engineering` `#machine-learning` `#ia` `#ciberseguridad` `#redes` `#hardware` `#embedded` `#software-architecture` `#devops` `#ux-dev` `#sistemas-operativos` |
+| **Especialidad (path)** | `#programacion` `#web-dev` `#game-dev` `#data-science` `#data-engineering` `#machine-learning` `#ia` `#ciberseguridad` `#redes` `#hardware` `#embedded` `#software-architecture` `#devops` `#ux-dev` `#sistemas-operativos` `#sysadmin` `#telecomunicaciones` `#mobile` `#vibe-coding` `#computacion-cuantica` `#seguridad-informacion` `#blue-team` `#soc` `#forense` `#incident-response` `#red-team` `#purple-team` `#social-engineering` `#gobernanza` `#cumplimiento` `#proteccion-de-datos` `#docencia` |
 | **Lenguaje** | `#c` `#cpp` `#c-sharp` `#python` `#javascript` `#typescript` `#golang` `#rust` `#java` `#bash` `#sql` |
-| **Concepto** | `#low-level` `#concurrencia` `#punteros` `#memoria` `#algoritmos` `#estructuras-de-datos` `#patrones-de-diseno` `#compiladores` `#estadistica` `#criptografia` `#rest-api` |
+| **Concepto** | `#low-level` `#concurrencia` `#punteros` `#memoria` `#algoritmos` `#estructuras-de-datos` `#patrones-de-diseno` `#compiladores` `#estadistica` `#criptografia` `#rest-api` `#matematicas` `#fundamentos` `#arquitectura` `#big-data` |
 | **Tecnología** | `#html` `#css` `#nodejs` `#react` `#vue` `#numpy` `#pandas` `#deep-learning` `#redes-neuronales` `#tcp-ip` `#protocolos` `#http` `#hacking` `#pentesting` `#fpga` `#arduino` `#electronica` |
 
 ## Añadir un nodo nuevo
@@ -51,6 +51,7 @@ Tags de recurso: `#YouTube`, `#Paper`, `#Libro`, `#Curso`, `#Herramienta`, `#Art
 	- Nodo `"type":"file"` con la ruta vault-relativa correcta y coordenadas `x`/`y` coherentes con su posición en el árbol (valor `y` mayor = más abajo = más abstracto).
 	- Arista desde el nodo padre al nuevo nodo.   
 3.  Cualquier modificación en el diagrama de Obsidian y la versión web debe adherirse a los estándares de estilo
+4. Ejecutar `node website/validate.js` (debe pasar) y `node website/build.js` para regenerar la web.
 
 
 ## Reglas de contribución

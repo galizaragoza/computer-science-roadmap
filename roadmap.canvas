@@ -436,7 +436,7 @@
 		{"id":"x_g_monitorizacionyalertas_g_triajeeinve","fromNode":"g_monitorizacionyalertas","fromSide":"bottom","toNode":"g_triajeeinvestigacion","toSide":"top","color":"#2563eb"},
 		{"id":"x_g_triajeeinvestigacion_g_deteccionycas","fromNode":"g_triajeeinvestigacion","fromSide":"bottom","toNode":"g_deteccionycasosdeuso","toSide":"top","color":"#2563eb"},
 		{"id":"x_g_deteccionycasosdeuso_cy_soc000000000","fromNode":"g_deteccionycasosdeuso","fromSide":"bottom","toNode":"cy_soc000000000","toSide":"top","color":"#2563eb"},
-		{"id":"x_cb12threathunt00_g_defensaenprofundida","fromNode":"cb12threathunt00","fromSide":"bottom","toNode":"g_defensaenprofundidad","toSide":"top","color":"#3b82f6"},
+		{"id":"x_cb03segsistemas0_g_defensaenprofundida","fromNode":"cb03segsistemas0","fromSide":"bottom","toNode":"g_defensaenprofundidad","toSide":"top","color":"#3b82f6"},
 		{"id":"x_g_defensaenprofundidad_g_detectionengi","fromNode":"g_defensaenprofundidad","fromSide":"bottom","toNode":"g_detectionengineering","toSide":"top","color":"#3b82f6"},
 		{"id":"x_g_detectionengineering_g_seguridadendp","fromNode":"g_detectionengineering","fromSide":"bottom","toNode":"g_seguridadendpoint","toSide":"top","color":"#3b82f6"},
 		{"id":"x_g_seguridadendpoint_g_defensadered","fromNode":"g_seguridadendpoint","fromSide":"bottom","toNode":"g_defensadered","toSide":"top","color":"#3b82f6"},

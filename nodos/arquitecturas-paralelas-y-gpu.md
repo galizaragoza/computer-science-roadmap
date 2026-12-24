@@ -3,7 +3,7 @@ Cómputo paralelo en hardware: GPU/GPGPU y modelo SIMT, SIMD en CPU (AVX/NEON), 
 
 [Hennessy & Patterson — QAA (cap. 4, GPUs)](https://shop.elsevier.com/books/computer-architecture/hennessy/978-0-12-811905-1) #Libro
 Data-Level Parallelism y arquitecturas de dominio.
-[NVIDIA — CUDA C++ Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/) #Artículo
+[NVIDIA — CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/) #Artículo
 Modelo SIMT y jerarquía de memoria de GPU.
 [Jouppi et al. — In-Datacenter Performance Analysis of a TPU](https://arxiv.org/abs/1704.04760) #Paper
 Arquitectura del acelerador de Google.
