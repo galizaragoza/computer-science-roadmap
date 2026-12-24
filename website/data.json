@@ -43,7 +43,26 @@
         "hardware"
       ],
       "description": "El lenguaje matemático que sustenta toda la computación digital. Comprender operaciones lógicas (AND, OR, NOT, XOR), tablas de verdad y simplificación de expresiones es el paso entre entender que un ordenador trabaja con ceros y unos y entender *por qué* puede computar cualquier cosa. Base directa para arquitectura, criptografía y diseño de circuitos.",
-      "resources": []
+      "resources": [
+        {
+          "text": "NandGame",
+          "url": "https://nandgame.com/",
+          "kind": "Herramienta",
+          "description": "Juego en el navegador para construir un ordenador desde puertas NAND. Lleva la lógica booleana a la práctica sin conocimientos previos."
+        },
+        {
+          "text": "nand2tetris — From Nand to Tetris",
+          "url": "https://www.nand2tetris.org/",
+          "kind": "Curso",
+          "description": "Curso gratuito que parte de las puertas lógicas y termina en un ordenador completo. Los primeros proyectos cubren este nodo."
+        },
+        {
+          "text": "Shannon — A Symbolic Analysis of Relay and Switching Circuits",
+          "url": "https://dspace.mit.edu/handle/1721.1/11173",
+          "kind": "Paper",
+          "description": "Tesis de máster que conectó el álgebra de Boole con los circuitos. Lectura histórica para entender de dónde sale todo lo demás."
+        }
+      ]
     },
     {
       "id": "1a2b3c4d5e6f7a8b",
@@ -59,7 +78,26 @@
         "fundamentos"
       ],
       "description": "Entender cómo el sistema operativo gestiona procesos, memoria, el sistema de archivos y los dispositivos es el puente entre el hardware y todo el software que se construye encima. Sin esta base, conceptos como la concurrencia, los permisos o la comunicación entre procesos quedan sin explicación.",
-      "resources": []
+      "resources": [
+        {
+          "text": "Wolf, Ruiz, Bergero y Meza — Fundamentos de sistemas operativos",
+          "url": "https://sistop.org/",
+          "kind": "Libro",
+          "description": "Libro libre en castellano, de nivel universitario. Buen punto de partida."
+        },
+        {
+          "text": "Arpaci-Dusseau — Operating Systems: Three Easy Pieces",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+          "kind": "Libro",
+          "description": "Referencia gratuita organizada en virtualización, concurrencia y persistencia."
+        },
+        {
+          "text": "MIT — xv6",
+          "url": "https://pdos.csail.mit.edu/6.828/2023/xv6.html",
+          "kind": "Herramienta",
+          "description": "Sistema operativo docente, pequeño y legible, con libro que comenta su código. Para ver cómo se implementa lo estudiado."
+        }
+      ]
     },
     {
       "id": "fba5d75a75afa5ac",
@@ -74,7 +112,26 @@
         "patrones-de-diseno"
       ],
       "description": "Paradigma que trata la computación como evaluación de funciones puras, sin estado mutable. Funciones de orden superior, inmutabilidad, recursión y composición. Aunque parezca abstracto, encaja antes de los lenguajes imperativos modernos porque enseña a razonar matemáticamente sobre el código y aparece como técnica dentro de casi todos los lenguajes actuales (lambdas en Python/JS, streams en Java, etc.).",
-      "resources": []
+      "resources": [
+        {
+          "text": "Felleisen et al. — How to Design Programs",
+          "url": "https://htdp.org/",
+          "kind": "Libro",
+          "description": "Enseña a programar diseñando funciones de forma sistemática. No exige experiencia previa."
+        },
+        {
+          "text": "Learn You a Haskell for Great Good!",
+          "url": "https://learnyouahaskell.github.io/",
+          "kind": "Libro",
+          "description": "Introducción amena a funciones puras, recursión y orden superior en un lenguaje funcional puro."
+        },
+        {
+          "text": "Hughes — Why Functional Programming Matters",
+          "url": "https://www.cse.chalmers.se/~rjmh/Papers/whyfp.pdf",
+          "kind": "Paper",
+          "description": "Argumenta que las funciones de orden superior y la evaluación perezosa mejoran la modularidad. El porqué del paradigma."
+        }
+      ]
     },
     {
       "id": "f76c54aefc93f716",
@@ -92,7 +149,32 @@
         "memoria"
       ],
       "description": "C como primer lenguaje de programación obliga a gestionar manualmente la memoria, comprender punteros y razonar sobre el coste real de cada instrucción. Aprender a programar a este nivel hace que cualquier abstracción posterior (Python, Java, JS) tenga sentido en lugar de ser magia. Puente directo entre el sistema operativo y el código de aplicación.",
-      "resources": []
+      "resources": [
+        {
+          "text": "CS50x — Introduction to Computer Science",
+          "url": "https://cs50.harvard.edu/x/",
+          "kind": "Curso",
+          "description": "Curso de Harvard para principiantes; sus primeras semanas usan C para explicar arrays, memoria y punteros."
+        },
+        {
+          "text": "Beej's Guide to C Programming",
+          "url": "https://beej.us/guide/bgc/",
+          "kind": "Libro",
+          "description": "Guía gratuita y cercana, con buen tratamiento de punteros y memoria."
+        },
+        {
+          "text": "Gustedt — Modern C",
+          "url": "https://gustedt.gitlabpages.inria.fr/modern-c/",
+          "kind": "Libro",
+          "description": "C según los estándares actuales, para afianzar buenas prácticas."
+        },
+        {
+          "text": "cppreference — Referencia de C",
+          "url": "https://es.cppreference.com/w/c",
+          "kind": "Herramienta",
+          "description": "Referencia del lenguaje y su biblioteca estándar en castellano."
+        }
+      ]
     },
     {
       "id": "pr01compiladores",
@@ -124,7 +206,32 @@
         "estructuras-de-datos"
       ],
       "description": "El vocabulario universal de la programación. Saber elegir la estructura de datos adecuada (arrays, listas enlazadas, árboles, tablas hash) y razonar sobre la complejidad de un algoritmo (notación Big O) es imprescindible para cualquier especialidad, desde el desarrollo web hasta la inteligencia artificial. Aquí se separa el código que funciona del código que escala.",
-      "resources": []
+      "resources": [
+        {
+          "text": "VisuAlgo",
+          "url": "https://visualgo.net/es",
+          "kind": "Herramienta",
+          "description": "Animaciones paso a paso de estructuras de datos y algoritmos."
+        },
+        {
+          "text": "Abdul Bari — Algorithms",
+          "url": "https://www.youtube.com/playlist?list=PLDN4rrl48XKpZkf03iYFl-O29szjTrs_O",
+          "kind": "YouTube",
+          "description": "Explicaciones en pizarra, pausadas, con análisis de complejidad."
+        },
+        {
+          "text": "Sedgewick y Wayne — Algorithms, 4th Edition",
+          "url": "https://algs4.cs.princeton.edu/home/",
+          "kind": "Libro",
+          "description": "Web del libro, con resúmenes, código y ejercicios de acceso gratuito."
+        },
+        {
+          "text": "Erickson — Algorithms",
+          "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/",
+          "kind": "Libro",
+          "description": "Libro gratuito y riguroso, centrado en técnicas de diseño. Para profundizar después."
+        }
+      ]
     },
     {
       "id": "pr02bdrelacional",
@@ -154,7 +261,32 @@
         "python"
       ],
       "description": "Python como primer lenguaje de alto nivel tras C. Introduce la programación orientada a objetos: clases, herencia, polimorfismo. Es el punto de bifurcación hacia data science, game dev y web backend.",
-      "resources": []
+      "resources": [
+        {
+          "text": "El tutorial de Python",
+          "url": "https://docs.python.org/es/3/tutorial/",
+          "kind": "Herramienta",
+          "description": "Tutorial oficial en castellano. El capítulo de clases cubre la parte de OOP."
+        },
+        {
+          "text": "CS50P — Introduction to Programming with Python",
+          "url": "https://cs50.harvard.edu/python/",
+          "kind": "Curso",
+          "description": "Curso de Harvard con ejercicios, de las funciones a la programación orientada a objetos."
+        },
+        {
+          "text": "Downey — Think Python",
+          "url": "https://greenteapress.com/wp/think-python-3rd-edition/",
+          "kind": "Libro",
+          "description": "Libro gratuito en línea que enseña a pensar en programas, con capítulos sobre clases y herencia."
+        },
+        {
+          "text": "Python Tutor",
+          "url": "https://pythontutor.com/",
+          "kind": "Herramienta",
+          "description": "Visualiza la ejecución línea a línea, incluidos objetos y referencias en memoria."
+        }
+      ]
     },
     {
       "id": "pr03testing00000",
@@ -168,7 +300,32 @@
         "programacion"
       ],
       "description": "Tests unitarios, de integración y end-to-end. TDD, mocking, coverage y debugging metódico. Escribir software que funcione es una habilidad; escribir software que se pueda verificar y mantener es otra distinta, y se vuelve crítica en cualquier proyecto serio.",
-      "resources": []
+      "resources": [
+        {
+          "text": "The Practical Test Pyramid",
+          "url": "https://martinfowler.com/articles/practical-test-pyramid.html",
+          "kind": "Artículo",
+          "description": "Qué probar en cada nivel (unitario, integración, extremo a extremo) y en qué proporción, con ejemplos."
+        },
+        {
+          "text": "MIT Missing Semester — Debugging and Profiling",
+          "url": "https://missing.csail.mit.edu/2020/debugging-profiling/",
+          "kind": "Curso",
+          "description": "Clase sobre logs, depuradores y perfiles de rendimiento desde la terminal."
+        },
+        {
+          "text": "Software Engineering at Google — Testing Overview",
+          "url": "https://abseil.io/resources/swe-book/html/ch11.html",
+          "kind": "Libro",
+          "description": "Capítulo gratuito sobre por qué y cómo se automatizan pruebas a gran escala."
+        },
+        {
+          "text": "Documentación de pytest",
+          "url": "https://docs.pytest.org/en/stable/",
+          "kind": "Herramienta",
+          "description": "Framework de pruebas para Python, para llevar los conceptos a la práctica."
+        }
+      ]
     },
     {
       "id": "6f7a8b9c0d1e2f3a",
@@ -183,7 +340,32 @@
         "patrones-de-diseno"
       ],
       "description": "Patrones de diseño, principios SOLID, arquitecturas de sistemas distribuidos y toma de decisiones técnicas a escala. Requiere haber construido software real para que los patrones tengan contexto.",
-      "resources": []
+      "resources": [
+        {
+          "text": "Martin Fowler — Software Architecture Guide",
+          "url": "https://martinfowler.com/architecture/",
+          "kind": "Artículo",
+          "description": "Qué es la arquitectura y por qué importa, con enlaces a los temas principales."
+        },
+        {
+          "text": "Microsoft — Guía de arquitectura de aplicaciones",
+          "url": "https://learn.microsoft.com/es-es/azure/architecture/guide/",
+          "kind": "Artículo",
+          "description": "Estilos de arquitectura y principios de diseño en castellano. Los ejemplos se centran en Azure."
+        },
+        {
+          "text": "Modelo C4",
+          "url": "https://c4model.com/",
+          "kind": "Herramienta",
+          "description": "Forma sencilla de dibujar y comunicar una arquitectura en cuatro niveles de detalle."
+        },
+        {
+          "text": "Foote y Yoder — Big Ball of Mud",
+          "url": "https://www.laputan.org/mud/",
+          "kind": "Paper",
+          "description": "Por qué tantos sistemas acaban sin arquitectura reconocible y qué fuerzas llevan a ello."
+        }
+      ]
     },
     {
       "id": "sw01patrones0000",
@@ -890,7 +1072,32 @@
         "tcp-ip"
       ],
       "description": "Introducción a las redes de ordenadores: modelo OSI, pila TCP/IP, direccionamiento IP, DNS y los protocolos básicos (HTTP, FTP, SSH). Comprender cómo se comunican las máquinas es prerrequisito para cualquier especialidad que toque infraestructura, seguridad o aplicaciones distribuidas.",
-      "resources": []
+      "resources": [
+        {
+          "text": "Kurose y Ross — Computer Networking: clases en vídeo",
+          "url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm",
+          "kind": "Curso",
+          "description": "Clases del propio autor que recorren la pila de arriba abajo, de HTTP al enlace."
+        },
+        {
+          "text": "Peterson y Davie — Computer Networks: A Systems Approach",
+          "url": "https://book.systemsapproach.org/",
+          "kind": "Libro",
+          "description": "Libro completo de acceso abierto, centrado en por qué las redes se diseñan así."
+        },
+        {
+          "text": "Cerf y Kahn — A Protocol for Packet Network Intercommunication",
+          "url": "https://www.cs.princeton.edu/courses/archive/fall06/cos561/papers/cerf74.pdf",
+          "kind": "Paper",
+          "description": "Artículo de 1974 que dio origen a TCP/IP."
+        },
+        {
+          "text": "Wireshark — User's Guide",
+          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
+          "kind": "Herramienta",
+          "description": "Guía del analizador de tráfico de referencia, para ver los protocolos en paquetes reales."
+        }
+      ]
     },
     {
       "id": "nw01subnetting00",
@@ -1040,7 +1247,26 @@
         "protocolos"
       ],
       "description": "Introducción a los conceptos fundamentales de seguridad: superficies de ataque, modelo CIA (confidencialidad, integridad, disponibilidad), criptografía básica y seguridad en redes. El punto de entrada natural desde redes avanzadas.",
-      "resources": []
+      "resources": [
+        {
+          "text": "CS50 — Introduction to Cybersecurity",
+          "url": "https://cs50.harvard.edu/cybersecurity/",
+          "kind": "Curso",
+          "description": "Introducción de Harvard para público general: cuentas, datos, sistemas, software y privacidad."
+        },
+        {
+          "text": "Anderson — Security Engineering",
+          "url": "https://www.cl.cam.ac.uk/archive/rja14/book.html",
+          "kind": "Libro",
+          "description": "Visión amplia de cómo se diseñan y cómo fallan los sistemas seguros. Obra de consulta."
+        },
+        {
+          "text": "OverTheWire — Bandit",
+          "url": "https://overthewire.org/wargames/bandit/",
+          "kind": "Herramienta",
+          "description": "Retos progresivos por SSH para principiantes. Primer contacto práctico y legal."
+        }
+      ]
     },
     {
       "id": "cb02crypto100000",
@@ -1056,7 +1282,32 @@
         "matematicas"
       ],
       "description": "Conceptos básicos: cifrado simétrico (AES) y asimétrico (RSA, curvas elípticas), funciones hash, firmas digitales, PKI y certificados. No para diseñar primitivas, sino para entender qué garantiza cada herramienta y cuándo se está usando mal.",
-      "resources": []
+      "resources": [
+        {
+          "text": "Crypto 101",
+          "url": "https://www.crypto101.io/",
+          "kind": "Libro",
+          "description": "Introducción gratuita para programadores: qué hace cada primitiva y cómo se rompe si se usa mal."
+        },
+        {
+          "text": "The Cryptopals Crypto Challenges",
+          "url": "https://cryptopals.com/",
+          "kind": "Herramienta",
+          "description": "Retos prácticos en los que se atacan construcciones criptográficas reales."
+        },
+        {
+          "text": "Diffie y Hellman — New Directions in Cryptography",
+          "url": "https://ee.stanford.edu/~hellman/publications/24.pdf",
+          "kind": "Paper",
+          "description": "Artículo de 1976 que inaugura la criptografía de clave pública."
+        },
+        {
+          "text": "Boneh y Shoup — A Graduate Course in Applied Cryptography",
+          "url": "https://toc.cryptobook.us/",
+          "kind": "Libro",
+          "description": "Referencia gratuita de nivel de posgrado, para profundizar con definiciones formales."
+        }
+      ]
     },
     {
       "id": "cb03segsistemas0",
@@ -1071,7 +1322,26 @@
         "sistemas-operativos"
       ],
       "description": "Modelos de control de acceso, principio de mínimo privilegio, sandboxing, capabilities, SELinux/AppArmor, gestión de secretos y auditoría. La defensa en profundidad en el ámbito del sistema operativo y el host.",
-      "resources": []
+      "resources": [
+        {
+          "text": "Saltzer y Schroeder — The Protection of Information in Computer Systems",
+          "url": "https://www.cs.virginia.edu/~evans/cs551/saltzer/",
+          "kind": "Paper",
+          "description": "Clásico que formula los principios de diseño seguro, entre ellos el mínimo privilegio."
+        },
+        {
+          "text": "MIT 6.858 — Computer Systems Security",
+          "url": "https://css.csail.mit.edu/6.858/2022/",
+          "kind": "Curso",
+          "description": "Materiales y prácticas sobre aislamiento, separación de privilegios y ataques a sistemas."
+        },
+        {
+          "text": "pwn.college",
+          "url": "https://pwn.college/",
+          "kind": "Curso",
+          "description": "Plataforma gratuita de la Arizona State University para practicar seguridad de sistemas en el navegador."
+        }
+      ]
     },
     {
       "id": "cb04segredes0000",
@@ -1086,7 +1356,26 @@
         "redes"
       ],
       "description": "Segmentación, zonas DMZ, defensa perimetral, inspección de tráfico, prevención de ataques de red (ARP spoofing, DNS poisoning, MITM) y TLS aplicado. Cómo se protege la comunicación cuando no se puede confiar en el medio.",
-      "resources": []
+      "resources": [
+        {
+          "text": "SEED Labs",
+          "url": "https://seedsecuritylabs.org/",
+          "kind": "Herramienta",
+          "description": "Prácticas guiadas y reproducibles de seguridad, con laboratorios de ARP, DNS, TCP y TLS."
+        },
+        {
+          "text": "Bellovin — Security Problems in the TCP/IP Protocol Suite",
+          "url": "https://www.cs.columbia.edu/~smb/papers/ipext.pdf",
+          "kind": "Paper",
+          "description": "Análisis clásico de por qué los protocolos de Internet no son seguros por diseño."
+        },
+        {
+          "text": "NIST SP 800-207 — Zero Trust Architecture",
+          "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+          "kind": "Artículo",
+          "description": "Guía oficial del modelo que deja de confiar en el perímetro de red."
+        }
+      ]
     },
     {
       "id": "cb05hardening000",
@@ -1419,7 +1708,20 @@
         "electronica"
       ],
       "description": "Fundamentos eléctricos antes de tocar circuitos digitales: tensión, corriente, resistencia, leyes de Ohm y Kirchhoff, componentes pasivos (resistencias, condensadores, inductores), diodos y transistores. Sin esta base, los circuitos digitales son recetas memorizadas en lugar de razonadas.",
-      "resources": []
+      "resources": [
+        {
+          "text": "Falstad — Circuit Simulator",
+          "url": "https://www.falstad.com/circuit/",
+          "kind": "Herramienta",
+          "description": "Simulador en el navegador que anima tensión y corriente. Ideal para ver las leyes de Ohm y Kirchhoff en acción."
+        },
+        {
+          "text": "MIT 6.002 — Circuits and Electronics",
+          "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/",
+          "kind": "Curso",
+          "description": "Curso universitario completo, de los componentes pasivos a los transistores. Exige algo de cálculo."
+        }
+      ]
     },
     {
       "id": "hw02circdig0000",
@@ -1435,7 +1737,26 @@
         "low-level"
       ],
       "description": "Implementación física de la lógica booleana: puertas lógicas con transistores, combinacional vs secuencial, latches, flip-flops, registros y máquinas de estado. Punto de unión entre la lógica formal y el silicio real, antesala obligatoria de procesadores y FPGA.",
-      "resources": []
+      "resources": [
+        {
+          "text": "Ben Eater — Building an 8-bit breadboard computer!",
+          "url": "https://www.youtube.com/playlist?list=PLowKtXNTBypGqImE405J2565dvjafglHU",
+          "kind": "YouTube",
+          "description": "Construcción de un ordenador de 8 bits en placa de pruebas: latches, flip-flops, registros y control, explicados pieza a pieza."
+        },
+        {
+          "text": "MIT 6.004 — Computation Structures",
+          "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/",
+          "kind": "Curso",
+          "description": "De los circuitos combinacionales y secuenciales al diseño de un procesador."
+        },
+        {
+          "text": "Digital — simulador de circuitos lógicos",
+          "url": "https://github.com/hneemann/Digital",
+          "kind": "Herramienta",
+          "description": "Diseñador y simulador libre para montar y probar circuitos digitales propios."
+        }
+      ]
     },
     {
       "id": "hw03microcontrol",
@@ -2503,7 +2824,26 @@
         "algoritmos"
       ],
       "description": "Lógica proposicional, conjuntos, combinatoria, teoría de grafos y demostraciones. El lenguaje formal sobre el que se asienta toda la informática; nace de la lógica booleana.",
-      "resources": []
+      "resources": [
+        {
+          "text": "Levin — Discrete Mathematics: An Open Introduction",
+          "url": "https://discrete.openmathbooks.org/",
+          "kind": "Libro",
+          "description": "Libro abierto con ejercicios interactivos. Introducción accesible a lógica, conjuntos, combinatoria y grafos."
+        },
+        {
+          "text": "Trefor Bazett — Discrete Math",
+          "url": "https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS",
+          "kind": "YouTube",
+          "description": "Curso completo en vídeos cortos: conjuntos, lógica, demostraciones y grafos."
+        },
+        {
+          "text": "Lehman, Leighton y Meyer — Mathematics for Computer Science",
+          "url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
+          "kind": "Libro",
+          "description": "Texto del MIT 6.042, orientado a informática y con más peso en las demostraciones."
+        }
+      ]
     },
     {
       "id": "g_algebralineal",
@@ -2517,7 +2857,26 @@
         "matematicas"
       ],
       "description": "Vectores, matrices, espacios y transformaciones. Sustrato de gráficos, ML, procesado de señal y computación cuántica.",
-      "resources": []
+      "resources": [
+        {
+          "text": "3Blue1Brown — Essence of linear algebra",
+          "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab",
+          "kind": "YouTube",
+          "description": "Intuición visual de vectores, matrices y transformaciones. Conviene verlo antes del cálculo formal."
+        },
+        {
+          "text": "MIT 18.06 — Linear Algebra (Strang)",
+          "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+          "kind": "Curso",
+          "description": "Curso completo de Gilbert Strang, con clases en vídeo, problemas y exámenes."
+        },
+        {
+          "text": "Axler — Linear Algebra Done Right",
+          "url": "https://linear.axler.net/",
+          "kind": "Libro",
+          "description": "Libro de acceso abierto con enfoque teórico, para una segunda pasada más rigurosa."
+        }
+      ]
     },
     {
       "id": "g_calculoyoptimizacion",
@@ -2531,7 +2890,32 @@
         "matematicas"
       ],
       "description": "Derivadas, gradientes y optimización. La maquinaria del entrenamiento de modelos y de cualquier problema de mínimos/máximos.",
-      "resources": []
+      "resources": [
+        {
+          "text": "3Blue1Brown — Essence of calculus",
+          "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr",
+          "kind": "YouTube",
+          "description": "Intuición visual de derivadas e integrales antes de la práctica formal."
+        },
+        {
+          "text": "OpenStax — Cálculo, volumen 1",
+          "url": "https://openstax.org/details/books/c%C3%A1lculo-volumen-1",
+          "kind": "Libro",
+          "description": "Libro abierto en castellano, con teoría y ejercicios de límites, derivadas e integrales."
+        },
+        {
+          "text": "MIT 18.01SC — Single Variable Calculus",
+          "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+          "kind": "Curso",
+          "description": "Curso preparado para estudio autónomo, con vídeos y problemas resueltos."
+        },
+        {
+          "text": "Boyd y Vandenberghe — Convex Optimization",
+          "url": "https://web.stanford.edu/~boyd/cvxbook/",
+          "kind": "Libro",
+          "description": "Referencia gratuita de optimización. Nivel avanzado: requiere álgebra lineal y cálculo."
+        }
+      ]
     },
     {
       "id": "g_probabilidad",
@@ -2546,7 +2930,20 @@
         "estadistica"
       ],
       "description": "Espacios de probabilidad, variables aleatorias y distribuciones. Base de la estadística, el ML y la criptografía.",
-      "resources": []
+      "resources": [
+        {
+          "text": "Seeing Theory — Viendo la Teoría",
+          "url": "https://seeing-theory.brown.edu/es.html",
+          "kind": "Herramienta",
+          "description": "Visualizaciones interactivas de probabilidad y estadística, con versión en castellano."
+        },
+        {
+          "text": "Harvard — Statistics 110: Probability",
+          "url": "https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo",
+          "kind": "YouTube",
+          "description": "Curso completo de Joe Blitzstein, con énfasis en la intuición y en contar historias con cada distribución."
+        }
+      ]
     },
     {
       "id": "g_teoriadenumeros",
@@ -2561,7 +2958,26 @@
         "criptografia"
       ],
       "description": "Aritmética modular, primos y estructuras algebraicas. Fundamento directo de la criptografía asimétrica.",
-      "resources": []
+      "resources": [
+        {
+          "text": "CryptoHack — Modular Arithmetic",
+          "url": "https://cryptohack.org/courses/modular/course_details/",
+          "kind": "Curso",
+          "description": "Aritmética modular mediante retos de programación, orientada a la criptografía."
+        },
+        {
+          "text": "Stein — Elementary Number Theory: Primes, Congruences, and Secrets",
+          "url": "https://wstein.org/ent/",
+          "kind": "Libro",
+          "description": "Libro gratuito que va de los primos a la criptografía de clave pública y las curvas elípticas."
+        },
+        {
+          "text": "Shoup — A Computational Introduction to Number Theory and Algebra",
+          "url": "https://shoup.net/ntb/",
+          "kind": "Libro",
+          "description": "Texto gratuito con enfoque algorítmico, que introduce el álgebra necesaria. Más exigente."
+        }
+      ]
     },
     {
       "id": "g_matematicasaplicadas",
